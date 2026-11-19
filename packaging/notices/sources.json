@@ -1,0 +1,51 @@
+[
+  {
+    "path": "upstream/Inter-OFL.txt",
+    "source": "https://raw.githubusercontent.com/rsms/inter/v4.1/LICENSE.txt",
+    "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "versioned_upstream_text": true,
+    "binary_redistribution_completeness_reviewed": true
+  },
+  {
+    "path": "upstream/deno-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/denoland/deno/v2.9.8/LICENSE.md",
+    "versioned_upstream_text": true,
+    "binary_redistribution_completeness_reviewed": false
+  },
+  {
+    "path": "upstream/FFmpeg-GPL-3.0.txt",
+    "source": "https://raw.githubusercontent.com/FFmpeg/FFmpeg/f1acb0a266/COPYING.GPLv3",
+    "versioned_upstream_text": true,
+    "binary_redistribution_completeness_reviewed": false
+  },
+  {
+    "path": "upstream/FFmpeg-LGPL-3.0.txt",
+    "source": "https://raw.githubusercontent.com/FFmpeg/FFmpeg/f1acb0a266/COPYING.LGPLv3",
+    "versioned_upstream_text": true,
+    "binary_redistribution_completeness_reviewed": false
+  },
+  {
+    "path": "upstream/PyInstaller-COPYING.txt",
+    "source": "https://raw.githubusercontent.com/pyinstaller/pyinstaller/v6.22.3/COPYING.txt",
+    "versioned_upstream_text": true,
+    "binary_redistribution_completeness_reviewed": false
+  },
+  {
+    "path": "upstream/yt-dlp-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/2026.10.26/LICENSE",
+    "versioned_upstream_text": true,
+    "binary_redistribution_completeness_reviewed": false
+  },
+  {
+    "path": "upstream/Python-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/python/cpython/v3.14.5/LICENSE",
+    "versioned_upstream_text": true,
+    "binary_redistribution_completeness_reviewed": false
+  },
+  {
+    "path": "upstream/yt-dlp-THIRD-PARTY-LICENSES.txt",
+    "source": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/2026.10.26/THIRD_PARTY_LICENSES.txt",
+    "versioned_upstream_text": true,
+    "binary_redistribution_completeness_reviewed": false
+  }
+]

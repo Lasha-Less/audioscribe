@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "target": "Windows 11 x64",
+  "fonts": {
+    "family": "Inter",
+    "distribution_version": "4.1",
+    "internal_version": "4.001;git-9221beed3",
+    "source": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip",
+    "archive_sha256": "9883fdd4a49d4fb66bd8177ba6625ef9a64aa45899767dde3d36aa425756b11e",
+    "publisher_hash_checked": false,
+    "verification": "Static Regular/Bold names and absence of fvar verified locally; files match the local release ZIP and installed copies. Hashes are locally measured, not independent publisher checksums.",
+    "files": [
+      {
+        "path": "audioscribe/resources/fonts/Inter-Regular.ttf",
+        "package_path": "_internal/audioscribe/resources/fonts/Inter-Regular.ttf",
+        "sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+      },
+      {
+        "path": "audioscribe/resources/fonts/Inter-Bold.ttf",
+        "package_path": "_internal/audioscribe/resources/fonts/Inter-Bold.ttf",
+        "sha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f"
+      },
+      {
+        "path": "packaging/notices/upstream/Inter-OFL.txt",
+        "package_path": "licenses/upstream/Inter-OFL.txt",
+        "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+      }
+    ]
+  },
+  "python": {
+    "version": "3.14.5",
+    "architecture": "AMD64",
+    "source": "https://www.python.org/ftp/python/3.14.5/python-3.14.5-amd64.exe",
+    "release_notes": "https://www.python.org/downloads/release/python-3145/",
+    "sha256": null,
+    "locally_verified": false,
+    "installed_identification": {
+      "version": "3.14.5",
+      "architecture": "AMD64",
+      "windows_build": 26200,
+      "authenticode_status": "Valid",
+      "signer": "Python Software Foundation",
+      "python_exe_sha256": "3adbbf2af609e206e3ca18cd55fc7c4b52f5c8bb8218dd99fd5a9e50d7a193cd",
+      "python_dll_sha256": "18310593c50ad109fc5c95db1fd5c92ecec9e1bfc66c976df9fc11dd62616d5a",
+      "scope": "Identifies the already-installed signed interpreter. No Python installer was downloaded or hash-verified."
+    }
+  },
+  "status": "Inter-bundled local rebuild completed; font/licence hashes and archived loader checked. The user confirmed packaged-app appearance and single audio/video downloads. Clean-Windows verification without installed Inter and independent release verification remain pending; release ZIP assembly remains blocked by redistribution requirements.",
+  "metadata_checked": "2026-11-16",
+  "build_packages": [
+    {
+      "name": "altgraph",
+      "version": "0.17.5",
+      "filename": "altgraph-0.17.5-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a9/ba/000a1996d4308bc65120167c21241a3b205464a2e0b58deda26ae8ac21d1/altgraph-0.17.5-py2.py3-none-any.whl",
+      "sha256": "f3a22400bce1b0c701683820ac4f3b159cd301acab067c51c653e06961600597",
+      "metadata_source": "https://pypi.org/pypi/altgraph/0.17.5/json",
+      "locally_verified": true
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "filename": "packaging-26.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "metadata_source": "https://pypi.org/pypi/packaging/26.3/json",
+      "locally_verified": true
+    },
+    {
+      "name": "pefile",
+      "version": "2024.8.26",
+      "filename": "pefile-2024.8.26-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/54/16/12b82f791c7f50ddec566873d5bdd245baa1491bac11d15ffb98aecc8f8b/pefile-2024.8.26-py3-none-any.whl",
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f",
+      "metadata_source": "https://pypi.org/pypi/pefile/2024.8.26/json",
+      "locally_verified": true
+    },
+    {
+      "name": "pyinstaller",
+      "version": "6.22.3",
+      "filename": "pyinstaller-6.22.3-py3-none-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/24/83/c5422204772a27aef643280fdc887b7ef55679989096b21dceb1b9625fc4/pyinstaller-6.22.3-py3-none-win_amd64.whl",
+      "sha256": "500bd58c7bf7e584a8435adccbd763a0b918d5c12b08d74ff50fd79b2915458b",
+      "metadata_source": "https://pypi.org/pypi/pyinstaller/6.22.3/json",
+      "locally_verified": true
+    },
+    {
+      "name": "pyinstaller-hooks-contrib",
+      "version": "2026.10",
+      "filename": "pyinstaller_hooks_contrib-2026.10-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/08/10/4a6d13adaa93d0bbcfea082a78965e970cae7a8bfa82ac1557a1dc8f1cba/pyinstaller_hooks_contrib-2026.10-py3-none-any.whl",
+      "sha256": "dfc3cde20a7ce6c92e803016e66eed4b7050467e2c5f886a3745d89b258c6d6d",
+      "metadata_source": "https://pypi.org/pypi/pyinstaller-hooks-contrib/2026.10/json",
+      "locally_verified": true
+    },
+    {
+      "name": "pywin32-ctypes",
+      "version": "0.2.3",
+      "filename": "pywin32_ctypes-0.2.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/de/3d/8161f7711c017e01ac9f008dfddd9410dff3674334c233bde66e7ba65bbf/pywin32_ctypes-0.2.3-py3-none-any.whl",
+      "sha256": "8a1513379d709975552d202d942d9837758905c8d01eb82b8bcc30918929e7b8",
+      "metadata_source": "https://pypi.org/pypi/pywin32-ctypes/0.2.3/json",
+      "locally_verified": true
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "filename": "setuptools-84.2.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "metadata_source": "https://pypi.org/pypi/setuptools/84.2.1/json",
+      "locally_verified": true
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "yt-dlp",
+      "version": "2026.10.26",
+      "filename": "yt-dlp.exe",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp.exe",
+      "sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
+      "metadata_source": "https://api.github.com/repos/yt-dlp/yt-dlp/releases/tags/2026.10.26",
+      "format": "exe",
+      "ejs_version": "0.8.0",
+      "locally_verified": true
+    },
+    {
+      "name": "ffmpeg",
+      "version": "n8.1.3-35-gf1acb0a266",
+      "filename": "ffmpeg-n8.1.3-35-gf1acb0a266-win64-lgpl-shared-8.1.zip",
+      "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-12-15-40/ffmpeg-n8.1.3-35-gf1acb0a266-win64-lgpl-shared-8.1.zip",
+      "sha256": "bb6eedd1978549c84e8dff7b72c885df090db6a6ee1de44e76c8855babea495c",
+      "metadata_source": "https://api.github.com/repos/FFmpeg-Builds/FFmpeg-Builds/releases/tags/autobuild-2026-11-12-15-40",
+      "format": "zip",
+      "locally_verified": true
+    },
+    {
+      "name": "deno",
+      "version": "2.9.8",
+      "filename": "deno-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
+      "sha256": "cba84b26e0df5ae7f74fc66b86a95b866872a86292ebd84fa1e959927edd93bf",
+      "metadata_source": "https://api.github.com/repos/denoland/deno/releases/tags/v2.9.8",
+      "format": "zip",
+      "locally_verified": true
+    }
+  ],
+  "ejs_startup": {
+    "yt_dlp_ejs": "0.8.0",
+    "deno": "2.9.8",
+    "solver_scripts_present": true,
+    "no_media_urls_supplied": true,
+    "youtube_challenge_solving_tested": false
+  },
+  "collected_sources": [
+    {
+      "filename": "yt-dlp-2026.10.26.tar.gz",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp.tar.gz",
+      "sha256": "21f942d258d25cc4e60b4982a25c423460f0bebb835f38e6dfd1fcb140087f95",
+      "publisher_hash_checked": true,
+      "complete_corresponding_source": false
+    },
+    {
+      "filename": "ffmpeg-f1acb0a266.tar.gz",
+      "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/f1acb0a2666c78d92688f4c3d2803a132f5590f6",
+      "sha256": "3d9e59cb878618b9a334d2ce752fa6d9c6896bff39947bc3c3d299e63088f68d",
+      "publisher_hash_checked": false,
+      "complete_corresponding_source": false
+    },
+    {
+      "filename": "ffmpeg-build-recipes-2026-11-12.tar.gz",
+      "url": "https://codeload.github.com/FFmpeg-Builds/FFmpeg-Builds/tar.gz/refs/tags/autobuild-2026-11-12-15-40",
+      "sha256": "2b336d4b14e0ca980deac31154ca7aac647501416d944dc34303f0e481f4db58",
+      "publisher_hash_checked": false,
+      "complete_corresponding_source": false
+    },
+    {
+      "filename": "deno-v2.9.8.tar.gz",
+      "url": "https://codeload.github.com/denoland/deno/tar.gz/refs/tags/v2.9.8",
+      "sha256": "1e7c94089b077ca9b8ee1528a37793b47a476336bc2e3e902381cb528055f0be",
+      "publisher_hash_checked": false,
+      "complete_corresponding_source": false
+    }
+  ],
+  "local_build": {
+    "date": "2026-11-19",
+    "path": "dist/AudioScribe/AudioScribe.exe",
+    "pyinstaller_succeeded": true,
+    "window_launch_confirmed": true,
+    "inter_resources_and_licence_hash_verified": true,
+    "archived_font_loader_registered_packaged_files_in_local_probe": true,
+    "private_fonts_without_installed_inter_verified": false,
+    "preferences_unchanged": true,
+    "visual_review_complete": true,
+    "manual_single_audio_download_passed": true,
+    "manual_single_video_download_passed": true,
+    "manual_checks_reported_by": "user",
+    "release_zip_created": false
+  }
+}

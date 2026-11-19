@@ -1,0 +1,4 @@
+# Keep deliberate font resources and upstream notices byte-identical to their inputs.
+audioscribe/resources/fonts/*.ttf binary
+# Upstream licence text includes original trailing spaces; preserve it verbatim.
+packaging/notices/upstream/* -text -whitespace

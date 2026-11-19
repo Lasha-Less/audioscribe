@@ -1,0 +1,68 @@
+{
+  "python": {
+    "path": "python/LICENSE.txt",
+    "source": "https://www.python.org/downloads/release/python-3145/",
+    "sha256": null,
+    "reviewed": false
+  },
+  "tcl_tk": {
+    "path": "python/TCL-TK-LICENSES.txt",
+    "source": "https://www.python.org/downloads/release/python-3145/",
+    "sha256": null,
+    "reviewed": false
+  },
+  "microsoft_runtime": {
+    "path": "python/MICROSOFT-RUNTIME-NOTICES.txt",
+    "source": "https://www.python.org/downloads/release/python-3145/",
+    "sha256": null,
+    "reviewed": false
+  },
+  "yt_dlp": {
+    "path": "yt-dlp/LICENSES.txt",
+    "source": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26",
+    "sha256": null,
+    "reviewed": false
+  },
+  "yt_dlp_third_party": {
+    "path": "yt-dlp/THIRD-PARTY-LICENSES.txt",
+    "source": "https://github.com/yt-dlp/yt-dlp/blob/2026.10.26/THIRD_PARTY_LICENSES.txt",
+    "sha256": null,
+    "reviewed": false
+  },
+  "yt_dlp_corresponding_source": {
+    "path": "sources/yt-dlp-complete-corresponding-source.tar.xz",
+    "source": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26",
+    "sha256": null,
+    "reviewed": false
+  },
+  "ffmpeg": {
+    "path": "ffmpeg/LICENSES.txt",
+    "source": "https://ffmpeg.org/legal.html",
+    "sha256": null,
+    "reviewed": false
+  },
+  "ffmpeg_corresponding_source": {
+    "path": "sources/ffmpeg-complete-corresponding-source.tar.xz",
+    "source": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-11-12-15-40",
+    "sha256": null,
+    "reviewed": false
+  },
+  "ffmpeg_build_recipe": {
+    "path": "ffmpeg/BUILD-CONFIGURATION-AND-SOURCES.txt",
+    "source": "https://github.com/FFmpeg-Builds/FFmpeg-Builds",
+    "sha256": null,
+    "reviewed": false
+  },
+  "deno": {
+    "path": "deno/LICENSE.txt",
+    "source": "https://github.com/denoland/deno/blob/v2.9.8/LICENSE.md",
+    "sha256": null,
+    "reviewed": false
+  },
+  "deno_third_party": {
+    "path": "deno/THIRD-PARTY-LICENSES.txt",
+    "source": "https://docs.deno.com/runtime/reference/cli/",
+    "sha256": null,
+    "reviewed": false
+  }
+}
