@@ -16,3 +16,16 @@ Thumbs.db
 
 # Runtime outputs
 outputs/
+
+# Packaging inputs and outputs
+.venv-build/
+build/
+dist/
+packaging/vendor/
+
+# Personal preferences and authentication files
+settings.json
+cookies*.txt
+cookies*.json
+*.cookies
+downloads/

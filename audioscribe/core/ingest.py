@@ -1,3 +1,5 @@
+"""Expose the shared ingest workflow and stable interface result contract."""
+
 from __future__ import annotations
 from audioscribe.core import jobs as core_jobs
 
@@ -7,6 +9,7 @@ from typing import Any, Callable, Dict, List, Optional
 from datetime import datetime, timezone
 from audioscribe.storage.memory_job_store import InMemoryJobStore
 from audioscribe.storage.job_store import JobStore
+from audioscribe.core.config import Settings, validate_cookie_settings
 import re
 
 
@@ -50,6 +53,7 @@ def ingest(
     store: Optional[JobStore] = None,
     *,
     media_type: str = "audio",
+    settings: Settings | None = None,
 ) -> Dict[str, Any]:
     """
     Core/UI contract entry point.
@@ -59,9 +63,12 @@ def ingest(
     - Runs download+verify sequentially (existing jobs pipeline)
     - Emits progress events (coarse-grained for now)
     - Returns stable JSON keys
+    - Accepts resolved cookie settings; never loads saved interface preferences
     """
     if media_type not in {"audio", "video"}:
         raise ValueError(f"Unsupported media type: {media_type}")
+    if settings is not None:
+        validate_cookie_settings(settings)
     urls = _split_inputs(inputs)
 #    _ = str(Path(output_dir).expanduser().resolve())  # reserved for later (UI uses it)
 
@@ -121,6 +128,7 @@ def ingest(
         output_dir=output_dir,
         media_type=media_type,
         on_event=on_event,
+        settings=settings,
     )
     src_items = job_summary.get("items") or []
 

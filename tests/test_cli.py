@@ -1,14 +1,29 @@
+"""Check CLI result contracts with isolated preferences and no network calls."""
+
 import json
+import os
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
 from typer.testing import CliRunner
 
 from audioscribe.cli import app
+from audioscribe.core.config import Settings
 
 
 class CliTests(unittest.TestCase):
+    """Preserve existing CLI behavior when saved preferences are absent."""
+
     def setUp(self):
+        """Keep CLI preference reads away from the user's real settings."""
+        temporary = TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        environment = patch.dict(os.environ, {
+            "LOCALAPPDATA": temporary.name, "AUDIOSCRIBE_COOKIES_FROM_BROWSER": "",
+        })
+        environment.start()
+        self.addCleanup(environment.stop)
         self.runner = CliRunner()
 
     def test_success_returns_zero_and_passes_options_to_ingest(self):
@@ -39,6 +54,7 @@ class CliTests(unittest.TestCase):
             inputs=[url],
             output_dir="chosen folder",
             allow_playlist=True,
+            settings=Settings(),
         )
         payload, _ = json.JSONDecoder().raw_decode(result.stdout)
         self.assertEqual(payload, response)

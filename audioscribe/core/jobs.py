@@ -20,8 +20,10 @@ from typing import Callable, Iterable
 #from uuid import uuid4
 from urllib.parse import urlparse, parse_qs
 from audioscribe.core.verification_schema import normalize_verification
-from audioscribe.core.config import get_settings
+from audioscribe.core.config import Settings, cookie_arguments, get_settings, validate_cookie_settings
 from audioscribe.core.metadata import extract_source_info, normalize_source_metadata
+from audioscribe.core.cookie_guidance import cookie_failure_guidance, unique_cookie_warnings
+from audioscribe.core.tools import ToolNotFoundError, subprocess_options, yt_dlp_command
 from audioscribe.storage.job_store import JobStore
 from audioscribe.storage.memory_job_store import InMemoryJobStore
 
@@ -69,34 +71,52 @@ def _is_playlist_url(url: str) -> bool:
     return "list=" in (url or "")
 
 
+def _tool_debug(settings, *, stdout="", stderr="", error=None) -> dict:
+    """Classify cookie diagnostics before excluding potentially sensitive raw output."""
+    guidance = cookie_failure_guidance(settings, stdout=stdout, stderr=stderr, error=error)
+    if settings.cookies_from_browser or getattr(settings, "cookies_file", None):
+        debug = {"message": "Raw tool diagnostics omitted while cookies are enabled."}
+        if guidance:
+            debug["guidance"] = guidance
+        return debug
+    if error is not None:
+        return {"error": str(error)}
+    return {"stdout_tail": (stdout or "")[-400:], "stderr_tail": (stderr or "")[-400:]}
+
+
 def _expand_playlist_to_video_urls(url: str, settings) -> tuple[list[str], dict | None]:
     """
     Returns (video_urls, debug)
     - video_urls: list of canonical watch URLs
     - debug: optional debug info if expansion fails
     """
-    cmd = [
-        "yt-dlp",
-        "--flat-playlist",
-        "--print", "id",
-        *(["--cookies-from-browser", settings.cookies_from_browser] if settings.cookies_from_browser else []),
-        url,
-    ]
-
     try:
-        completed = subprocess.run(cmd, capture_output=True, text=True, check=True)
+        cmd = [
+            *yt_dlp_command(),
+            "--flat-playlist",
+            "--print", "id",
+            *cookie_arguments(settings),
+            url,
+        ]
+        completed = subprocess.run(
+            cmd, capture_output=True, text=True, check=True, encoding="utf-8", errors="replace",
+            **subprocess_options(),
+        )
+    except ToolNotFoundError as error:
+        return [], {"message": str(error)}
     except subprocess.CalledProcessError as e:
+        debug = _tool_debug(settings, error=e)
         debug = {
-            "message": "playlist expansion failed",
-            "stdout_tail": (e.stdout or "")[-400:],
-            "stderr_tail": (e.stderr or "")[-400:],
+            **debug,
+            "message": debug.get("guidance") or "playlist expansion failed",
         }
         return [], debug
     except FileNotFoundError:
         debug = {"message": "yt-dlp not found. Is it installed in this venv?"}
         return [], debug
     except Exception as e:
-        debug = {"message": "playlist expansion error", "error": str(e)}
+        debug = _tool_debug(settings, error=e)
+        debug["message"] = debug.get("guidance") or "playlist expansion error"
         return [], debug
 
     ids = [line.strip() for line in (completed.stdout or "").splitlines() if line.strip()]
@@ -233,6 +253,7 @@ def _build_download_command(
     out_template: str,
     media_type: str = "audio",
 ) -> list[str]:
+    """Build audio/video options using shared tool locations and resolved cookies."""
     if media_type == "audio":
         format_options = [
             "-x",
@@ -247,29 +268,26 @@ def _build_download_command(
         raise ValueError(f"Unsupported media type: {media_type}")
 
     return [
-        "yt-dlp",
+        *yt_dlp_command(),
         "--encoding", "utf-8",
         "--no-playlist",
         "--windows-filenames",
         *(
             ["--extractor-args", "youtube:player_client=android"]
-            if not settings.cookies_from_browser
+            if not settings.cookies_from_browser and not getattr(settings, "cookies_file", None)
             else []
         ),
         *format_options,
         "--print", "before_dl:url",
         "--print", "after_move:filepath",
         "-o", out_template,
-        *(
-            ["--cookies-from-browser", settings.cookies_from_browser]
-            if settings.cookies_from_browser
-            else []
-        ),
+        *cookie_arguments(settings),
         url,
     ]
 
 
 def _run_download(cmd: list[str]) -> subprocess.CompletedProcess:
+    """Capture tool output and failures without opening a packaged Windows console."""
     return subprocess.run(
         cmd,
         check=True,
@@ -277,6 +295,7 @@ def _run_download(cmd: list[str]) -> subprocess.CompletedProcess:
         text=True,
         encoding="utf-8",
         errors="replace",
+        **subprocess_options(),
     )
 
 
@@ -327,14 +346,16 @@ def _build_download_failure_item(
     message: str,
     errors: list[str],
     debug: dict | None = None,
+    warnings: list[str] | None = None,
 ) -> dict:
+    """Keep distinct metadata warnings without repeating guidance in the failure message."""
     item["message"] = message
     item["debug"] = debug
     item["verification"] = normalize_verification(
         status="failed",
         path=None,
         metrics=None,
-        warnings=[],
+        warnings=unique_cookie_warnings(warnings or [], error_message=message),
         errors=errors,
     )
     return item
@@ -444,6 +465,9 @@ def _process_one_url(
 ) -> dict:
     """
     Download and verify one audio or video item.
+
+    Metadata-only cookie failures remain warnings if the media download succeeds.
+    Failed downloads keep their own diagnosis, independent of metadata warnings.
     """
     item = _make_initial_item(job_id=job_id, index=index, url=url)
     item.update({
@@ -453,45 +477,56 @@ def _process_one_url(
     })
 
     source_info = {}
+    metadata_warnings = []
     try:
-        source_info = extract_source_info(url, settings)
-    except Exception:
+        source_info = extract_source_info(url, settings, on_warning=metadata_warnings.append)
+    except Exception as error:
         source_info = {}
-
-    cmd = _build_download_command(
-        url=url,
-        settings=settings,
-        out_template=out_template,
-        media_type=media_type,
-    )
+        guidance = cookie_failure_guidance(settings, error=error)
+        if guidance:
+            metadata_warnings.append(f"Metadata lookup: {guidance}")
 
     try:
+        cmd = _build_download_command(
+            url=url,
+            settings=settings,
+            out_template=out_template,
+            media_type=media_type,
+        )
         completed = _run_download(cmd)
+    except ToolNotFoundError as error:
+        return _build_download_failure_item(
+            item=item, message=str(error), errors=[str(error)], warnings=metadata_warnings,
+        )
     except FileNotFoundError:
         return _build_download_failure_item(
             item=item,
             message="yt-dlp not found. Is it installed in this venv?",
             errors=["yt-dlp not found"],
+            warnings=metadata_warnings,
         )
     except subprocess.CalledProcessError as e:
+        debug = _tool_debug(settings, error=e)
+        message = debug.get("guidance") or "yt-dlp failed"
         return _build_download_failure_item(
             item=item,
-            message="yt-dlp failed",
-            errors=["yt-dlp failed"],
-            debug={
-                "stdout_tail": (e.stdout or "")[-400:],
-                "stderr_tail": (e.stderr or "")[-400:],
-            },
+            message=message,
+            errors=[message],
+            debug=debug,
+            warnings=metadata_warnings,
         )
     except Exception as e:
+        debug = _tool_debug(settings, error=e)
         return _build_download_failure_item(
             item=item,
-            message="download failed",
-            errors=[str(e)],
-            debug={"error": str(e)},
+            message=debug.get("guidance") or "download failed",
+            errors=[debug.get("guidance") or debug.get("error") or "Download tool failed while using cookies."],
+            debug=debug,
+            warnings=metadata_warnings,
         )
 
     file_path = _parse_download_stdout(completed.stdout)
+    download_guidance = cookie_failure_guidance(settings, stderr=completed.stderr)
     file_path, file_exists = _resolve_download_path(
         file_path,
         url,
@@ -501,10 +536,7 @@ def _process_one_url(
 
     debug = None
     if not file_exists:
-        debug = {
-            "stdout_tail": (completed.stdout or "")[-400:],
-            "stderr_tail": (completed.stderr or "")[-400:],
-        }
+        debug = _tool_debug(settings, stdout=completed.stdout, stderr=completed.stderr)
 
     metadata = normalize_source_metadata(
         source_info,
@@ -525,6 +557,12 @@ def _process_one_url(
             file_path,
             media_type=media_type,
         )
+    verification_payload.setdefault("warnings", []).extend(metadata_warnings)
+    if download_guidance:
+        verification_payload["warnings"].append(download_guidance)
+    verification_payload["warnings"] = unique_cookie_warnings(verification_payload["warnings"])
+    if verification_payload["status"] == "ok" and verification_payload["warnings"]:
+        verification_payload["status"] = "warning"
 
     item.update({
         "file_path": file_path,
@@ -661,8 +699,12 @@ def process_job(
     output_dir: str | Path = "outputs",
     media_type: str = "audio",
     on_event: Callable[[dict], None] | None = None,
+    settings: Settings | None = None,
 ) -> dict:
-    """Download and verify the URLs belonging to an existing job."""
+    """Download and verify a job using explicit settings or legacy environment cookies.
+
+    Saved desktop preferences are resolved by interfaces, never by this function.
+    """
     if media_type not in {"audio", "video"}:
         raise ValueError(f"Unsupported media type: {media_type}")
     active_store = store if store is not None else _DEFAULT_STORE
@@ -680,7 +722,8 @@ def process_job(
             job_id, "no urls in job", ["no urls in job"]
         )
 
-    settings = get_settings()
+    settings = settings if settings is not None else get_settings()
+    validate_cookie_settings(settings)
     input_urls_count = len(urls)
 
     work_urls, resolution_errors, blocked = _resolve_work_urls(

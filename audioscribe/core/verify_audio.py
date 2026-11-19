@@ -1,8 +1,11 @@
+"""Verify downloaded media using the shared source/bundle FFprobe resolver."""
+
 from __future__ import annotations
 
 import json
 import subprocess
 from pathlib import Path
+from audioscribe.core.tools import ToolNotFoundError, resolve_tool, subprocess_options
 
 from audioscribe.core.models import (
     VerificationMetrics,
@@ -16,7 +19,7 @@ def verify_media(
     *,
     media_type: str = "audio",
 ) -> VerificationResult:
-    """Verify audio or video using ffprobe."""
+    """Verify audio or video using resolved FFprobe, returning structured tool errors."""
     if media_type not in {"audio", "video"}:
         raise ValueError(f"Unsupported media type: {media_type}")
     mp3_path = Path(mp3_path)
@@ -27,23 +30,25 @@ def verify_media(
             errors=[f"File not found: {mp3_path}"],
         )
 
-    cmd = [
-        "ffprobe",
-        "-v", "error",
-        "-print_format", "json",
-        "-show_format",
-        "-show_streams",
-        str(mp3_path),
-    ]
-
     try:
+        cmd = [
+            resolve_tool("ffprobe"),
+            "-v", "error",
+            "-print_format", "json",
+            "-show_format",
+            "-show_streams",
+            str(mp3_path),
+        ]
         result = subprocess.run(
             cmd,
             capture_output=True,
             text=True,
             encoding="utf-8",
             errors="replace",
+            **subprocess_options(),
         )
+    except ToolNotFoundError as error:
+        return VerificationResult(status=VerificationStatus.FAILED, errors=[str(error)])
     except FileNotFoundError:
         return VerificationResult(
             status=VerificationStatus.FAILED,

@@ -1,3 +1,5 @@
+"""Verify media stream rules independently of installed development executables."""
+
 import json
 import unittest
 from pathlib import Path
@@ -21,6 +23,7 @@ class VideoVerificationTests(unittest.TestCase):
         )
         with (
             patch.object(Path, "exists", return_value=True),
+            patch("audioscribe.core.verify_audio.resolve_tool", return_value="ffprobe"),
             patch(
                 "audioscribe.core.verify_audio.subprocess.run",
                 return_value=completed,

@@ -1,14 +1,26 @@
+"""Extract source metadata using the same cookie choice as the download workflow."""
+
 from pathlib import Path
 import subprocess
 import json
+from typing import Callable
+from audioscribe.core.config import cookie_arguments
+from audioscribe.core.cookie_guidance import cookie_failure_guidance
+from audioscribe.core.tools import subprocess_options, yt_dlp_command
 
 
-def extract_source_info(url: str, settings) -> dict:
+def extract_source_info(url: str, settings, *, on_warning: Callable[[str], None] | None = None) -> dict:
+    """Return metadata and optionally report safe cookie guidance from tool warnings.
+
+    Subprocess failures propagate for the workflow to classify before suppressing
+    raw diagnostics. The optional callback receives fixed text, never tool output.
+    All tool locations come from the shared source/bundle resolver.
+    """
     cmd = [
-        "yt-dlp",
+        *yt_dlp_command(),
         "--dump-single-json",
         "--skip-download",
-        *(["--cookies-from-browser", settings.cookies_from_browser] if settings.cookies_from_browser else []),
+        *cookie_arguments(settings),
         url,
     ]
 
@@ -19,7 +31,11 @@ def extract_source_info(url: str, settings) -> dict:
         text=True,
         encoding="utf-8",
         errors="replace",
+        **subprocess_options(),
     )
+    guidance = cookie_failure_guidance(settings, stderr=completed.stderr)
+    if guidance and on_warning is not None:
+        on_warning(f"Metadata lookup: {guidance}")
     return json.loads(completed.stdout)
 
 

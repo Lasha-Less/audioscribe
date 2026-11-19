@@ -1,3 +1,5 @@
+"""Provide CLI commands and resolve per-user preferences before calling the core."""
+
 from __future__ import annotations
 from pathlib import Path
 import typer
@@ -6,6 +8,7 @@ import json
 from audioscribe.core.ingest import ingest as core_ingest
 from audioscribe.core.verification_schema import normalize_verification
 from audioscribe.core.verify_audio import verify_audio
+from audioscribe.core.config import load_saved_settings, resolve_cookie_settings, validate_cookie_settings
 from dataclasses import asdict, is_dataclass
 from enum import Enum
 
@@ -39,17 +42,22 @@ def ingest_cmd(
         "--allow-playlist",
         help="Allow downloading multiple items when a playlist is detected/expanded.",
     ),
-    output_dir: str = typer.Option(
-        str(Path.home() / "Downloads" / "AudioScribe"),
+    output_dir: str | None = typer.Option(
+        None,
         "--output-dir",
         help="Directory where audio files are saved.",
     ),
+    cookie_mode: str | None = typer.Option(None, "--cookie-mode", help="Cookie mode: none, browser, or file."),
+    cookies_from_browser: str | None = typer.Option(None, "--cookies-from-browser", help="Read cookies from this browser."),
+    cookies_file: str | None = typer.Option(None, "--cookies-file", help="Use an external Netscape cookies file."),
 ):
-    """Ingest URLs."""
+    """Download audio, applying explicit arguments over saved preferences."""
+    output_dir, settings = _download_preferences(output_dir, cookie_mode, cookies_from_browser, cookies_file)
     result = core_ingest(
         inputs=urls,
         output_dir=output_dir,
         allow_playlist=allow_playlist,
+        settings=settings,
     )
 
     print(json.dumps(result, indent=2, ensure_ascii=False))
@@ -66,18 +74,23 @@ def video_cmd(
         "--allow-playlist",
         help="Allow downloading multiple items from a playlist.",
     ),
-    output_dir: str = typer.Option(
-        str(Path.home() / "Downloads" / "AudioScribe"),
+    output_dir: str | None = typer.Option(
+        None,
         "--output-dir",
         help="Directory where video files are saved.",
     ),
+    cookie_mode: str | None = typer.Option(None, "--cookie-mode", help="Cookie mode: none, browser, or file."),
+    cookies_from_browser: str | None = typer.Option(None, "--cookies-from-browser", help="Read cookies from this browser."),
+    cookies_file: str | None = typer.Option(None, "--cookies-file", help="Use an external Netscape cookies file."),
 ):
-    """Download videos from individual URLs or playlists."""
+    """Download video, applying explicit arguments over saved preferences."""
+    output_dir, settings = _download_preferences(output_dir, cookie_mode, cookies_from_browser, cookies_file)
     result = core_ingest(
         inputs=urls,
         output_dir=output_dir,
         allow_playlist=allow_playlist,
         media_type="video",
+        settings=settings,
     )
 
     print(json.dumps(result, indent=2, ensure_ascii=False))
@@ -86,6 +99,24 @@ def video_cmd(
         print(f"job_id={result['job_id']}")
 
     raise typer.Exit(code=0 if result.get("ok") else 1)
+
+
+def _download_preferences(output_dir, cookie_mode, cookies_from_browser, cookies_file):
+    """Resolve invocation-only overrides and reject invalid active cookies before work."""
+    saved = load_saved_settings()
+    try:
+        settings = resolve_cookie_settings(
+            saved, cookie_mode=cookie_mode,
+            cookies_from_browser=cookies_from_browser, cookies_file=cookies_file,
+        )
+        active_mode = cookie_mode or (
+            "browser" if cookies_from_browser is not None
+            else "file" if cookies_file is not None else saved.cookie_mode
+        )
+        validate_cookie_settings(settings, mode=active_mode)
+    except ValueError as error:
+        raise typer.BadParameter(str(error)) from error
+    return output_dir if output_dir is not None else saved.output_dir, settings
 
 
 @app.command("gui")
