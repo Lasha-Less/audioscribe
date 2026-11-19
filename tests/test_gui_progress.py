@@ -19,6 +19,8 @@ class GuiProgressTests(unittest.TestCase):
             setattr(self.window, name, tk.StringVar(master=self.tcl))
         self.window.progress_bar = Mock()
         self.window.download_button = Mock()
+        self.window.settings_button = Mock()
+        self.window.media_selector = Mock()
         self.window.append_result = Mock()
         self.window.show_results = Mock()
 
@@ -32,6 +34,7 @@ class GuiProgressTests(unittest.TestCase):
         self.assertEqual(self.window.status.get(), 'Downloading 2 of 10')
         self.window.progress_bar.configure.assert_called_with(maximum=10, value=1)
         self.window.root.after.assert_called_once()
+        self.window.settings_button.configure.assert_not_called()
 
     def test_failed_item_advances_the_processed_count(self):
         self.window.display_progress({
@@ -54,6 +57,7 @@ class GuiProgressTests(unittest.TestCase):
         self.assertFalse(self.window.busy)
         self.assertEqual(self.window.status.get(), 'Completed with errors')
         self.window.download_button.configure.assert_called_with(state=tk.NORMAL, text='Download')
+        self.window.settings_button.configure.assert_called_with(state=tk.NORMAL)
         self.assertEqual(self.window.completed_count.get(), 'Successful: 1  |  Failed: 1')
 
     def test_worker_forwards_progress_and_then_final_result(self):
@@ -73,6 +77,7 @@ class GuiProgressTests(unittest.TestCase):
         self.window.check_download()
         self.assertFalse(self.window.busy)
         self.assertEqual(self.window.status.get(), 'Failed')
+        self.window.settings_button.configure.assert_called_with(state=tk.NORMAL)
         self.window.show_results.assert_called_once_with('Download failed:\ntest failure')
 
     def test_job_events_do_not_overwrite_item_progress(self):
@@ -108,11 +113,14 @@ class GuiProgressTests(unittest.TestCase):
         self.window._show_notice.assert_called_once()
         self.window.root.destroy.assert_not_called()
 
-    def test_body_font_prefers_abeezee_and_handles_missing_fonts(self):
-        with patch('audioscribe.gui.tkfont.families', return_value=('Trebuchet MS', 'ABeeZee')):
-            self.assertEqual(_choose_body_font(self.window.root), 'ABeeZee')
+    def test_body_font_prefers_inter_and_handles_missing_fonts(self):
+        """Prefer Inter case-insensitively and fall back to regular-capable families."""
+        with patch('audioscribe.gui.tkfont.families', return_value=('Segoe UI', 'inter')):
+            self.assertEqual(_choose_body_font(self.window.root), 'inter')
         with patch('audioscribe.gui.tkfont.families', return_value=('Trebuchet MS',)):
             self.assertEqual(_choose_body_font(self.window.root), 'Trebuchet MS')
+        with patch('audioscribe.gui.tkfont.families', return_value=('Arial Rounded MT Bold', 'Segoe UI')):
+            self.assertEqual(_choose_body_font(self.window.root), 'Segoe UI')
         with patch('audioscribe.gui.tkfont.families', return_value=()), \
              patch('audioscribe.gui.tkfont.nametofont') as default:
             default.return_value.actual.return_value = 'System Sans'
