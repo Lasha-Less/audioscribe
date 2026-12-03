@@ -1,0 +1,23 @@
+{
+  "candidate": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\app-only-text-menus-20261127\\output\\AudioScribe",
+  "files": 1026,
+  "bytes": 28420590,
+  "executable_sha256": "24c3f0cde7901d28f69346e9406a59e184f0ab0af7094a2dcfc5595bf954f244",
+  "agreement_sha256": "ce091c10493bef78040bc8e46e69ffee0856e6e80ab5e2b33f9f0806265b2959",
+  "agreement_unchanged": true,
+  "menu_helper_in_PYZ": true,
+  "approved_FFmpeg_sentence_in_built_preflight": true,
+  "external_processes_run": 0,
+  "output_and_embedded_resource_inventory": "passed; external tools/sources/private files/UCRT/EPS excluded; VC DLLs/fonts/notices retained",
+  "seven_previous_builds_and_real_settings_acceptance_preserved": true,
+  "tests": {
+    "focused": 43,
+    "full_suite": 208,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0
+  },
+  "manual_visual_review": "pending",
+  "GUI_launched_for_manual_review": false,
+  "release_zip_created": false
+}

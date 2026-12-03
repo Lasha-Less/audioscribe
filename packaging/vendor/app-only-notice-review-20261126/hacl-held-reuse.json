@@ -1,0 +1,19 @@
+{
+  "held_archive": "packaging\\vendor\\redistribution\\audit-20261120\\Python-3.14.10.tar.xz",
+  "exact_git_blob_matches": [
+    "Hacl_HMAC.c",
+    "Hacl_Hash_Blake2b.c",
+    "Hacl_Hash_Blake2b_Simd256.c",
+    "Hacl_Hash_Blake2b_Simd256_universal2.c",
+    "Hacl_Hash_Blake2s.c",
+    "Hacl_Hash_Blake2s_Simd128.c",
+    "Hacl_Hash_Blake2s_Simd128_universal2.c",
+    "Hacl_Hash_MD5.c",
+    "Hacl_Hash_SHA1.c",
+    "Hacl_Hash_SHA2.c",
+    "Hacl_Hash_SHA3.c",
+    "Hacl_Streaming_HMAC.c",
+    "Lib_Memzero0.c"
+  ],
+  "different": []
+}

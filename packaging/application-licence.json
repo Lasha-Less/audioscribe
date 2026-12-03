@@ -1,0 +1,10 @@
+{
+  "spdx": "MIT",
+  "path": "LICENSE",
+  "sha256": "00baa113a0c889580b325e967d26e215901d1b8fae7cb72232148019230c2678",
+  "copyright": "Copyright (c) 2026 Lasha Less",
+  "ownership_basis": "Explicit user-confirmed copyright declaration in the MIT implementation handoff; not inferred from Git username or commit authorship.",
+  "decision": "The user selected MIT for AudioScribe own code, including commercial reuse.",
+  "scope": "AudioScribe own code only. Third-party material retains its original terms. The adopted Microsoft-component conditions and acceptance behavior remain separate and unchanged.",
+  "implementation": "Root LICENSE is required, hash-checked and copied unchanged by the app-only profile. Earlier builds are preserved and do not gain this file retroactively."
+}

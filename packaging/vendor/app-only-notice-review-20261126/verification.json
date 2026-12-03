@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "original_documents_verified": 30,
+  "original_response_files_verified": 22,
+  "all_candidate_files_preserved": 953,
+  "accepted_files_preserved": 1019,
+  "experiment_files_preserved": 1978,
+  "preexisting_project_files_preserved": 106,
+  "Tcl_Tk_files_scanned": 926,
+  "Python_library_source_files_scanned": 304,
+  "native_static_and_build_mapping_checks": true,
+  "bootloader_and_7_runtime_sources_match_pinned_wheel": true,
+  "original_upstream_files_with_trailing_whitespace_preserved": [
+    "packaging/notices/app-only/python/LICENSE-installed.txt",
+    "packaging/notices/app-only/pyinstaller/COPYING-6.22.3.txt"
+  ],
+  "legacy_release_inventory_unchanged": true,
+  "VC_review_pending": true,
+  "overall_release_ready": false,
+  "application_tests_GUI_launch_builds": "Not performed; no application/build change"
+}

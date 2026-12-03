@@ -40,6 +40,14 @@ snapshot or plain FFmpeg source alone is not a complete source package.
 Relevant LGPLv3/GPLv3 texts are included as upstream references; the actual build
 inventory determines the complete applicable terms. Do not restrict replacement
 of the shared libraries or remove upstream notices.
+The final reviewed notice bundle is staged at ffmpeg/NOTICES-F4.html, with
+original permissions, credits, dated changes and library-replacement directions.
+The reviewed complete source archive is a separate, byte-identical FFmpeg source
+companion asset. Release-specific licenses/SOURCE-ACCESS.txt identifies its exact
+filename, release ID, byte size, SHA-256 and download location, plus the matching
+build-recipe companion. The scoped Windows source and reproducible changes are
+indexed inside the source archive; original broader archives remain outside delivery. FFmpeg local
+preparation is complete, without claiming a full source rebuild or product release.
 https://ffmpeg.org/legal.html
 https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-11-12-15-40
 
@@ -51,9 +59,17 @@ https://github.com/denoland/deno/releases/tag/v2.9.8
 
 Versioned first-party texts and yt-dlp third-party notices are included under
 upstream/. They do not replace the actual binary-specific redistribution review.
-Reviewed corresponding-source archives are included under licenses/sources/.
+Release-set assembly requires every declared notice AND source role to be reviewed,
+present and hash-correct. Notices remain in the runnable ZIP; required source
+inputs become clearly named tool-grouped companions, never silently omitted.
+The 2026-11-20 collection remains incomplete: partial source
+archives and notice bundles are not evidence of complete corresponding source.
 The builder refuses to assemble a ZIP if required materials are absent,
-unreviewed, or do not match their locally recorded checksums.
+unreviewed, or do not match their locally recorded checksums. Missing or mismatched
+companions also prevent completion. Publish the entire matching set together with
+source access at no additional charge. For offline redistribution, transfer the
+program ZIP and all matching companions together, retaining these notices and
+source directions. Sources need not be downloaded or extracted just to run the app.
 
 AudioScribe's own public-release licence has not yet been selected. No new licence
 for AudioScribe is granted by these third-party notices. Resolve this before

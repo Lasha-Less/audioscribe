@@ -1,0 +1,31 @@
+{
+  "status": "approved by project owner",
+  "recorded_date": "2026-12-03",
+  "authority": "Explicit user approval in the planning conversation",
+  "candidate_id": "20261203-rc1",
+  "artifact": {
+    "filename": "AudioScribe-windows-x64-app-only-20261203-rc1.zip",
+    "path": "dist/release-candidates/20261203-rc1/AudioScribe-windows-x64-app-only-20261203-rc1.zip",
+    "bytes": 12710856,
+    "sha256": "84c4723bdb60f70e658d5df31606c27a32cfd4d2d909f59707fd61cbf5ee3a2a"
+  },
+  "candidate_manifest": {
+    "path": "packaging/reviewed-candidate-20261203-rc1.json",
+    "sha256": "d372c65384f062337c93bd0c300efab7cb5f25046a9581105aecf6de7ecd8054"
+  },
+  "candidate_manifest_sha256": "d372c65384f062337c93bd0c300efab7cb5f25046a9581105aecf6de7ecd8054",
+  "decision": "Approve this exact reviewed rc1 artifact and pinned manifest; carry forward completed evidence and the two resolved review findings.",
+  "existing_verification": {
+    "path": "packaging/release-verification-20261203.json",
+    "sha256": "3541a9f483fc165642cb80d1510100f1df135e9d0325df8e2a3d8fa97775f8d1"
+  },
+  "recent_fixes": "Windows checkout byte preservation and candidate-specific public assembly/receipt binding reviewed; existing 29 affected checks and full pending checkout evidence reused, not rerun.",
+  "guidelines_review": "Coding_guidelines_1.docx reviewed; no further concrete release-blocking defect established. Material follow-ups are deferred in BACKLOG.md.",
+  "font_measurement": "Deferred follow-up, non-blocking, not measured or passed.",
+  "authorization_limits": [
+    "Do not rebuild or replace artifacts",
+    "No commit, push, merge or publication is authorized by recording this approval",
+    "No new functional/manual pass or legal guarantee is asserted"
+  ],
+  "publication_status": "Not published; release approval and publication permission are distinct."
+}

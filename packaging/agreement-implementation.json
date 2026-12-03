@@ -1,0 +1,414 @@
+{
+  "adoption": "explicit user project decision; not a legal-sufficiency guarantee",
+  "reviewed_basis": [
+    "VS Community 2022 sections 4, 7, 10, 13 and 14",
+    "Python original Windows notice"
+  ],
+  "implementation_delivered": true,
+  "manual_visual_acceptance": "passed by user: wording, appearance, window behavior, scrolling, buttons, licence selector and full-document reading",
+  "overall_release_ready": false,
+  "legacy_gate_unchanged": true,
+  "verification": {
+    "tests_run": 179,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "focused_agreement_tests": 19,
+    "static": {
+      "passed": true,
+      "candidate": {
+        "path": "packaging/vendor/agreement-refinement-20261127/output/AudioScribe/AudioScribe.exe",
+        "bytes": 2426079,
+        "sha256": "da770b1695b3bde72452f8558af13b06657ffb5ab5422b663dcdd5a272cef0c4"
+      },
+      "folder_files": 989,
+      "folder_bytes": 28187110,
+      "policy": {
+        "EPS_absent": 2,
+        "UCRT_API_sets_absent": 43,
+        "actual_assembly_removals": [
+          [
+            "_tk_data\\images\\logo.eps",
+            "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\logo.eps",
+            "DATA"
+          ],
+          [
+            "_tk_data\\images\\pwrdLogo.eps",
+            "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\pwrdLogo.eps",
+            "DATA"
+          ]
+        ],
+        "external_tools_absent": true,
+        "VC_DLLs_retained": true
+      },
+      "agreement_digest": "ce091c10493bef78040bc8e46e69ffee0856e6e80ab5e2b33f9f0806265b2959",
+      "original_documents_verified": 31,
+      "matching_previous_native_font_Tk_files": 944,
+      "current_README_copied": true,
+      "no_preaccepted_record_in_package": true,
+      "preservation": {
+        "dist/AudioScribe": 1019,
+        "packaging/vendor/gui-ucrt-experiment-20261126": 1978,
+        "packaging/vendor/gui-eps-ucrt-candidate-20261126": 1022,
+        "packaging/vendor/agreement-candidate-20261127": 1024,
+        "packaging/notices/app-only": 32
+      },
+      "real_preferences_and_acceptance_unchanged": true,
+      "release_gate_unchanged": true,
+      "manual_visual_review": "pending",
+      "clean_Windows_without_Inter": "pending",
+      "instrumented_entry": false,
+      "workspace_logical_bytes": 38068527
+    },
+    "real_EXE_smoke": {
+      "passed": true,
+      "checks": [
+        {
+          "phase": "missing",
+          "expected_window": "Microsoft component conditions",
+          "observed_titles": [
+            "Microsoft component conditions"
+          ],
+          "exit_code": 0,
+          "temporary_preferences_unchanged": true,
+          "acceptance_unchanged_on_close": true,
+          "acceptance_seeded_for_bypass_check": false
+        },
+        {
+          "phase": "accepted",
+          "expected_window": "AudioScribe",
+          "observed_titles": [
+            "AudioScribe"
+          ],
+          "exit_code": 0,
+          "temporary_preferences_unchanged": true,
+          "acceptance_unchanged_on_close": true,
+          "acceptance_seeded_for_bypass_check": true
+        },
+        {
+          "phase": "outdated",
+          "expected_window": "Microsoft component conditions",
+          "observed_titles": [
+            "Microsoft component conditions"
+          ],
+          "exit_code": 0,
+          "temporary_preferences_unchanged": true,
+          "acceptance_unchanged_on_close": true,
+          "acceptance_seeded_for_bypass_check": false
+        },
+        {
+          "phase": "invalid",
+          "expected_window": "Microsoft component conditions",
+          "observed_titles": [
+            "Microsoft component conditions"
+          ],
+          "exit_code": 0,
+          "temporary_preferences_unchanged": true,
+          "acceptance_unchanged_on_close": true,
+          "acceptance_seeded_for_bypass_check": false
+        }
+      ],
+      "manual_visual_review": false,
+      "clean_Windows": false
+    },
+    "all_32_document_choices_tested_for_complete_text": true
+  },
+  "candidate": {
+    "path": "packaging/vendor/agreement-refinement-20261127/output/AudioScribe/AudioScribe.exe",
+    "bytes": 2426079,
+    "sha256": "da770b1695b3bde72452f8558af13b06657ffb5ab5422b663dcdd5a272cef0c4"
+  },
+  "manual_launch": ".\\packaging\\launch_agreement_candidate.ps1 -CandidateName agreement-refinement-20261127 -ReviewProfile wording-review-1",
+  "acceptance_record": "%LOCALAPPDATA%\\AudioScribe\\component-terms.json",
+  "new_implementation_resources_and_checks": [
+    {
+      "path": "audioscribe/component_terms.py",
+      "bytes": 2871,
+      "sha256": "0bcf9ddf3149d43dec1929ede0da4cde2fcd06f6ba9ea7b4e340b0feceda1380"
+    },
+    {
+      "path": "audioscribe/component_terms_ui.py",
+      "bytes": 14682,
+      "sha256": "6cfe02ed7ee70be1d6bdc94f488e6bd328944ccfaa91351825aba9881d0b6e6a"
+    },
+    {
+      "path": "packaging/component_resources.py",
+      "bytes": 1589,
+      "sha256": "a8bb204ef1ce0e5461086fb8a4ca58cd17f1563be6aed8245ba443acc0e4ed3e"
+    },
+    {
+      "path": "packaging/AudioScribe-app-only.spec",
+      "bytes": 1736,
+      "sha256": "d9540ae6cd74ad79031df4f496a1ae24cf8e058dda546d8be6879611c5485a89"
+    },
+    {
+      "path": "scripts/build_app_only_candidate.py",
+      "bytes": 3246,
+      "sha256": "4265543d4b0379657d841def0a19a098b598f45df83c8d2e55b8721b99dc112f"
+    },
+    {
+      "path": "packaging/launch_agreement_candidate.ps1",
+      "bytes": 1382,
+      "sha256": "7d44affb8b1e4825f41eeb5bb0cca609fc7e1c9dca91ed7d340c2824818e65ba"
+    },
+    {
+      "path": "tests/test_component_terms.py",
+      "bytes": 15186,
+      "sha256": "07dafb96f48061e21ca1749c7ba4d3eb11e4eb83fb60985d1c3083a6835e9565"
+    },
+    {
+      "path": "packaging/BUILD-AGREEMENT.md",
+      "bytes": 13385,
+      "sha256": "1333b0444fd3bb5d51bf7aaef7dfcc9b1ade2b184480900e99111c620a68d151"
+    },
+    {
+      "path": "audioscribe/resources/component-terms/adoption.json",
+      "bytes": 783,
+      "sha256": "3200b7aadaacbe94d616b230ea9350143e17833ac1287141987c292b99e3a721"
+    },
+    {
+      "path": "audioscribe/resources/component-terms/microsoft-components.txt",
+      "bytes": 2341,
+      "sha256": "ce091c10493bef78040bc8e46e69ffee0856e6e80ab5e2b33f9f0806265b2959"
+    },
+    {
+      "path": "audioscribe/resources/notices/provenance.json",
+      "bytes": 8768,
+      "sha256": "212ec52da3723cabb278e8256e041bf817d2ad4a2283ae6c66856e155b95f2ff"
+    },
+    {
+      "path": "audioscribe/resources/notices/README.txt",
+      "bytes": 1377,
+      "sha256": "7041d0c90e42c6b7af69f53fc1c3e564aaecd60af5444d8fe3c28337a37042f3"
+    },
+    {
+      "path": "audioscribe/resources/notices/fonts/Inter-OFL.txt",
+      "bytes": 4380,
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "audioscribe/resources/notices/pyinstaller/COPYING-6.22.3.txt",
+      "bytes": 32604,
+      "sha256": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64"
+    },
+    {
+      "path": "audioscribe/resources/notices/pyinstaller/pyiboot01_bootstrap-header.txt",
+      "bytes": 507,
+      "sha256": "0877a8f7ef61a3fbea88c0e3ae97150f2115d481024b52e0cb90bab7e7b94995"
+    },
+    {
+      "path": "audioscribe/resources/notices/pyinstaller/pyimod01_archive-header.txt",
+      "bytes": 507,
+      "sha256": "0877a8f7ef61a3fbea88c0e3ae97150f2115d481024b52e0cb90bab7e7b94995"
+    },
+    {
+      "path": "audioscribe/resources/notices/pyinstaller/pyimod02_importers-header.txt",
+      "bytes": 507,
+      "sha256": "0877a8f7ef61a3fbea88c0e3ae97150f2115d481024b52e0cb90bab7e7b94995"
+    },
+    {
+      "path": "audioscribe/resources/notices/pyinstaller/pyimod03_ctypes-header.txt",
+      "bytes": 480,
+      "sha256": "23ac3438affd4e41c9f9fe9f932ddc1b2e7ae8f3f85689b5deaddbf80f75258c"
+    },
+    {
+      "path": "audioscribe/resources/notices/pyinstaller/pyimod04_pywin32-header.txt",
+      "bytes": 526,
+      "sha256": "c133e96774591c3911b640668749a26664076a5f9dd6ea4fe2ece97c7f565702"
+    },
+    {
+      "path": "audioscribe/resources/notices/pyinstaller/pyi_rth_inspect-header.txt",
+      "bytes": 471,
+      "sha256": "414a1ce7d2526b33df4a6651fbed21b0666431612101d5048a26b1cd1f7f2de5"
+    },
+    {
+      "path": "audioscribe/resources/notices/pyinstaller/pyi_rth__tkinter-header.txt",
+      "bytes": 471,
+      "sha256": "d4bbeb556799e743c51dc7ff059aa25dc0f2648c2bf0da994b6d952e04442561"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/HACL-generated-MIT-header.txt",
+      "bytes": 1206,
+      "sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/HACL-project-APACHE.txt",
+      "bytes": 11356,
+      "sha256": "c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/INCORPORATED-SOFTWARE-3.14.5.rst",
+      "bytes": 57595,
+      "sha256": "c695d550b135e53e38807e76496d1db17d22c40e461d1f3f354c86188d3305dd"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/KaRaMeL-header.txt",
+      "bytes": 124,
+      "sha256": "22934ce5b6c29f9309702605b886ad3c8b5c04a6a4b9d6510a4de21084de641b"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/libffi-3.4.4-LICENSE.txt",
+      "bytes": 1132,
+      "sha256": "2c9c2acb9743e6b007b91350475308aee44691d96aa20eacef8e199988c8c388"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/LICENSE-installed.txt",
+      "bytes": 35407,
+      "sha256": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/mpdecimal-4.0.0-COPYRIGHT.txt",
+      "bytes": 1285,
+      "sha256": "2713324211652ce4a60e6e21e54f9dc3004299e591b0933a352f1a89c5fb53c2"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/OpenSSL-3.0.20-LICENSE.txt",
+      "bytes": 10175,
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/Windows-CRT-NOTICE-3.14.5.txt",
+      "bytes": 1738,
+      "sha256": "3c71b3ae243121f6f227374cd1ef7c59ed07b1969b330d0e947f91a3a1b3fd73"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/XZ-5.2.5-COPYING.txt",
+      "bytes": 2775,
+      "sha256": "bcb02973ef6e87ea73d331b3a80df7748407f17efdb784b61b47e0e610d3bb5c"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/zlib-1.3.1-header.txt",
+      "bytes": 1106,
+      "sha256": "9f28c023523b6d94d0d0e35e0660a783362089ef22d55aae9c5a4b4eac01cc02"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/zlib-ng-2.2.4-LICENSE.md",
+      "bytes": 867,
+      "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee"
+    },
+    {
+      "path": "audioscribe/resources/notices/tcl-tk/LibTomMath-LICENSE.txt",
+      "bytes": 1257,
+      "sha256": "2fa64b163659f41965c9815882a8296d3d03ff546b76153e11445f9bdecf955a"
+    },
+    {
+      "path": "audioscribe/resources/notices/tcl-tk/Tango-CC-BY-SA-3.0.txt",
+      "bytes": 22240,
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    },
+    {
+      "path": "audioscribe/resources/notices/tcl-tk/Tango-original-header.txt",
+      "bytes": 443,
+      "sha256": "f79ead5544e5b22b9cfecbe8d2f1585c23f1967f330f8ee7176b7ae06d1b7077"
+    },
+    {
+      "path": "audioscribe/resources/notices/tcl-tk/Tcl-logo-upstream-README.txt",
+      "bytes": 322,
+      "sha256": "2695adff8e900c31b4d86414d22b8a49d6dd865ca3dd99678fa355cdc46093a8"
+    },
+    {
+      "path": "audioscribe/resources/notices/tcl-tk/TCL-TK-8.6.15-NOTICES.txt",
+      "bytes": 4584,
+      "sha256": "d1321683ff3dc362d8c5c9876d5c7482c595782e224e37b97c243f842f4fadd3"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/stdlib/logging-notice.txt",
+      "bytes": 1001,
+      "sha256": "abc412858619646a3039fa479cfa6971f4cd46116d248809d6edc9a0c7d7c787"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/stdlib/platform-notice.txt",
+      "bytes": 1072,
+      "sha256": "19acf13932b025d7ed14f7205ad074d2bf0134a321eb2969e3799ac97368fa9d"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/stdlib/Secret-Labs-SRE-notice.txt",
+      "bytes": 514,
+      "sha256": "cd97a0c65f2b7e663844fe97ad33838b82ce06f2574c63c1b9269696f0820173"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/stdlib/simpledialog-notice.txt",
+      "bytes": 210,
+      "sha256": "6b54fe58201377767ea4b3f24d9cb483ab50ac1889e621c9c40aa6e70a932527"
+    },
+    {
+      "path": "audioscribe/resources/notices/python/stdlib/tarfile-notice.txt",
+      "bytes": 1395,
+      "sha256": "48dfd06d6107f2893d92df38c8b7fd58ad530c9f8785e75e36406e43b89fbc5b"
+    },
+    {
+      "path": "audioscribe/resources/notices/labels.json",
+      "bytes": 2665,
+      "sha256": "88571c741fee28c235e420261d48866e9859820f909d2ef272f546d04ddecb42"
+    }
+  ],
+  "logs_and_scripts": [
+    {
+      "path": "packaging/vendor/agreement-refinement-20261127/assembly-audit.json",
+      "bytes": 312749,
+      "sha256": "fd09903dd20d640153ba8ac8496baa84dfeff84b853306a9f12d42edc01d8abe"
+    },
+    {
+      "path": "packaging/vendor/agreement-refinement-20261127/build-command.json",
+      "bytes": 1170,
+      "sha256": "1cabf00ffc6f4c93c45d6f955302ecf3757d671dae5aa1edf8e6ffeaa5f99645"
+    },
+    {
+      "path": "packaging/vendor/agreement-refinement-20261127/build.log",
+      "bytes": 6081,
+      "sha256": "57ea0ee085fef06757e7dbac1c75762e539a935422ef17b0bb4f646838227ec0"
+    },
+    {
+      "path": "packaging/vendor/agreement-refinement-20261127/full-suite.log",
+      "bytes": 81504,
+      "sha256": "b08c1002dd851635ccd016ebdfc745211967db9547cd3f00c6d83489f60112bf"
+    },
+    {
+      "path": "packaging/vendor/agreement-refinement-20261127/preservation.json",
+      "bytes": 890032,
+      "sha256": "343a52e99399e6806556e89952073bad9a81e0f2cc8c8da1b79e66709dee9622"
+    },
+    {
+      "path": "packaging/vendor/agreement-refinement-20261127/runtime-smoke.json",
+      "bytes": 1468,
+      "sha256": "291f9680a325a6e457eaeaa37683ae76dc2b2ebb14b98bda1ebad3c16378bf34"
+    },
+    {
+      "path": "packaging/vendor/agreement-refinement-20261127/smoke.py",
+      "bytes": 4289,
+      "sha256": "c2bc12751a0e65ceb7a1cbf068e6559096f843905efbedd73971c81c37c6d9a5"
+    },
+    {
+      "path": "packaging/vendor/agreement-refinement-20261127/static-verification.json",
+      "bytes": 1567,
+      "sha256": "68a8bebff8ce33d4ad9475241983f75da0f8b1088cf51a2482c75b25c5d26467"
+    },
+    {
+      "path": "packaging/vendor/agreement-refinement-20261127/verify_candidate.py",
+      "bytes": 4403,
+      "sha256": "24c79096cd7e81e51a57ab62ebc36aad5768678252ae485b37d7e5a39662a17c"
+    }
+  ],
+  "no_installs_dependency_changes_downloads_media_release_commits_pushes": true,
+  "previous_implementation_record": {
+    "path": "packaging/vendor/agreement-refinement-20261127/agreement-implementation.previous.json",
+    "bytes": 15151,
+    "sha256": "4d64e082683923c904a640e23ca20544fded6dddab85022bd592a5bf722c25db"
+  },
+  "manual_review": {
+    "user_reported_passed": [
+      "wording",
+      "appearance",
+      "window behavior",
+      "scrolling",
+      "buttons",
+      "licence selector",
+      "full-document reading"
+    ],
+    "follow_up_pending": [],
+    "clean_Windows_Inter": "pending"
+  },
+  "canonical_agreement_unchanged": "ce091c10493bef78040bc8e46e69ffee0856e6e80ab5e2b33f9f0806265b2959",
+  "consent_migration_performed": false,
+  "source_snapshot_scope": "Historical source/hash records describe the preserved agreement-refinement build; later source changes are recorded separately in packaging/tool-preflight-implementation.json."
+}

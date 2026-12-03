@@ -2,3 +2,23 @@
 audioscribe/resources/fonts/*.ttf binary
 # Upstream licence text includes original trailing spaces; preserve it verbatim.
 packaging/notices/upstream/* -text -whitespace
+# Hash-pinned original resources retain their exact existing bytes (LF or CRLF).
+audioscribe/resources/** -text -whitespace
+packaging/notices/** -text -whitespace
+# Metadata hashes cover raw bytes: keep each recorded newline style unchanged.
+# In particular, do not normalize existing CRLF records and refresh their hashes.
+packaging/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+packaging/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Keep the hash-pinned application licence stable on Windows checkouts.
+/LICENSE text eol=lf
+/packaging/application-licence.json -text
+# Deliberately versioned gate evidence remains byte-identical under ignored parents.
+/packaging/vendor/app-only-notice-review-20261126/** -text -whitespace
+/packaging/vendor/text-menus-evidence-20261127/full-suite.log -text -whitespace
+/dist/release-candidates/20261203-rc1/RELEASE-CANDIDATE.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Historical upstream text and its explicit patch retain original whitespace.
+/packaging/drafts/upstream/** -text -whitespace
+/packaging/openssl-reconstruction/original/** -text -whitespace
+/packaging/openssl-reconstruction/reconstructed/** -text -whitespace
+/packaging/openssl-reconstruction/license-copy.patch -text -whitespace
+/packaging/openssl-reconstruction/LICENSE.python.txt -text -whitespace

@@ -29,3 +29,7 @@ cookies*.txt
 cookies*.json
 *.cookies
 downloads/
+
+# Users supply external tools locally; only setup instructions belong in Git.
+/tools/*
+!/tools/README.txt

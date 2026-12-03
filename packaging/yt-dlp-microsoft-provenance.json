@@ -1,0 +1,250 @@
+{
+  "review_date": "2026-11-26",
+  "scope": "One bounded Y4 provenance/terms pass; no SDK or installer payload acquisition",
+  "Y4_complete": false,
+  "permission_established_for_every_exact_file": false,
+  "release_association": {
+    "publication_tag_commit": "f264a6cbd1f630894da0f368df00f8aae50140e0",
+    "source_head": "c91f8de0bfb3577894abad716eaaa01659e6bd14",
+    "run_id": 40409891306,
+    "run_url": "https://github.com/yt-dlp/yt-dlp/actions/runs/40409891306",
+    "run_created_at": "2026-10-26T22:06:56Z",
+    "job_id": 121877791023,
+    "job_url": "https://github.com/yt-dlp/yt-dlp/actions/runs/40409891306/job/121877791023",
+    "job_name": "Build / windows (x64)",
+    "runner_labels": [
+      "windows-2025"
+    ],
+    "artifact_id": 12692618283,
+    "artifact_name": "build-bin-windows-x64",
+    "artifact_archive_digest": "sha256:75497cad4bf55340a915dec7dd1f592c6e259a8badba062f31821e6e9a0003d3",
+    "artifact_payload_downloaded": false,
+    "scope": "Release-associated metadata, not a claim to have read artifact members or every DLL acquisition path"
+  },
+  "source_responses": [
+    {
+      "url": "https://api.github.com/repos/yt-dlp/yt-dlp/git/ref/tags/2026.10.26",
+      "resolved_url": "https://api.github.com/repos/yt-dlp/yt-dlp/git/ref/tags/2026.10.26",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/release-ref.json",
+      "bytes": 347,
+      "sha256": "e536dc5eb2a66430aa66d6fc2b7589dcb2834cf0564981e0e9839815efded044"
+    },
+    {
+      "url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs?head_sha=f264a6cbd1f630894da0f368df00f8aae50140e0&per_page=30",
+      "resolved_url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs?head_sha=f264a6cbd1f630894da0f368df00f8aae50140e0&per_page=30",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/release-runs.json",
+      "bytes": 647926,
+      "sha256": "e694b9f33f4494cf0428437b4c7fbd57296076b13ec725168adbe5281bf8c867"
+    },
+    {
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.26100.1742/microsoft.windows.sdk.cpp.nuspec",
+      "resolved_url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.26100.1742/microsoft.windows.sdk.cpp.nuspec",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/microsoft.windows.sdk.cpp-26100.1742.nuspec",
+      "bytes": 1246,
+      "sha256": "ff88bf51f6e9c2063fd5f5117eb5d4cd6378eb31a23a306a53465000f57be496"
+    },
+    {
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp.x64/10.0.26100.1742/microsoft.windows.sdk.cpp.x64.nuspec",
+      "resolved_url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp.x64/10.0.26100.1742/microsoft.windows.sdk.cpp.x64.nuspec",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/microsoft.windows.sdk.cpp.x64-26100.1742.nuspec",
+      "bytes": 1079,
+      "sha256": "6aa54da209e3b0f7cba7b9d0979d930c8dac759daf2fbe128c48a10960cddc64"
+    },
+    {
+      "url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs?head_sha=f264a6cbd1f630894da0f368df00f8aae50140e0&created=2026-10-26T00%3A00%3A00Z..2026-10-27T23%3A59%3A59Z&per_page=30",
+      "resolved_url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs?head_sha=f264a6cbd1f630894da0f368df00f8aae50140e0&created=2026-10-26T00%3A00%3A00Z..2026-10-27T23%3A59%3A59Z&per_page=30",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/publication-window-runs.json",
+      "bytes": 647206,
+      "sha256": "6e3d35ab0bdb08ea551f45d0b35a42d7faec3cbc28baaac625409a1044ab9fa2"
+    },
+    {
+      "url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs?head_sha=f264a6cbd1f630894da0f368df00f8aae50140e0&created=2026-10-26&event=workflow_dispatch&per_page=30",
+      "resolved_url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs?head_sha=f264a6cbd1f630894da0f368df00f8aae50140e0&created=2026-10-26&event=workflow_dispatch&per_page=30",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/publication-dispatch-runs.json",
+      "bytes": 36,
+      "sha256": "a2790a384d7d281e7395679000c35d27768d89dbd7052f725b8f4688beb59915"
+    },
+    {
+      "url": "https://aka.ms/WinSDKLicenseURL",
+      "resolved_url": "https://download.microsoft.com/download/0/F/F/0FF2B061-47DD-4F55-89B6-FD1D8C44F14D/sdk_license.rtf",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/sdk-exact-package-license.html",
+      "bytes": 246945,
+      "sha256": "dd07eb178e00c6bba4148457fc00ff77cd4887eb521d504186fe59c9ec8bbe62"
+    },
+    {
+      "url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs?head_sha=c91f8de0bfb3577894abad716eaaa01659e6bd14&created=2026-10-26&per_page=30",
+      "resolved_url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs?head_sha=c91f8de0bfb3577894abad716eaaa01659e6bd14&created=2026-10-26&per_page=30",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/embedded-source-head-runs.json",
+      "bytes": 347552,
+      "sha256": "9ec5498cdf29a1f4c1f39ee6e62df37717634f1729f848cfe03d0b3e1b1ed403"
+    },
+    {
+      "url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs/40409891306/jobs?per_page=100",
+      "resolved_url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs/40409891306/jobs?per_page=100",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/release-jobs.json",
+      "bytes": 38510,
+      "sha256": "51ee259af69b94e6e31c060a96e317305fbdf4bc0b5dc20532bd2f4828dc1302"
+    },
+    {
+      "url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs/40409891306/artifacts?per_page=100",
+      "resolved_url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/runs/40409891306/artifacts?per_page=100",
+      "status": 200,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/release-artifacts.json",
+      "bytes": 7484,
+      "sha256": "b6dc8413921297e6a1b0e081996cd9beaa1f5ac99f03b8047ccfcf7fe911cc33"
+    },
+    {
+      "url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/jobs/121877791023/logs",
+      "resolved_url": "https://api.github.com/repos/yt-dlp/yt-dlp/actions/jobs/121877791023/logs",
+      "status": 403,
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/windows-x64-job.log",
+      "bytes": 176,
+      "sha256": "eb33485d28599807605118a29221fdfd58c48e041a1ad2aba74ae9c70646e289"
+    }
+  ],
+  "response_bytes": 1938507,
+  "exact_sdk_packages": [
+    {
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/microsoft.windows.sdk.cpp-26100.1742.nuspec",
+      "bytes": 1246,
+      "sha256": "ff88bf51f6e9c2063fd5f5117eb5d4cd6378eb31a23a306a53465000f57be496",
+      "id": "Microsoft.Windows.SDK.CPP",
+      "version": "10.0.26100.1742",
+      "authors": "Microsoft",
+      "declared_license_url": "https://aka.ms/WinSDKLicenseURL",
+      "payload_file_manifest": false
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/microsoft.windows.sdk.cpp.x64-26100.1742.nuspec",
+      "bytes": 1079,
+      "sha256": "6aa54da209e3b0f7cba7b9d0979d930c8dac759daf2fbe128c48a10960cddc64",
+      "id": "Microsoft.Windows.SDK.CPP.x64",
+      "version": "10.0.26100.1742",
+      "authors": "Microsoft",
+      "declared_license_url": "https://aka.ms/WinSDKLicenseURL",
+      "payload_file_manifest": false
+    }
+  ],
+  "sdk_package_licence": {
+    "original": {
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/sdk-exact-package-license.html",
+      "bytes": 246945,
+      "sha256": "dd07eb178e00c6bba4148457fc00ff77cd4887eb521d504186fe59c9ec8bbe62"
+    },
+    "byte_identical_rtf_copy": {
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/sdk_license.rtf",
+      "bytes": 246945,
+      "sha256": "dd07eb178e00c6bba4148457fc00ff77cd4887eb521d504186fe59c9ec8bbe62"
+    },
+    "resolved_url": "https://download.microsoft.com/download/0/F/F/0FF2B061-47DD-4F55-89B6-FD1D8C44F14D/sdk_license.rtf",
+    "derived_text": {
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/sdk-exact-package-license.rtf-derived.txt",
+      "bytes": 28044,
+      "sha256": "ecd06b1ca75357d90377e2ca53dc2290351a42183be2fd1fc4a009dbe9ef2c57"
+    },
+    "proof_scope": "Current resolution of licence URL explicitly declared by exact version manifests; no payload/file-content manifest or historical unchanged-terms claim"
+  },
+  "downstream_grant_assessment": {
+    "established": "Applicable licensed VS/SDK developer may authorize distributors to pass eligible Distributable Code as part of its programs",
+    "personal_visual_studio_purchase_or_install_automatically_required": false,
+    "publisher_evidence": "Original Python CRT notice contemplates further distribution; yt-dlp publishes its program with that notice embedded",
+    "remaining": "Exact-copy eligibility and applicable grant/terms chain still not fully established; no private invoice is required as the sole proof method"
+  },
+  "recipient_protection_clause": {
+    "quote": "Require distributors and external end users to agree to terms that protect it at least as much as this agreement;",
+    "source": "Exact SDK package-linked RTF 2(a)(ii), Distribution Requirements",
+    "parallel_source": "Held Visual Studio Community 2026 terms, Distribution Requirements",
+    "binds_first": "Microsoft licensee exercising the distribution grant",
+    "downstream_scope": "Authorized distributor must meet the permission/terms passed down; unrelated SDK developer obligations do not automatically bind a runtime-only end user",
+    "concrete_effect": "Carry required protections for Microsoft components through the ZIP/sharing chain, retaining applicable notices and component-specific terms",
+    "not_specified": [
+      "Click-through GUI",
+      "Installer",
+      "New account",
+      "End-user Visual Studio development licence",
+      "Microsoft restrictions on unrelated GPL/app source"
+    ],
+    "unresolved_interpretation": "Sufficiency of a particular download/notice/terms delivery method as agreement under applicable terms/law"
+  },
+  "published_list_exhaustiveness": {
+    "sole_exhaustive_eligibility_source": false,
+    "basis": "RTF 2(a)(i) incorporates local REDIST.TXT plus web list and acknowledges edition differences/extensions",
+    "not_a_blanket_sdk_grant": true,
+    "four_files_resolved": false,
+    "why_not": "Nuspec records package identity/dependency/licence, not per-file contents or which path supplied frozen copies"
+  },
+  "access_boundary": {
+    "job_log_api_status": 403,
+    "message": "Must have admin rights to Repository.",
+    "browser_raw_log_availability_proven": true,
+    "manual_job_page": "https://github.com/yt-dlp/yt-dlp/actions/runs/40409891306/job/121877791023",
+    "manual_filename": "yt-dlp-2026.10.26-windows-x64-job-121877791023.txt",
+    "manual_directory": "packaging/vendor/redistribution/yt-ms-provenance-20261126",
+    "no_account_or_permission_changes": true,
+    "browser_raw_log_evidence": {
+      "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/yt-dlp-2026.10.26-windows-x64-job-121877791023.txt",
+      "bytes": 71658,
+      "sha256": "c542adb97b950fa208c587e7252577f919eaaf389b16c7a161130f3fdc8535d4"
+    },
+    "historical_api_error_preserved": true
+  },
+  "unanswered_question": "Which applicable Microsoft grant/list covers the exact objects collected by job 121877791023, especially the four forwarders, and how are its protective terms carried through our distribution?",
+  "finite_alternatives": [
+    "Review the distribution route rather than collect more generic archives. Retaining this exact executable needs applicable eligible-copy/grant evidence for the 43 UCRT/API-set files (especially the four forwarders) and scoped downstream terms. A producing TOC plus versioned REDIST/directory grant, or equivalent authoritative upstream coverage, could settle it, but no retained public record is identified. Otherwise approve a separately scoped Windows 11 system-UCRT/documented-runtime distribution alternative. No additional installer is proposed.",
+    "Use existing matching SDK REDIST or upstream component/grant record if logs are insufficient, without installing SDK software",
+    "Keep this build unreleased and separately review an upstream-supported Windows 11 build using OS UCRT plus a clearly covered runtime payload"
+  ],
+  "next_action": "Review the distribution route rather than collect more generic archives. Retaining this exact executable needs applicable eligible-copy/grant evidence for the 43 UCRT/API-set files (especially the four forwarders) and scoped downstream terms. A producing TOC plus versioned REDIST/directory grant, or equivalent authoritative upstream coverage, could settle it, but no retained public record is identified. Otherwise approve a separately scoped Windows 11 system-UCRT/documented-runtime distribution alternative. No additional installer is proposed.",
+  "findings": {
+    "path": "packaging/YT-DLP-MICROSOFT-PROVENANCE.md",
+    "bytes": 12878,
+    "sha256": "1345b96fa338ccb47c9a0b997b430a0220c776520259d666a100b6abf9645876"
+  },
+  "limitations": [
+    "No SDK/installer/nupkg/runtime payload downloads",
+    "No purchases, account changes or messages",
+    "No application changes, compilation, build or release assembly",
+    "No exact-copy licence certification"
+  ],
+  "inventory_manifest_sha256_unchanged": "fd524f524d9e543647babfa98b497d7d509d4fcd790ebccad7fdfd75797495f1",
+  "supplied_log_followup": {
+    "review_date": "2026-11-26",
+    "complete": false,
+    "evidence": {
+      "path": "packaging/yt-dlp-microsoft-build-log.json",
+      "bytes": 13859,
+      "sha256": "fed569ae686f5716b403e9b9be1c060045c910c346d2ae5c7b3127890888ec5a"
+    },
+    "findings": {
+      "path": "packaging/YT-DLP-MICROSOFT-BUILD-LOG.md",
+      "bytes": 9229,
+      "sha256": "72cc44fb7b18330ab666660b637707d4d26f019ce64f4df70b3c2e9c5883b505"
+    },
+    "status": "User raw log matches expected job and appears complete; selected Python ZIP known; exact Microsoft paths/grant linkage and terms arrangement unresolved"
+  },
+  "python_package_followup": {
+    "review_date": "2026-11-26",
+    "complete": false,
+    "package_inspection_complete": true,
+    "evidence": {
+      "path": "packaging/yt-dlp-python-package.json",
+      "bytes": 29482,
+      "sha256": "376eb79dcf48b4f784a4012dcca1ea683921673b678b2053b0af55b4ca4697fd"
+    },
+    "findings": {
+      "path": "packaging/YT-DLP-PYTHON-PACKAGE.md",
+      "bytes": 10767,
+      "sha256": "3d18f024f9f31182c171edf2e4ae86b6c19fc4b58a130fb3993971f6a3d25183"
+    },
+    "status": "Two exact VC matches and original conditional notice; 43 UCRT/API-set installed files absent; grant/terms questions remain"
+  }
+}

@@ -1,0 +1,670 @@
+{
+  "review_date": "2026-11-26",
+  "scope": "Y4 only; exact selected Python ZIP and directly relevant held records",
+  "Y4_complete": false,
+  "package_inspection_complete": true,
+  "acquisition": {
+    "url": "https://github.com/actions/python-versions/releases/download/3.14.10-40336797752/python-3.14.10-win32-x64.zip",
+    "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/python-3.14.10-win32-x64.zip",
+    "bytes": 33210246,
+    "sha256": "6cc56cec3d548538f418dfe2d8e18fdfcc6d2565616c82ebbde7a82ae1bb2692",
+    "published_digest_verified": true,
+    "published_digest_record": "packaging/vendor/redistribution/yt-ms-log-review-20261126/python-package-release.json",
+    "downloaded_bytes_this_task": 33210246,
+    "archive_crc_passed": true,
+    "uncompressed_archive_bytes": 33505342,
+    "saved_original_document_bytes": 6822,
+    "inspection": "Static zipfile reads only; no archive scripts, installers or binaries executed"
+  },
+  "archive": {
+    "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/python-3.14.10-win32-x64.zip",
+    "bytes": 33210246,
+    "sha256": "6cc56cec3d548538f418dfe2d8e18fdfcc6d2565616c82ebbde7a82ae1bb2692"
+  },
+  "published_release_metadata": {
+    "path": "packaging/vendor/redistribution/yt-ms-log-review-20261126/python-package-release.json",
+    "bytes": 48427,
+    "sha256": "ef78151025aaae2093029f702d671fcb7f11ba51b4328b01b5bd86cacbdbe6c9"
+  },
+  "executable_sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
+  "frozen_members_rechecked": 45,
+  "comparison": [
+    {
+      "name": "VCRUNTIME140.dll",
+      "version": "14.51.36247.0",
+      "yt_dlp_sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+      "yt_dlp_bytes": 178616,
+      "status": "exact match",
+      "package_copies": [
+        {
+          "msi": "exe.msi",
+          "cab": "packaging/vendor/redistribution/yt-python-package-review-20261126/msi-cabs/exe.msi-0.cab",
+          "member": "vcruntime140.dll",
+          "installed_name": "vcruntime140.dll",
+          "component": "vcruntime140.dll",
+          "bytes": 178616,
+          "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+          "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/selected-files/exe.msi/vcruntime140.dll",
+          "msi_version": "14.51.36247.0",
+          "yt_dlp_name": "VCRUNTIME140.dll",
+          "yt_dlp_sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+          "bytes_equal": true
+        }
+      ]
+    },
+    {
+      "name": "VCRUNTIME140_1.dll",
+      "version": "14.51.36247.0",
+      "yt_dlp_sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+      "yt_dlp_bytes": 50112,
+      "status": "exact match",
+      "package_copies": [
+        {
+          "msi": "exe.msi",
+          "cab": "packaging/vendor/redistribution/yt-python-package-review-20261126/msi-cabs/exe.msi-0.cab",
+          "member": "vcruntime140_1.dll",
+          "installed_name": "vcruntime140_1.dll",
+          "component": "vcruntime140_1.dll",
+          "bytes": 50112,
+          "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+          "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/selected-files/exe.msi/vcruntime140_1.dll",
+          "msi_version": "14.51.36247.0",
+          "yt_dlp_name": "VCRUNTIME140_1.dll",
+          "yt_dlp_sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+          "bytes_equal": true
+        }
+      ]
+    },
+    {
+      "name": "api-ms-win-core-console-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "88ace577a9c51061cb7d1a36babbbefa48212fadc838ffde98fdfff60de18386",
+      "yt_dlp_bytes": 22072,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-datetime-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "1bd81dfd19204b44662510d9054852fb77c9f25c1088d647881c9b976cc16818",
+      "yt_dlp_bytes": 22056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-debug-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "591358eb4d1531e9563ee0813e4301c552ce364c912ce684d16576eabf195dc3",
+      "yt_dlp_bytes": 21944,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-errorhandling-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "d56ce7b1cd76108ad6c137326ec694a14c99d48c3d7b0ace8c3ff4d9bcee3ce8",
+      "yt_dlp_bytes": 22096,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-fibers-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "91d249d7bc0e38ef6bcb17158b1fdc6dd8888dc086615c9b8b750b87e52a5fb3",
+      "yt_dlp_bytes": 22072,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-fibers-l1-1-1.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "fc9d86cec621383eab636ebc87ddd3f5c19a3cb2a33d97be112c051d0b275429",
+      "yt_dlp_bytes": 22072,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-file-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "1ca895aba4e7435563a6b43e85eba67a0f8c74aa6a6a94d0fc48fa35535e2585",
+      "yt_dlp_bytes": 26152,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-file-l1-2-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "4cadbc0c39da7c6722206fdcebd670abe5b8d261e7b041dd94f9397a89d1990d",
+      "yt_dlp_bytes": 22056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-file-l2-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "93c624b366ba16c643fc8933070a26f03b073ad0cf7f80173266d67536c61989",
+      "yt_dlp_bytes": 21960,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-handle-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "39095f59c41d76ec81bb2723d646fde4c148e7cc3402f4980d2ade95cb9c84f9",
+      "yt_dlp_bytes": 21944,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-heap-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "8f105771b236dbcb859de271f0a6822ce1cb79c36988dd42c9e3f6f55c5f7eb9",
+      "yt_dlp_bytes": 22072,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-interlocked-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "53b25e753ca785bf8b695d89dde5818a318890211dc992a89146f16658f0b606",
+      "yt_dlp_bytes": 22072,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "a9b13a1cd1b8c19b0c6b4afcd5bb0dd29c0e2288231ac9e6db8510094ce68ba6",
+      "yt_dlp_bytes": 22080,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-libraryloader-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "7f39ba298b41e4963047341288cab36b6a241835ee11ba4ad70f44dacd40906c",
+      "yt_dlp_bytes": 22056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-localization-l1-2-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "6ee44dd0d8510dc024c9f7c79b1b9fa88c987b26b6beb6653ddd11751c34e5dc",
+      "yt_dlp_bytes": 22080,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-memory-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "0512a35316ec9180437f86696a84c5c06a7e4e82e050055a656e5bf9fca206f9",
+      "yt_dlp_bytes": 22056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-namedpipe-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "c05f1fffe3b5a2738ea54ce9485cca026fb9635f982626fba1e1dcc531897273",
+      "yt_dlp_bytes": 22096,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-processenvironment-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "c4eca98c3c67b6395d5b005b00ac1eb0318b86b23aa71035a44c2b1602befba9",
+      "yt_dlp_bytes": 21968,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-processthreads-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "5ccb89e93d67bc3288d4e84649c5346e66e15e3d7cd65d989daf3f4cb584be9a",
+      "yt_dlp_bytes": 22096,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-processthreads-l1-1-1.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "4ad565a8ba3ef0ea8ab87221ad11f83ee0bc844ce236607958406663b407333e",
+      "yt_dlp_bytes": 22072,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-profile-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "7809160932f44e59b021699f5bc68799eb7293ee1fa926d6fcca3c3445302e61",
+      "yt_dlp_bytes": 22080,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-rtlsupport-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "9dc1e91e71c7c054854bd1487cb4e6946d82c9f463430f1c4e8d1471005172b1",
+      "yt_dlp_bytes": 21960,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-string-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "60fc31d2a0c634412f529dba76af3b9bf991352877c6dae528186d3935704cfd",
+      "yt_dlp_bytes": 22056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-synch-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "3a72b4f29f39a265d32ad12f0ce15dbf60129c840e10d84d427829ede45e78ad",
+      "yt_dlp_bytes": 22056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-synch-l1-2-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "efc1e4460984a73cf47a3def033af1c8f3b1dbc1a56cd27781d3aacf3e3330cb",
+      "yt_dlp_bytes": 22080,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-sysinfo-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "b203d862ddef1dd62bf623fc866c7f7a9c317c1c2ae30d1f52cb41f955b5698e",
+      "yt_dlp_bytes": 22072,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-sysinfo-l1-2-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "2703635d835396afd0f138d7c73751afe7e33a24f4225d08c1690b0a371932c0",
+      "yt_dlp_bytes": 22080,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-timezone-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "33f4fddc181066fce06b2227bded813f95e94ed1f3d785e982c6b6b56c510c57",
+      "yt_dlp_bytes": 22056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-core-util-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "6eda016742a6171205a387a14b3c0b331841567740376f56768f8c151724207d",
+      "yt_dlp_bytes": 21944,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-conio-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "b762061b688aae679afe788904d2c9970f74a7dac98f3b42463d08f25e483d3f",
+      "yt_dlp_bytes": 22056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-convert-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "ebb2ae5535a64f65daeab8235585114fc9dd2cf1a49f5852d446250b998b6ae4",
+      "yt_dlp_bytes": 26056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-environment-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "17d63275d00bdd8670422b95bd264c532998e0a1b041079e54fce4b6b7a55819",
+      "yt_dlp_bytes": 22080,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "9a9e2a65a281644e368d0f272b95ba5f6b445d1c35910d06056c5ebeb77402db",
+      "yt_dlp_bytes": 22056,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-heap-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "bab9ac3ec83e380ae51e4295ef3bf2c738627812d3a49d1e713661abbc8dc57a",
+      "yt_dlp_bytes": 22096,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-locale-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "bd14c67ea28e21d6257ad780a37122c9b5773f69e693f5db6bffaee4d839526e",
+      "yt_dlp_bytes": 22080,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-math-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "606d66d82db562ea7979179d06486a0f94d079941d26b80a1e2c49d29959df6f",
+      "yt_dlp_bytes": 30248,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-process-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "f6156b1020380ec4f0e48577ebedaaef5fb1ab1f337d8b4e72e6a33a7567a9cc",
+      "yt_dlp_bytes": 22096,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "c5902934d026d7e15fbe9917d474f3322846a41a25e66f4b2b1f758801879f4b",
+      "yt_dlp_bytes": 26152,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "a9c5a153d8c0286f9b41a2b1c65854ad9e6471b8755b7de87bae4470e60bcab6",
+      "yt_dlp_bytes": 26168,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-string-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "25b8f83a7767211b11132775a0e27a45aa4ec8ab4e6572599f9c172ae3606b40",
+      "yt_dlp_bytes": 26176,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-time-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "7c7f6393f06de11750adb09cc5698ae55cd9fb27b2e51e207286feb1b5b2b156",
+      "yt_dlp_bytes": 22096,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "api-ms-win-crt-utility-l1-1-0.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "d8ba5f17b9ffcbf3aeaf3fa1da226832d2fa90f81acce0cd669464e76ce434ac",
+      "yt_dlp_bytes": 21952,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    },
+    {
+      "name": "ucrtbase.dll",
+      "version": "10.0.26100.1742",
+      "yt_dlp_sha256": "2e5fb14b7bf8540278f3614a12f0226e56a7cc9e64b81cbd976c6fcf2f71cbfb",
+      "yt_dlp_bytes": 1361448,
+      "status": "absent from included installed-file inventory",
+      "package_copies": []
+    }
+  ],
+  "exact_matches": 2,
+  "absent_installed_files": 43,
+  "included_msi_count": 11,
+  "included_msi_file_table_entries": 3529,
+  "burn_container_manifest_sha1_verified": true,
+  "unique_msi_manifest_identities_verified": 11,
+  "additional_installer_downloaded": false,
+  "installers_or_scripts_executed": false,
+  "static_methods": [
+    "zipfile reader/CRC",
+    "validated embedded CAB offsets/file names and Windows expand.exe",
+    "MsiOpenDatabaseW read-only; SELECT queries and stream reads only",
+    "existing PyInstaller CArchiveReader and pefile; no frozen code execution"
+  ],
+  "python_package_notice": {
+    "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/selected-files/exe.msi/LICENSE.txt",
+    "bytes": 35407,
+    "sha256": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68",
+    "held_crt_notice": {
+      "path": "packaging/vendor/redistribution/yt-ms-runtime-20261126/python-3.14.10-crtlicense.txt",
+      "bytes": 1738,
+      "sha256": "3c71b3ae243121f6f227374cd1ef7c59ed07b1969b330d0e947f91a3a1b3fd73"
+    },
+    "crt_text_match": "Equal after newline normalization and surrounding whitespace trimming; original bytes preserved",
+    "manufacturer": "Python Software Foundation",
+    "msi_product_version": "3.14.10150.0",
+    "meaning": "Affirmative conditional downstream distribution guidance; not independent proof of governing Microsoft producer grant or actual recipient agreement"
+  },
+  "ucrt_external_payload": [
+    {
+      "Id": "ucrt_AllUsers",
+      "FilePath": "ucrt.msi",
+      "FileSize": "552960",
+      "Hash": "6B809F65DBAA46A288A83F276D46DEE0CF608A29",
+      "DownloadUrl": "https://www.python.org/ftp/python/3.14.10/amd64/ucrt.msi",
+      "Packaging": "external",
+      "SourcePath": "ucrt.msi"
+    },
+    {
+      "Id": "ucrt_JustForMe",
+      "FilePath": "ucrt.msi",
+      "FileSize": "552960",
+      "Hash": "6B809F65DBAA46A288A83F276D46DEE0CF608A29",
+      "DownloadUrl": "https://www.python.org/ftp/python/3.14.10/amd64/ucrt.msi",
+      "Packaging": "external",
+      "SourcePath": "ucrt.msi"
+    }
+  ],
+  "ucrt_install_conditions": [
+    {
+      "Id": "ucrt_AllUsers",
+      "Cache": "yes",
+      "CacheId": "{63A33FED-C1EF-4CB6-9F74-78B12E0538D9}v3.14.10150.0",
+      "InstallSize": "1864072",
+      "Size": "552960",
+      "PerMachine": "yes",
+      "Permanent": "no",
+      "Vital": "yes",
+      "LogPathVariable": "WixBundleLog_ucrt_AllUsers",
+      "RollbackLogPathVariable": "WixBundleRollbackLog_ucrt_AllUsers",
+      "InstallCondition": "InstallAllUsers and not CRTInstalled and (Include_core or Include_exe or Include_pip) and not LauncherOnly",
+      "ProductCode": "{63A33FED-C1EF-4CB6-9F74-78B12E0538D9}",
+      "Language": "1033",
+      "Version": "3.14.10150.0",
+      "DisplayInternalUI": "no"
+    },
+    {
+      "Id": "ucrt_JustForMe",
+      "Cache": "yes",
+      "CacheId": "{63A33FED-C1EF-4CB6-9F74-78B12E0538D9}v3.14.10150.0",
+      "InstallSize": "1864072",
+      "Size": "552960",
+      "PerMachine": "no",
+      "Permanent": "no",
+      "Vital": "yes",
+      "LogPathVariable": "WixBundleLog_ucrt_JustForMe",
+      "RollbackLogPathVariable": "WixBundleRollbackLog_ucrt_JustForMe",
+      "InstallCondition": "not InstallAllUsers and not CRTInstalled and (Include_core or Include_exe or Include_pip) and not LauncherOnly",
+      "ProductCode": "{63A33FED-C1EF-4CB6-9F74-78B12E0538D9}",
+      "Language": "1033",
+      "Version": "3.14.10150.0",
+      "DisplayInternalUI": "no"
+    }
+  ],
+  "held_recipe_members": [
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/held-recipe-documents/Tools/msi/exe/exe.wxs",
+      "bytes": 1757,
+      "sha256": "bb2cdcbe11bfd7558d82594ac1f8b02260d7de7568b1173183c74bfd4bae50af",
+      "original_archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "original_member": "Python-3.14.10/Tools/msi/exe/exe.wxs"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/held-recipe-documents/Tools/msi/ucrt/ucrt.wixproj",
+      "bytes": 1031,
+      "sha256": "2e04af2ef03c7bdca201351dde0b257d7fc611d39258f9e715228e3d120a022f",
+      "original_archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "original_member": "Python-3.14.10/Tools/msi/ucrt/ucrt.wixproj"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/held-recipe-documents/Tools/msi/bundle/bootstrap/PythonBootstrapperApplication.cpp",
+      "bytes": 124010,
+      "sha256": "c3eb348b8c9ca1dc2e55837a40d5a6e42f53fff45f1e664cf8ba06ab66880aea",
+      "original_archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "original_member": "Python-3.14.10/Tools/msi/bundle/bootstrap/PythonBootstrapperApplication.cpp"
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution",
+      "scope": "Conditional released distributable files/directories; applicable upstream terms still required"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/legal/windows-sdk/license",
+      "scope": "Eligible code, third-party route and protective recipient conditions"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/legal/windows-sdk/redist",
+      "scope": "Older list; four names still unmatched; local lists may supplement it"
+    }
+  ],
+  "remaining_gap_ids": [
+    "Y4-V",
+    "Y4-U",
+    "Y4-T"
+  ],
+  "remaining_questions": {
+    "Y4-V": "Identical Python VC source and its conditional notice established; actual applicable upstream grant/authorization and downstream conditions still need assessment. Producer edition/path not inferred; no automatic personal VS licence requirement.",
+    "Y4-U": "Which applicable eligible-copy SDK/other grant covers all 43 exact objects, especially the four named forwarders? Their actual source paths are not in this package/log.",
+    "Y4-T": "How will this distribution provide and obtain the required component-scoped downstream protections and preserve applicable notices?"
+  },
+  "next_action": "Review the distribution route rather than collect more generic archives. Retaining this exact executable needs applicable eligible-copy/grant evidence for the 43 UCRT/API-set files (especially the four forwarders) and scoped downstream terms. A producing TOC plus versioned REDIST/directory grant, or equivalent authoritative upstream coverage, could settle it, but no retained public record is identified. Otherwise approve a separately scoped Windows 11 system-UCRT/documented-runtime distribution alternative. No additional installer is proposed.",
+  "practical_evidence_limit": "A retained producer TOC and matching REDIST/directory grant, or authoritative equivalent, could resolve eligibility; no public retained record currently identified. More binary hash matching cannot establish permission.",
+  "no_release_gate_change": true,
+  "findings": {
+    "path": "packaging/YT-DLP-PYTHON-PACKAGE.md",
+    "bytes": 10767,
+    "sha256": "3d18f024f9f31182c171edf2e4ae86b6c19fc4b58a130fb3993971f6a3d25183"
+  },
+  "local_records": [
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/member-index.json",
+      "bytes": 306,
+      "sha256": "64ba40fbaa8f7344519ef22068514460d1a76107334a1ca20f916569240ca505"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/cabinet-index.json",
+      "bytes": 2989,
+      "sha256": "2bf4251da7577e0ce5d3396645eb522d144d868d5a8e8425b2438ee7674ffe93"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/burn-payloads.json",
+      "bytes": 17452,
+      "sha256": "d36ba21fd90480102a82a8354126985be3574e72d9c10d4cc0b15a33879f25fe"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/msi-tables.json",
+      "bytes": 1294593,
+      "sha256": "8433afc77de94a434a189994b87abc7a2dbd449ba9f3f8fa349dba95eddce28d"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/documents.json",
+      "bytes": 248,
+      "sha256": "e46649fffe601b774e398d9806abb26d5a7364b7f4b2e78faa2ed45ba5dfa03e"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/selected-files.json",
+      "bytes": 4026,
+      "sha256": "c97a1c166bc370e4d4ea9f301f339282adfd9f2200369911625426deca029a0a"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/frozen-runtime-recheck.json",
+      "bytes": 13168,
+      "sha256": "dbc586247722ab4c75293a77b91a5e6ffe530348c087b06a8459ca8ac483d282"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/extraction-commands.jsonl",
+      "bytes": 12748,
+      "sha256": "e5b04fca0d154d5bdf23fdb79e8c397579e51a9a381b28d157720ef947495200"
+    }
+  ],
+  "original_burn_records": [
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/burn-manifest/0",
+      "bytes": 97468,
+      "sha256": "63de96723693a42c24eb3a67c8e9d30a6fc7bf64868526e76a4bb9cd763dd5c2"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/burn-manifest/u1",
+      "bytes": 12460,
+      "sha256": "477e4c481ceac6a39841e54da5697f3e01a22b70b487be08a778d91eb901ed66"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/burn-manifest/u2",
+      "bytes": 9580,
+      "sha256": "aacb7b45f40d624f0992a4a2c185cae22f31c121496366d97ef9b6a40bd92d0d"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/burn-manifest/u4",
+      "bytes": 109144,
+      "sha256": "1174dbd9b4f83df55a174a7e99d9d7a636064e2a425e7232c1dbb9cc05af6b22"
+    }
+  ],
+  "inspection_scripts": [
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/inspect_package.py",
+      "bytes": 5768,
+      "sha256": "4bae89a68410c8c56c0b3a22c025ad22000b3185e227cdfc33e53e3ae245f005"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/inspect_msi.py",
+      "bytes": 7777,
+      "sha256": "e5f31c4838b008dac974ceef7da622eeb3eedb809188f99f6acdc84ec9d6a658"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/record_review.py",
+      "bytes": 15200,
+      "sha256": "6aea5203b39411a96dc585dc2ded592561aab571072b8b36905c3d19f4598f2c"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/verify_review.py",
+      "bytes": 6471,
+      "sha256": "df9328390ab334dfbac736a0daaffcbc8e3a40911771f40c7896f78e18eaaa70"
+    }
+  ],
+  "limitations": [
+    "No execution of package contents; no full rebuild or runtime test",
+    "43 absence findings concern installed File/CAB payloads; not a whole nested-wheel licence audit",
+    "No inferred actual PyInstaller per-DLL path from identical bytes",
+    "No SDK/IDE/additional installer download; external UCRT payload deliberately not obtained",
+    "No legal certification or application licence choice"
+  ],
+  "additional_disk_usage": {
+    "scope": "packaging/vendor/redistribution/yt-python-package-review-20261126",
+    "files": 70,
+    "logical_bytes": 143261416,
+    "allocated_file_bytes": 143381544,
+    "directory_metadata_excluded": true,
+    "downloaded_bytes": 33210246,
+    "original_download_included": true,
+    "nothing_deleted": true
+  },
+  "disk_usage_record": {
+    "path": "packaging/vendor/redistribution/yt-python-package-review-20261126/disk-usage.json",
+    "bytes": 311,
+    "sha256": "ee09e9cd1ef4d0da0905a8fb6b97b97b5dd4939ec0848c85a262936504e5d97e"
+  }
+}

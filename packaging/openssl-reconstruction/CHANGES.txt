@@ -1,0 +1,18 @@
+AudioScribe source-delivery reconstruction, 2026-11-26.
+
+Original: CPython PCbuild/openssl.vcxproj at commit
+d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58, preserved byte-for-byte.
+
+Only reconstructed-project edit:
+  <_Built Include="$(opensslDir)\LICENSE" />
+becomes:
+  <_Built Include="$(opensslDir)\LICENSE.txt" />
+
+The original OpenSSL permission text is not modified. No implementation,
+configuration flag, DLL name, header-copy rule or other project byte is changed.
+
+The offline regeneration/check utility, manifest and explanatory instructions
+are newly supplied source-delivery support, not recovered producer artifacts.
+The x64-only, prepopulated-source invocation and disabled optional signing in
+the instructions are explicit reconstruction choices. Compilation has not run.
+Unknown historical producer details and all limitations remain recorded.

@@ -1,0 +1,22 @@
+{
+  "bootloader_prefix_changes": "PE file/debug timestamps and checksum only",
+  "prefix_differing_byte_offsets": [
+    264,
+    265,
+    266,
+    344,
+    345,
+    273076,
+    273077,
+    273078
+  ],
+  "allowed_timestamp_checksum_field_offsets": [
+    264,
+    344,
+    273076
+  ],
+  "non_PYZ_CArchive_members_unchanged_or_semantic_equal": 9,
+  "base_library_members_byte_identical_or_semantic_equal": 155,
+  "application_code_or_runtime_change": false,
+  "scope": "Read-only archive/code inspection, not executing code or functional tests"
+}

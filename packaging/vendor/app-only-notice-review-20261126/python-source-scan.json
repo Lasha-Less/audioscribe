@@ -1,0 +1,3014 @@
+[
+  {
+    "name": "zipfile",
+    "source": "C:\\Program Files\\Python314\\Lib\\zipfile\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "4b6a8ea8e689d95702264981ac77058ead839a1706d269289f72c626eb2c32d7",
+    "matches": [
+      {
+        "line": 1819,
+        "text": "            zinfo.external_attr = 0o600 << 16  # permissions: ?rw-------"
+      }
+    ]
+  },
+  {
+    "name": "zipfile._path",
+    "source": "C:\\Program Files\\Python314\\Lib\\zipfile\\_path\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "e215dbf711c0346b841ba5bd632db83f674860641a7878f2bd2979d613ee2772",
+    "matches": []
+  },
+  {
+    "name": "zipfile._path.glob",
+    "source": "C:\\Program Files\\Python314\\Lib\\zipfile\\_path\\glob.py",
+    "type": "PYMODULE",
+    "sha256": "68eed7a70e65d673c571dae9c2d6c9d6f727d43a8ef70c5a422aadb9bf209916",
+    "matches": []
+  },
+  {
+    "name": "contextlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\contextlib.py",
+    "type": "PYMODULE",
+    "sha256": "ca6071e379d65e1ed13fea5206fb4cee35fdb6b3063fa4a47254acf10e42b764",
+    "matches": []
+  },
+  {
+    "name": "argparse",
+    "source": "C:\\Program Files\\Python314\\Lib\\argparse.py",
+    "type": "PYMODULE",
+    "sha256": "ec8e0e798cbc16d86ca2d89bae4439e37f316d6cfe40d0e83273957012e1e311",
+    "matches": []
+  },
+  {
+    "name": "difflib",
+    "source": "C:\\Program Files\\Python314\\Lib\\difflib.py",
+    "type": "PYMODULE",
+    "sha256": "5f22f95ed999bd6df6417e5e2ac8e05facf00850c1539d9d955ed625bddfa55e",
+    "matches": []
+  },
+  {
+    "name": "textwrap",
+    "source": "C:\\Program Files\\Python314\\Lib\\textwrap.py",
+    "type": "PYMODULE",
+    "sha256": "549a85230907b4978570e8abbb546c3ed48b7bc553ed5433b5ab941a21e5d7ea",
+    "matches": [
+      {
+        "line": 4,
+        "text": "# Copyright (C) 1999-2001 Gregory P. Ward."
+      },
+      {
+        "line": 5,
+        "text": "# Copyright (C) 2002 Python Software Foundation."
+      }
+    ]
+  },
+  {
+    "name": "_colorize",
+    "source": "C:\\Program Files\\Python314\\Lib\\_colorize.py",
+    "type": "PYMODULE",
+    "sha256": "22f264713af7293dc1060967b58b469eacff398866902c2f8927bc1c4ea6b20a",
+    "matches": []
+  },
+  {
+    "name": "typing",
+    "source": "C:\\Program Files\\Python314\\Lib\\typing.py",
+    "type": "PYMODULE",
+    "sha256": "cbbb632484be229514b80b9cee886956e4119bd57435452b82f5c75478f48c3c",
+    "matches": []
+  },
+  {
+    "name": "annotationlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\annotationlib.py",
+    "type": "PYMODULE",
+    "sha256": "9c2404350ef19422c55ee0338255fceacb77721a23ebb1bbf7448730b4a9592d",
+    "matches": []
+  },
+  {
+    "name": "ast",
+    "source": "C:\\Program Files\\Python314\\Lib\\ast.py",
+    "type": "PYMODULE",
+    "sha256": "897e3e83094135d3eb4b30a32df40873d928db152686648481896d23140f93e6",
+    "matches": [
+      {
+        "line": 20,
+        "text": ":copyright: Copyright 2008 by Armin Ronacher."
+      },
+      {
+        "line": 21,
+        "text": ":license: Python License."
+      }
+    ]
+  },
+  {
+    "name": "_ast_unparse",
+    "source": "C:\\Program Files\\Python314\\Lib\\_ast_unparse.py",
+    "type": "PYMODULE",
+    "sha256": "ab663433c2a34ce3907309330c112d45bd007e5cff5b1fffe1bd136fb6162269",
+    "matches": []
+  },
+  {
+    "name": "dataclasses",
+    "source": "C:\\Program Files\\Python314\\Lib\\dataclasses.py",
+    "type": "PYMODULE",
+    "sha256": "a4eddfc34cbe8e34f636e5c726ec93760cb2368b66f963d5d24a90a79c04d275",
+    "matches": []
+  },
+  {
+    "name": "copy",
+    "source": "C:\\Program Files\\Python314\\Lib\\copy.py",
+    "type": "PYMODULE",
+    "sha256": "d604d898e2eb041d0aa27123004d2e779cb36e2d05f0cfd0ba1cf677d65891d6",
+    "matches": []
+  },
+  {
+    "name": "gettext",
+    "source": "C:\\Program Files\\Python314\\Lib\\gettext.py",
+    "type": "PYMODULE",
+    "sha256": "bd036386f6bcddb30ce2547fdab057ac04ccd8d76238aeb47c4ad78e53f998e8",
+    "matches": []
+  },
+  {
+    "name": "py_compile",
+    "source": "C:\\Program Files\\Python314\\Lib\\py_compile.py",
+    "type": "PYMODULE",
+    "sha256": "d82154431743b001bfc570cdf0ba33ddeeefb19486dfad1f7684e6df9db3fcb7",
+    "matches": []
+  },
+  {
+    "name": "importlib.machinery",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\machinery.py",
+    "type": "PYMODULE",
+    "sha256": "dbf60847b2b4e64142bbdda1d3bc06ebcedf07dcf9060367254192741ff5c3e6",
+    "matches": []
+  },
+  {
+    "name": "importlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "b9db2f9b696913507da9fd83ecfc1f73cf6215d4c5a5cf4b4848688a8c710dc0",
+    "matches": []
+  },
+  {
+    "name": "importlib._bootstrap",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\_bootstrap.py",
+    "type": "PYMODULE",
+    "sha256": "aa63c5a5332ca24a56f088fec5f24fdd2c96bd6e27443ff352cd20b4a0e9294b",
+    "matches": []
+  },
+  {
+    "name": "importlib._bootstrap_external",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\_bootstrap_external.py",
+    "type": "PYMODULE",
+    "sha256": "3562b2fe92d20c72c29d21614c354703989974cb9cd867b57c56d2f0484c0dd9",
+    "matches": [
+      {
+        "line": 382,
+        "text": "    \"\"\"Calculate the mode permissions for a bytecode file.\"\"\""
+      },
+      {
+        "line": 796,
+        "text": "        The source path is needed in order to correctly transfer permissions"
+      },
+      {
+        "line": 993,
+        "text": "                # Could be a permission error, read-only filesystem: just forget"
+      },
+      {
+        "line": 1244,
+        "text": "            except (FileNotFoundError, PermissionError):"
+      },
+      {
+        "line": 1413,
+        "text": "        except (FileNotFoundError, PermissionError, NotADirectoryError):"
+      }
+    ]
+  },
+  {
+    "name": "importlib.metadata",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "550e7712a2bb490238d1bacf3fa2c13360c2f0e9bb5a5254a17caec6480bcc09",
+    "matches": [
+      {
+        "line": 913,
+        "text": "            PermissionError,"
+      }
+    ]
+  },
+  {
+    "name": "csv",
+    "source": "C:\\Program Files\\Python314\\Lib\\csv.py",
+    "type": "PYMODULE",
+    "sha256": "bde0295984f101a88ebd1ce51a2f787636672d642117fee0296956763ea9b19a",
+    "matches": []
+  },
+  {
+    "name": "importlib.metadata._adapters",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_adapters.py",
+    "type": "PYMODULE",
+    "sha256": "b62fc7421e1615cb98f79b4f56334670d33b0cd55426a994210a76e0ba4b0fb1",
+    "matches": []
+  },
+  {
+    "name": "importlib.metadata._text",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_text.py",
+    "type": "PYMODULE",
+    "sha256": "7e89957a504aed6b3f93b0718ca881b6ca9f8d0bf961701b0c0a37a3b55eaacd",
+    "matches": []
+  },
+  {
+    "name": "email.message",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\message.py",
+    "type": "PYMODULE",
+    "sha256": "084ecc615a4cb6ed11fa3ec12833c39ceaae6b94f560d1db8c4980a4431bad30",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "email.policy",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\policy.py",
+    "type": "PYMODULE",
+    "sha256": "69c0afda71ae1691137c9a62f66aedc452795519db3b0569600a4f7ebea76c1d",
+    "matches": []
+  },
+  {
+    "name": "email.contentmanager",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\contentmanager.py",
+    "type": "PYMODULE",
+    "sha256": "24b0c4ab4eaa7e83cdb36d3f5797bca214b8327b854f720e24de9f3cccf28b20",
+    "matches": []
+  },
+  {
+    "name": "email.quoprimime",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\quoprimime.py",
+    "type": "PYMODULE",
+    "sha256": "a94cf3dd1b0d0400a1ce9336f1d4a7b506a89182786b32ab7fa8f15a9c441ef6",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "string",
+    "source": "C:\\Program Files\\Python314\\Lib\\string\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "0a70cbcf5a19a0150c8fa8b1abfe1a6fd30c3430b2b3e179deebad8ba5441f22",
+    "matches": []
+  },
+  {
+    "name": "email.headerregistry",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\headerregistry.py",
+    "type": "PYMODULE",
+    "sha256": "35ec7d11e833a6f45a52591da80dd325bc67801280aa83f214871f9f69c369b5",
+    "matches": []
+  },
+  {
+    "name": "email._header_value_parser",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\_header_value_parser.py",
+    "type": "PYMODULE",
+    "sha256": "02caa295c862e4e387c9974498d61b3ce3b18d428067469ebc64985ac644668b",
+    "matches": []
+  },
+  {
+    "name": "urllib",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matches": []
+  },
+  {
+    "name": "email.iterators",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\iterators.py",
+    "type": "PYMODULE",
+    "sha256": "bda2a0d96e8b1850fc0a6f86bedf86768aa6a4c7a8dffe70522baf4cbe1711d0",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "email.generator",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\generator.py",
+    "type": "PYMODULE",
+    "sha256": "31635a4279ac3af659e34e69cb68330c5a39e8f1787293a4c3c1d14917f529f7",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "random",
+    "source": "C:\\Program Files\\Python314\\Lib\\random.py",
+    "type": "PYMODULE",
+    "sha256": "56257b352034a709f2cdbda701cb701b749e970b3d3756529008af48aef34882",
+    "matches": []
+  },
+  {
+    "name": "statistics",
+    "source": "C:\\Program Files\\Python314\\Lib\\statistics.py",
+    "type": "PYMODULE",
+    "sha256": "08211ec8c915350750b01b1cb683707a8326f464c282142faa6f66f4e2d480a5",
+    "matches": []
+  },
+  {
+    "name": "fractions",
+    "source": "C:\\Program Files\\Python314\\Lib\\fractions.py",
+    "type": "PYMODULE",
+    "sha256": "2fe5128f9198e3a09e223cfc10dde3b21b217e1bd893d55364dc313f1924d59b",
+    "matches": []
+  },
+  {
+    "name": "numbers",
+    "source": "C:\\Program Files\\Python314\\Lib\\numbers.py",
+    "type": "PYMODULE",
+    "sha256": "9ea88bd701713ada94855ff63d18fee1f9ecc3c2000c6292002da04c96ee59cb",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright 2007 Google, Inc. All Rights Reserved."
+      },
+      {
+        "line": 2,
+        "text": "# Licensed to PSF under a Contributor Agreement."
+      }
+    ]
+  },
+  {
+    "name": "bisect",
+    "source": "C:\\Program Files\\Python314\\Lib\\bisect.py",
+    "type": "PYMODULE",
+    "sha256": "085dad54dd1a00d68aaa5361031c0c4bff5efbd281d1a02ddc8f317c519e540b",
+    "matches": []
+  },
+  {
+    "name": "email._encoded_words",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\_encoded_words.py",
+    "type": "PYMODULE",
+    "sha256": "7039466c5e7bd71c48bffc0458ed789893d04148a362881009f8f96aa45cabb6",
+    "matches": []
+  },
+  {
+    "name": "base64",
+    "source": "C:\\Program Files\\Python314\\Lib\\base64.py",
+    "type": "PYMODULE",
+    "sha256": "3a5535c6216a53cc99d9f05f8a03639dc97b5596ba5186671aa25aabcb5f236f",
+    "matches": [
+      {
+        "line": 434,
+        "text": "# The following code is originally taken (with permission) from Mercurial"
+      }
+    ]
+  },
+  {
+    "name": "getopt",
+    "source": "C:\\Program Files\\Python314\\Lib\\getopt.py",
+    "type": "PYMODULE",
+    "sha256": "f78f732e3e21ea86faa0a33d27209572e3ef37737ab6b09cb359a15742309345",
+    "matches": []
+  },
+  {
+    "name": "email.charset",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\charset.py",
+    "type": "PYMODULE",
+    "sha256": "dff3b16ced3c92dd1afcb2d5d57cf7791ca9507df58c03bc228dd99bae87c26e",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "email.encoders",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\encoders.py",
+    "type": "PYMODULE",
+    "sha256": "08b110703aa8a8ee5d7d6caba52770716c295976f06db62c5aef83547bac26fb",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "email.base64mime",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\base64mime.py",
+    "type": "PYMODULE",
+    "sha256": "ef740b447a68bc560dc563b3f8284c773c7cca7d5e9b1a1cbd64786eddf4c865",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2002 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "email._policybase",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\_policybase.py",
+    "type": "PYMODULE",
+    "sha256": "37c3b576da6f0183d2930eac7c9afdb274f48e9fa491cb7c89f60391a1936c36",
+    "matches": []
+  },
+  {
+    "name": "email.header",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\header.py",
+    "type": "PYMODULE",
+    "sha256": "058d68d85023ef86602f410052e8d4330ba627aae9c4019be2706e0a9a8d69d3",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2002 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "email.errors",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\errors.py",
+    "type": "PYMODULE",
+    "sha256": "eaa4086526e0bcc68499a2f02b1d8a4758b5ed048fb5c684abf3022e67f6b27f",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "email.utils",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\utils.py",
+    "type": "PYMODULE",
+    "sha256": "804b648a8cd4e2682e064ad9304f9cf89f96bff1c7154bc90a9e135805723274",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "socket",
+    "source": "C:\\Program Files\\Python314\\Lib\\socket.py",
+    "type": "PYMODULE",
+    "sha256": "cbe54d58421e90d7dcae9a18045db90d987bccc56f87ed0fc22ea718784157c2",
+    "matches": [
+      {
+        "line": 124,
+        "text": "        10013: \"Permission denied.\","
+      },
+      {
+        "line": 601,
+        "text": "# Origin: https://gist.github.com/4325783, by Geert Jansen.  Public domain."
+      }
+    ]
+  },
+  {
+    "name": "selectors",
+    "source": "C:\\Program Files\\Python314\\Lib\\selectors.py",
+    "type": "PYMODULE",
+    "sha256": "b3d6cebd4a3a03b4a614f12f171622ce4e4ba3295b9e8b89e2bde051003106eb",
+    "matches": []
+  },
+  {
+    "name": "email._parseaddr",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\_parseaddr.py",
+    "type": "PYMODULE",
+    "sha256": "a805ce4e3fd8e8807c780fcb1d4f93f9d2333fc14681ec1a09e734359a49e0a2",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2002 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "calendar",
+    "source": "C:\\Program Files\\Python314\\Lib\\calendar.py",
+    "type": "PYMODULE",
+    "sha256": "e17c5a2cef69cffbd26a9bf5cbc75c5b3ca77b77e70a5e5a48ae3b40e719f7a6",
+    "matches": []
+  },
+  {
+    "name": "urllib.parse",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\parse.py",
+    "type": "PYMODULE",
+    "sha256": "5404876dd8c993b77f79ff04340a7164105c15da2507d465a3012387edcc0e3c",
+    "matches": []
+  },
+  {
+    "name": "ipaddress",
+    "source": "C:\\Program Files\\Python314\\Lib\\ipaddress.py",
+    "type": "PYMODULE",
+    "sha256": "3fc3d0f8276914c9c6538568fbdea52645f7fd74bb9aaf62fe5759f34850eb68",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright 2007 Google Inc."
+      },
+      {
+        "line": 2,
+        "text": "#  Licensed to PSF under a Contributor Agreement."
+      }
+    ]
+  },
+  {
+    "name": "datetime",
+    "source": "C:\\Program Files\\Python314\\Lib\\datetime.py",
+    "type": "PYMODULE",
+    "sha256": "8262c677654011417ae08751ae9c38edc8ca802d21c65232452529248a17aae9",
+    "matches": []
+  },
+  {
+    "name": "_pydatetime",
+    "source": "C:\\Program Files\\Python314\\Lib\\_pydatetime.py",
+    "type": "PYMODULE",
+    "sha256": "bd2a89087577ad4b1fa6d1d4c6ea8e824ac0ff2038f0cb7dd704c18e5c3ee0e1",
+    "matches": [
+      {
+        "line": 1255,
+        "text": "        (used with permission)"
+      }
+    ]
+  },
+  {
+    "name": "_strptime",
+    "source": "C:\\Program Files\\Python314\\Lib\\_strptime.py",
+    "type": "PYMODULE",
+    "sha256": "bc94f25623a4fb039684cf7005ce622fb104473e1056fe111b0c481fb66d677a",
+    "matches": []
+  },
+  {
+    "name": "quopri",
+    "source": "C:\\Program Files\\Python314\\Lib\\quopri.py",
+    "type": "PYMODULE",
+    "sha256": "eeea2ca30c12b6a880fc34314625b2dafff51e5ee3ddf2e21e2d10be6436b9ae",
+    "matches": []
+  },
+  {
+    "name": "importlib.abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\abc.py",
+    "type": "PYMODULE",
+    "sha256": "5c1f6ea9311657493c0b30768cf3b6fe53529cfb1e615381bd875051357b5681",
+    "matches": [
+      {
+        "line": 230,
+        "text": "        reason the file cannot be written because of permissions, fail"
+      }
+    ]
+  },
+  {
+    "name": "importlib._abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\_abc.py",
+    "type": "PYMODULE",
+    "sha256": "795157b91862d662ae681c0521daa1311b34b763b955e01505a27c865d848eae",
+    "matches": []
+  },
+  {
+    "name": "importlib.metadata._itertools",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_itertools.py",
+    "type": "PYMODULE",
+    "sha256": "a31e572e13346401bff14a2a046df203b970228c281455819bd11cc2c746f6ae",
+    "matches": []
+  },
+  {
+    "name": "importlib.metadata._functools",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_functools.py",
+    "type": "PYMODULE",
+    "sha256": "da7408563c04cad511daebf9e2a1091ad148def11a388437d05b97a5618b881d",
+    "matches": []
+  },
+  {
+    "name": "importlib.metadata._collections",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_collections.py",
+    "type": "PYMODULE",
+    "sha256": "4281b8da21c38b837c93e93916d6bbc0a01f7e023c7d39251e3b80250f7d575e",
+    "matches": []
+  },
+  {
+    "name": "importlib.metadata._meta",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_meta.py",
+    "type": "PYMODULE",
+    "sha256": "961393992c2b45f0c5e359d59831518d19180baeb89d2d6c64d119d7749d6331",
+    "matches": []
+  },
+  {
+    "name": "email",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "787ffed087a35fdb01a7f925a4b32d8e1401826f297c25a90221fa3294d7a982",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "email.parser",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\parser.py",
+    "type": "PYMODULE",
+    "sha256": "11294321874b37ed44595da18ba97ed29fcf320495ae9ff54e5b8e691a057c29",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2001 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "email.feedparser",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\feedparser.py",
+    "type": "PYMODULE",
+    "sha256": "9d3dd62a48d57e7f8b91140afdf18f50c0204cff5b39196fe43099fd607b54f9",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (C) 2004 Python Software Foundation"
+      }
+    ]
+  },
+  {
+    "name": "__future__",
+    "source": "C:\\Program Files\\Python314\\Lib\\__future__.py",
+    "type": "PYMODULE",
+    "sha256": "bf11d13b6c9b2b8706be425addf399965738622bb4cc553217be16399c51d51a",
+    "matches": []
+  },
+  {
+    "name": "importlib.readers",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\readers.py",
+    "type": "PYMODULE",
+    "sha256": "5fb5ae1dcf4c24bdddcef0487dc0f5e9a7917c5280e7a993617a96c1fff25730",
+    "matches": []
+  },
+  {
+    "name": "importlib.resources.readers",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\readers.py",
+    "type": "PYMODULE",
+    "sha256": "f6aba436413edef988315f9d167d443e165a14e514edd60121e700129cb961ac",
+    "matches": [
+      {
+        "line": 171,
+        "text": "                PermissionError,"
+      }
+    ]
+  },
+  {
+    "name": "importlib.resources._itertools",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\_itertools.py",
+    "type": "PYMODULE",
+    "sha256": "d509a9da20dc9619fd2ac63f30cc088599995d3e1b38b1ee5aa68fb697de8897",
+    "matches": []
+  },
+  {
+    "name": "importlib.resources.abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\abc.py",
+    "type": "PYMODULE",
+    "sha256": "f66d4d78ae31ff360c36f18be66000326aacafb4ce851c5b10648b7c75f42333",
+    "matches": []
+  },
+  {
+    "name": "importlib.resources",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "dc6b6c0c05b3dc1c8807da5917f054258c674235b98bdc0fe52ddc303951351f",
+    "matches": []
+  },
+  {
+    "name": "importlib.resources._functional",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\_functional.py",
+    "type": "PYMODULE",
+    "sha256": "330f8ae5e54919a7d0b8391842558f456d4b08a0ffe1e0e6e14f04263188cb01",
+    "matches": []
+  },
+  {
+    "name": "importlib.resources._common",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\_common.py",
+    "type": "PYMODULE",
+    "sha256": "cf547e7b62f85105ce85194473137a95cdabb5058da0d1bf425d23eb7832cfb0",
+    "matches": []
+  },
+  {
+    "name": "importlib.resources._adapters",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\_adapters.py",
+    "type": "PYMODULE",
+    "sha256": "570783f57345f54c4348f1906be59dded85159b31ab92fd5d7ef80fe36156bbc",
+    "matches": []
+  },
+  {
+    "name": "tempfile",
+    "source": "C:\\Program Files\\Python314\\Lib\\tempfile.py",
+    "type": "PYMODULE",
+    "sha256": "8c6b485b1936ce7e5968073f9a76fa5cf50dcf14e4f63f670d4850165fa6c76d",
+    "matches": [
+      {
+        "line": 215,
+        "text": "            except PermissionError:"
+      },
+      {
+        "line": 258,
+        "text": "        except PermissionError:"
+      },
+      {
+        "line": 340,
+        "text": "    If the operating system uses permission bits to indicate whether a"
+      },
+      {
+        "line": 384,
+        "text": "        except PermissionError:"
+      },
+      {
+        "line": 918,
+        "text": "            if isinstance(exc, PermissionError):"
+      },
+      {
+        "line": 933,
+        "text": "                    except PermissionError:"
+      },
+      {
+        "line": 934,
+        "text": "                        # The PermissionError handler was originally added for"
+      },
+      {
+        "line": 938,
+        "text": "                        # raise NotADirectoryError and mask the PermissionError."
+      },
+      {
+        "line": 939,
+        "text": "                        # So we must re-raise the current PermissionError if"
+      }
+    ]
+  },
+  {
+    "name": "tokenize",
+    "source": "C:\\Program Files\\Python314\\Lib\\tokenize.py",
+    "type": "PYMODULE",
+    "sha256": "8249cdd9df4c5d4a9964787678bc626303342bed067fe7abc75d0139aa6f1d69",
+    "matches": []
+  },
+  {
+    "name": "token",
+    "source": "C:\\Program Files\\Python314\\Lib\\token.py",
+    "type": "PYMODULE",
+    "sha256": "0093ebf0af835316d68f8eba5a7ae9da24c5cd3b84b2a459c806237b95570e1a",
+    "matches": []
+  },
+  {
+    "name": "threading",
+    "source": "C:\\Program Files\\Python314\\Lib\\threading.py",
+    "type": "PYMODULE",
+    "sha256": "f4619610f468ed5d14329ac7a4cbc4b7c9e257a4e9a7cf1bc1f4f1e28ffa4f31",
+    "matches": []
+  },
+  {
+    "name": "_threading_local",
+    "source": "C:\\Program Files\\Python314\\Lib\\_threading_local.py",
+    "type": "PYMODULE",
+    "sha256": "0f71b96e3fe8020713fedc6342ea68214dd47bc93e7223a0de48d2c2ac681068",
+    "matches": []
+  },
+  {
+    "name": "struct",
+    "source": "C:\\Program Files\\Python314\\Lib\\struct.py",
+    "type": "PYMODULE",
+    "sha256": "c632708f6b3a7d8a52d875ab11cb93761bfb4ab14efe09cf0fa2c8a174ffdcdc",
+    "matches": []
+  },
+  {
+    "name": "shutil",
+    "source": "C:\\Program Files\\Python314\\Lib\\shutil.py",
+    "type": "PYMODULE",
+    "sha256": "2339bbb2af2113148eee52f0848fc2a940b463a2a01cff26f48cbfb26335d9fb",
+    "matches": [
+      {
+        "line": 412,
+        "text": "    Copy the permission bits, last access time, last modification time, and"
+      },
+      {
+        "line": 931,
+        "text": "                raise PermissionError(\"Cannot move the non-empty directory \""
+      },
+      {
+        "line": 932,
+        "text": "                                      \"'%s': Lacking write permission to '%s'.\""
+      }
+    ]
+  },
+  {
+    "name": "tarfile",
+    "source": "C:\\Program Files\\Python314\\Lib\\tarfile.py",
+    "type": "PYMODULE",
+    "sha256": "665ad7a006159ef6db252783bc474653da6c40b151f51ba8a6e19a7b1f51749a",
+    "matches": [
+      {
+        "line": 4,
+        "text": "# Copyright (C) 2002 Lars Gustaebel <lars@gustaebel.de>"
+      },
+      {
+        "line": 5,
+        "text": "# All rights reserved."
+      },
+      {
+        "line": 7,
+        "text": "# Permission  is  hereby granted,  free  of charge,  to  any person"
+      },
+      {
+        "line": 11,
+        "text": "# copy, modify, merge, publish, distribute, sublicense, and/or sell"
+      },
+      {
+        "line": 16,
+        "text": "# The above copyright  notice and this  permission notice shall  be"
+      },
+      {
+        "line": 22,
+        "text": "# NONINFRINGEMENT.  IN  NO  EVENT SHALL  THE  AUTHORS  OR COPYRIGHT"
+      },
+      {
+        "line": 798,
+        "text": "    # Limit permissions (no high bits, and go-w)"
+      },
+      {
+        "line": 804,
+        "text": "            # For data, handle permissions & file types"
+      },
+      {
+        "line": 890,
+        "text": "        mode = 'Permission bits.',"
+      },
+      {
+        "line": 920,
+        "text": "        self.mode = 0o644       # file permissions"
+      },
+      {
+        "line": 2412,
+        "text": "           directory and set owner, modification time and permissions on"
+      },
+      {
+        "line": 2436,
+        "text": "                # since permissions can interfere with extraction and"
+      },
+      {
+        "line": 2622,
+        "text": "            # default permissions."
+      },
+      {
+        "line": 2815,
+        "text": "        \"\"\"Set file permissions of targetpath according to tarinfo."
+      }
+    ]
+  },
+  {
+    "name": "gzip",
+    "source": "C:\\Program Files\\Python314\\Lib\\gzip.py",
+    "type": "PYMODULE",
+    "sha256": "68987cf83c74f3e6cfb436adcf0c37acb4ba02bf2e45dc11285b951324de7485",
+    "matches": []
+  },
+  {
+    "name": "compression._common._streams",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\_common\\_streams.py",
+    "type": "PYMODULE",
+    "sha256": "4b1b6f94ce0092c359fef5d474066bf073047daaeeab3b790a65e17d50f48899",
+    "matches": []
+  },
+  {
+    "name": "compression._common",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\_common\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matches": []
+  },
+  {
+    "name": "fnmatch",
+    "source": "C:\\Program Files\\Python314\\Lib\\fnmatch.py",
+    "type": "PYMODULE",
+    "sha256": "52a65ca47cb1d6bf5b664f39d2067ecf43af468fff19443a9bae7bc79905ef21",
+    "matches": []
+  },
+  {
+    "name": "importlib.util",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\util.py",
+    "type": "PYMODULE",
+    "sha256": "927908bb9e12e35fa05ddc827fbd6163864bac731da8cebbd50453ed30e3a2ea",
+    "matches": []
+  },
+  {
+    "name": "inspect",
+    "source": "C:\\Program Files\\Python314\\Lib\\inspect.py",
+    "type": "PYMODULE",
+    "sha256": "ea847595405975eab0634af5fce5c8d53cbb8c32ed839cc57cf3375b666cc338",
+    "matches": [
+      {
+        "line": 29,
+        "text": "# This module is in the public domain.  No warranties."
+      }
+    ]
+  },
+  {
+    "name": "dis",
+    "source": "C:\\Program Files\\Python314\\Lib\\dis.py",
+    "type": "PYMODULE",
+    "sha256": "c07e4facca71011cc87faad0c8ef40c039da81ba0752ae398046b41b256d18d3",
+    "matches": []
+  },
+  {
+    "name": "opcode",
+    "source": "C:\\Program Files\\Python314\\Lib\\opcode.py",
+    "type": "PYMODULE",
+    "sha256": "d128490c07322e0e5dc686faa83db3d4553faf03d68eda547d33554fd2d4ca3f",
+    "matches": []
+  },
+  {
+    "name": "_opcode_metadata",
+    "source": "C:\\Program Files\\Python314\\Lib\\_opcode_metadata.py",
+    "type": "PYMODULE",
+    "sha256": "f3406718afbe42308d7b343d4353f410837a4da970d5e1346815b7fef70d24f8",
+    "matches": []
+  },
+  {
+    "name": "stringprep",
+    "source": "C:\\Program Files\\Python314\\Lib\\stringprep.py",
+    "type": "PYMODULE",
+    "sha256": "fe08a5c09b78e5037f7ccb95b9014c5f4cc2b3968c9001f321d4788e0adb45eb",
+    "matches": []
+  },
+  {
+    "name": "_py_warnings",
+    "source": "C:\\Program Files\\Python314\\Lib\\_py_warnings.py",
+    "type": "PYMODULE",
+    "sha256": "8261e35fff14aa7a615a83c844c0e9db4f0541e088bde4f2e94581d219033d42",
+    "matches": []
+  },
+  {
+    "name": "tracemalloc",
+    "source": "C:\\Program Files\\Python314\\Lib\\tracemalloc.py",
+    "type": "PYMODULE",
+    "sha256": "488c28ad5fd084dd715986ea235928894f1b140ac880a5872655a99c97054dc2",
+    "matches": []
+  },
+  {
+    "name": "pickle",
+    "source": "C:\\Program Files\\Python314\\Lib\\pickle.py",
+    "type": "PYMODULE",
+    "sha256": "144fdf593814627e13a5fcb0947728e8f0775ecdec181046ee4609063cf232ec",
+    "matches": []
+  },
+  {
+    "name": "pprint",
+    "source": "C:\\Program Files\\Python314\\Lib\\pprint.py",
+    "type": "PYMODULE",
+    "sha256": "c29eb77af95120a7e9b107b6dc3cf093fcbe37b22aa27441cf58cacbeb56904e",
+    "matches": []
+  },
+  {
+    "name": "_compat_pickle",
+    "source": "C:\\Program Files\\Python314\\Lib\\_compat_pickle.py",
+    "type": "PYMODULE",
+    "sha256": "dd383f044e69d681fd46ced0bc2846f487e617380024a34aef06340ee34f43fb",
+    "matches": [
+      {
+        "line": 31,
+        "text": "    'dbhash': 'dbm.bsd',"
+      },
+      {
+        "line": 237,
+        "text": "    'PermissionError',"
+      }
+    ]
+  },
+  {
+    "name": "_py_abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\_py_abc.py",
+    "type": "PYMODULE",
+    "sha256": "8f790c97331a66ea442964314843f7cc8863fb3d9b899183f6d02598d4361a5c",
+    "matches": []
+  },
+  {
+    "name": "tkinter.font",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\font.py",
+    "type": "PYMODULE",
+    "sha256": "b9aa2df909024b1f27ca46affe796c8f1771cf627b10494789d5fb808421d8fe",
+    "matches": []
+  },
+  {
+    "name": "tkinter",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "c2df00c79b9d30e9da05b744b5703a029d0ac413023d86229f75c929fb301b13",
+    "matches": []
+  },
+  {
+    "name": "tkinter.ttk",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\ttk.py",
+    "type": "PYMODULE",
+    "sha256": "7a77634b8d1e07473bef7b464c500184f92ae510523ee5ce55ffd130b440fb85",
+    "matches": []
+  },
+  {
+    "name": "tkinter.filedialog",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\filedialog.py",
+    "type": "PYMODULE",
+    "sha256": "296c216a2bb76d3415605c1d523daee4937d240e01f2dc201b0f0732017c8c6e",
+    "matches": []
+  },
+  {
+    "name": "tkinter.simpledialog",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\simpledialog.py",
+    "type": "PYMODULE",
+    "sha256": "b021a3e14495c85c0b1116dfa6864144c2c3c8e2dde2279071a794574e7e2ded",
+    "matches": [
+      {
+        "line": 4,
+        "text": "# Copyright (c) 1997 by Fredrik Lundh"
+      },
+      {
+        "line": 6,
+        "text": "# This copyright applies to Dialog, askinteger, askfloat and asktring"
+      }
+    ]
+  },
+  {
+    "name": "tkinter.dialog",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\dialog.py",
+    "type": "PYMODULE",
+    "sha256": "562643a670ae4ac6319b34f93776d0fc4636765c320b3067d2f5164c5fc4e5b5",
+    "matches": []
+  },
+  {
+    "name": "tkinter.messagebox",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\messagebox.py",
+    "type": "PYMODULE",
+    "sha256": "57e037eaa580d6c4453c2e5fa907a23961385a656ead1901b73281adf8f5986e",
+    "matches": []
+  },
+  {
+    "name": "tkinter.commondialog",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\commondialog.py",
+    "type": "PYMODULE",
+    "sha256": "051f370511e07ae6d05c894991b4aa44cc671098149953453cc14b219c96e4d4",
+    "matches": []
+  },
+  {
+    "name": "tkinter.constants",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\constants.py",
+    "type": "PYMODULE",
+    "sha256": "0ffd883463f20255fbd458d8abd15a6842190f2f5cc182416cb9a15ffb1e1052",
+    "matches": []
+  },
+  {
+    "name": "uuid",
+    "source": "C:\\Program Files\\Python314\\Lib\\uuid.py",
+    "type": "PYMODULE",
+    "sha256": "f1d192fb38c59b447124ff6abb86d7b348a2aae15e30fabad604d4e57564d87b",
+    "matches": []
+  },
+  {
+    "name": "subprocess",
+    "source": "C:\\Program Files\\Python314\\Lib\\subprocess.py",
+    "type": "PYMODULE",
+    "sha256": "a7b6bdf4657b018e4e76f22ebbb975a5fa6f0501088177fe950df1e20c18b209",
+    "matches": [
+      {
+        "line": 5,
+        "text": "# Copyright (c) 2003-2005 by Peter Astrand <astrand@lysator.liu.se>"
+      },
+      {
+        "line": 7,
+        "text": "# Licensed to PSF under a Contributor Agreement."
+      },
+      {
+        "line": 1708,
+        "text": "            except PermissionError:"
+      }
+    ]
+  },
+  {
+    "name": "signal",
+    "source": "C:\\Program Files\\Python314\\Lib\\signal.py",
+    "type": "PYMODULE",
+    "sha256": "0b7e3d3d39a120142dbf4875d7d79579cad8fee662add30c2375a797f0d2386e",
+    "matches": []
+  },
+  {
+    "name": "platform",
+    "source": "C:\\Program Files\\Python314\\Lib\\platform.py",
+    "type": "PYMODULE",
+    "sha256": "4277b504e5e668c498fa6ffb96805ffb1ee86610eda7ad266c822f441ac6cd78",
+    "matches": [
+      {
+        "line": 92,
+        "text": "__copyright__ = \"\"\""
+      },
+      {
+        "line": 93,
+        "text": "    Copyright (c) 1999-2000, Marc-Andre Lemburg; mailto:mal@lemburg.com"
+      },
+      {
+        "line": 94,
+        "text": "    Copyright (c) 2000-2010, eGenix.com Software GmbH; mailto:info@egenix.com"
+      },
+      {
+        "line": 96,
+        "text": "    Permission to use, copy, modify, and distribute this software and its"
+      },
+      {
+        "line": 98,
+        "text": "    provided that the above copyright notice appear in all copies and that"
+      },
+      {
+        "line": 99,
+        "text": "    both that copyright notice and this permission notice appear in"
+      }
+    ]
+  },
+  {
+    "name": "queue",
+    "source": "C:\\Program Files\\Python314\\Lib\\queue.py",
+    "type": "PYMODULE",
+    "sha256": "6034bec6d992edef9753ff7022ff5c6dfc252fed0339315dfaa47bdae6b99546",
+    "matches": []
+  },
+  {
+    "name": "ctypes._layout",
+    "source": "C:\\Program Files\\Python314\\Lib\\ctypes\\_layout.py",
+    "type": "PYMODULE",
+    "sha256": "13eb492c805248ffd411aa4d61e4de90dbd89ef05b5c85152262847c690a7916",
+    "matches": []
+  },
+  {
+    "name": "compression.zstd",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\zstd\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "6e1a4483dd9e05628a7767955cee97ae947639f586f2d925dd821b2dcb863500",
+    "matches": []
+  },
+  {
+    "name": "compression.zstd._zstdfile",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\zstd\\_zstdfile.py",
+    "type": "PYMODULE",
+    "sha256": "ecfeb88f461916d9c2d19d058e4db5eb06173729889d47b51ec992e7fb2f88b5",
+    "matches": []
+  },
+  {
+    "name": "compression",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matches": []
+  },
+  {
+    "name": "ssl",
+    "source": "C:\\Program Files\\Python314\\Lib\\ssl.py",
+    "type": "PYMODULE",
+    "sha256": "73e36170cf1ccc8e0c2fbdd964080adfee9b0eda1479c7cd06194a8a74eb5689",
+    "matches": [
+      {
+        "line": 525,
+        "text": "        except PermissionError:"
+      }
+    ]
+  },
+  {
+    "name": "lzma",
+    "source": "C:\\Program Files\\Python314\\Lib\\lzma.py",
+    "type": "PYMODULE",
+    "sha256": "11a62598bf2434807173253ad4af0604e7d54ad06626d2d66828da7255b9756e",
+    "matches": []
+  },
+  {
+    "name": "decimal",
+    "source": "C:\\Program Files\\Python314\\Lib\\decimal.py",
+    "type": "PYMODULE",
+    "sha256": "8e2c8f5b6a30f488597a17216a54b5a5090d97c0662451c280b1fb4779f9c6c3",
+    "matches": []
+  },
+  {
+    "name": "_pydecimal",
+    "source": "C:\\Program Files\\Python314\\Lib\\_pydecimal.py",
+    "type": "PYMODULE",
+    "sha256": "078b8110cbd27c3796485f1b810441b93d5d0f212135879b00e2af9a90e28c88",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright (c) 2004 Python Software Foundation."
+      },
+      {
+        "line": 2,
+        "text": "# All rights reserved."
+      }
+    ]
+  },
+  {
+    "name": "contextvars",
+    "source": "C:\\Program Files\\Python314\\Lib\\contextvars.py",
+    "type": "PYMODULE",
+    "sha256": "4cd971c36287316b015b0e3c594d22b18b1e222a203def4e7eaa7ac7c50c8339",
+    "matches": []
+  },
+  {
+    "name": "bz2",
+    "source": "C:\\Program Files\\Python314\\Lib\\bz2.py",
+    "type": "PYMODULE",
+    "sha256": "733b22c0a611ca455bd4523be80ab529f2672513a229820e3ad1a2eb8c079cc3",
+    "matches": []
+  },
+  {
+    "name": "codeop",
+    "source": "C:\\Program Files\\Python314\\Lib\\codeop.py",
+    "type": "PYMODULE",
+    "sha256": "2a18e2ebcf8da7507b8064956eca9c305289b0f18b61f2d6b1bd22c474b67b45",
+    "matches": []
+  },
+  {
+    "name": "pathlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\pathlib\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "208546aa566ca8df4b8e1259f30209c0f803c3f920e6d080ae1b10d53d05bd72",
+    "matches": [
+      {
+        "line": 1025,
+        "text": "        Change the permissions of the path, like os.chmod()."
+      },
+      {
+        "line": 1032,
+        "text": "        permissions are changed, rather than its target's."
+      }
+    ]
+  },
+  {
+    "name": "urllib.error",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\error.py",
+    "type": "PYMODULE",
+    "sha256": "17e896a26ff42405f58189de81a531b17630398cfbc7c9e2b72ed1ac472acf01",
+    "matches": []
+  },
+  {
+    "name": "urllib.response",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\response.py",
+    "type": "PYMODULE",
+    "sha256": "3b79834fb777bcc3601b05c8a2bbfab1a72bf99b10e5a5d2c20a7c3a4583d0cf",
+    "matches": []
+  },
+  {
+    "name": "urllib.request",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\request.py",
+    "type": "PYMODULE",
+    "sha256": "85f6ea0e6af99603cbc4f25f1ec228f232710e6ebf5a3c9194756ab3e5d16809",
+    "matches": [
+      {
+        "line": 78,
+        "text": "# check digest against correct (i.e. non-apache) implementation"
+      }
+    ]
+  },
+  {
+    "name": "ftplib",
+    "source": "C:\\Program Files\\Python314\\Lib\\ftplib.py",
+    "type": "PYMODULE",
+    "sha256": "d580108b6a8a386d1ac8f601386ee2983533e7d8dd32939fd33629fdbe3be01e",
+    "matches": []
+  },
+  {
+    "name": "netrc",
+    "source": "C:\\Program Files\\Python314\\Lib\\netrc.py",
+    "type": "PYMODULE",
+    "sha256": "336b52f9c2752f0f45d3dd462d527b6fdf9c9be358f0d9bdb926683923b10ae4",
+    "matches": [
+      {
+        "line": 170,
+        "text": "                    \" permissions must restrict access to only\""
+      }
+    ]
+  },
+  {
+    "name": "mimetypes",
+    "source": "C:\\Program Files\\Python314\\Lib\\mimetypes.py",
+    "type": "PYMODULE",
+    "sha256": "1efbd072760038d368a49892d3bf73f7c7446458ccf54a203b0a690eec07f0df",
+    "matches": [
+      {
+        "line": 46,
+        "text": "    \"/etc/httpd/conf/mime.types\",               # Apache"
+      },
+      {
+        "line": 47,
+        "text": "    \"/etc/apache/mime.types\",                   # Apache 1"
+      },
+      {
+        "line": 48,
+        "text": "    \"/etc/apache2/mime.types\",                  # Apache 2"
+      },
+      {
+        "line": 51,
+        "text": "    \"/usr/local/etc/httpd/conf/mime.types\",     # Apache 1.2"
+      },
+      {
+        "line": 52,
+        "text": "    \"/usr/local/etc/mime.types\",                # Apache 1.3"
+      }
+    ]
+  },
+  {
+    "name": "http.cookiejar",
+    "source": "C:\\Program Files\\Python314\\Lib\\http\\cookiejar.py",
+    "type": "PYMODULE",
+    "sha256": "b0b75f457b4d1bbc6e8cfa3b286bd1cc878434c5941dbd8a766331092ecc1887",
+    "matches": []
+  },
+  {
+    "name": "http",
+    "source": "C:\\Program Files\\Python314\\Lib\\http\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "d3bf78d291fe30f7c826140b720c084d741f512d5b45407c16e055b442a102ee",
+    "matches": [
+      {
+        "line": 97,
+        "text": "        'No permission -- see authorization schemes')"
+      }
+    ]
+  },
+  {
+    "name": "logging",
+    "source": "C:\\Program Files\\Python314\\Lib\\logging\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "7d905996477ee864b14c3fe2dc1ce5e58851c0f16160f35fb6291b3718ec3b10",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright 2001-2022 by Vinay Sajip. All Rights Reserved."
+      },
+      {
+        "line": 3,
+        "text": "# Permission to use, copy, modify, and distribute this software and its"
+      },
+      {
+        "line": 5,
+        "text": "# provided that the above copyright notice appear in all copies and that"
+      },
+      {
+        "line": 6,
+        "text": "# both that copyright notice and this permission notice appear in"
+      },
+      {
+        "line": 9,
+        "text": "# of the software without specific, written prior permission."
+      },
+      {
+        "line": 21,
+        "text": "Copyright (C) 2001-2022 Vinay Sajip. All Rights Reserved."
+      }
+    ]
+  },
+  {
+    "name": "http.client",
+    "source": "C:\\Program Files\\Python314\\Lib\\http\\client.py",
+    "type": "PYMODULE",
+    "sha256": "2f5b1c6d8fa41fe021b5bb7a50b3866332581ff9dab57ed0239d4da4198fb23e",
+    "matches": [
+      {
+        "line": 1228,
+        "text": "                # it twice; some web servers (such as Apache) barf"
+      }
+    ]
+  },
+  {
+    "name": "pathlib._os",
+    "source": "C:\\Program Files\\Python314\\Lib\\pathlib\\_os.py",
+    "type": "PYMODULE",
+    "sha256": "6d0d7b691069830cc46a971b8c45ee8a8f0a5340ab981b5c15183054cc9a77c9",
+    "matches": [
+      {
+        "line": 281,
+        "text": "    copy_posix_permissions = ("
+      },
+      {
+        "line": 282,
+        "text": "        hasattr(info, '_posix_permissions') and"
+      },
+      {
+        "line": 284,
+        "text": "    if copy_posix_permissions:"
+      },
+      {
+        "line": 285,
+        "text": "        posix_permissions = info._posix_permissions(follow_symlinks=follow_symlinks)"
+      },
+      {
+        "line": 287,
+        "text": "            os.chmod(target, posix_permissions, follow_symlinks=follow_symlinks)"
+      },
+      {
+        "line": 358,
+        "text": "    def _posix_permissions(self, *, follow_symlinks=True):"
+      },
+      {
+        "line": 359,
+        "text": "        \"\"\"Return the POSIX file permissions.\"\"\""
+      }
+    ]
+  },
+  {
+    "name": "glob",
+    "source": "C:\\Program Files\\Python314\\Lib\\glob.py",
+    "type": "PYMODULE",
+    "sha256": "132d3042ba733722198954387e61953a77cbfaebb5588cbf2496036fd1fa5f6c",
+    "matches": []
+  },
+  {
+    "name": "json",
+    "source": "C:\\Program Files\\Python314\\Lib\\json\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "0439e6546415d4147396afac324beadb7a8dc2c1e2391dcb541fb34c83986d8f",
+    "matches": []
+  },
+  {
+    "name": "json.encoder",
+    "source": "C:\\Program Files\\Python314\\Lib\\json\\encoder.py",
+    "type": "PYMODULE",
+    "sha256": "498ba55bf9907208e58426f98dd72e2756417ab5478b141284abd373863e621c",
+    "matches": []
+  },
+  {
+    "name": "json.decoder",
+    "source": "C:\\Program Files\\Python314\\Lib\\json\\decoder.py",
+    "type": "PYMODULE",
+    "sha256": "604bd92a9459f42143208068f0f321d816a81bdb920c7a3d7fb509bb06833ecc",
+    "matches": []
+  },
+  {
+    "name": "json.scanner",
+    "source": "C:\\Program Files\\Python314\\Lib\\json\\scanner.py",
+    "type": "PYMODULE",
+    "sha256": "b2577f9db9f69a0a27f251776349238b17b8b214a01128e7477b0f7d8e24a186",
+    "matches": []
+  },
+  {
+    "name": "hashlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\hashlib.py",
+    "type": "PYMODULE",
+    "sha256": "271b00a30d27c3cdd99b7f70962680f8455d3057b3c103f028e2da31141b91ee",
+    "matches": [
+      {
+        "line": 1,
+        "text": "#.  Copyright (C) 2005-2010   Gregory P. Smith (greg@krypto.org)"
+      },
+      {
+        "line": 2,
+        "text": "#  Licensed to PSF under a Contributor Agreement."
+      }
+    ]
+  },
+  {
+    "name": "ctypes.wintypes",
+    "source": "C:\\Program Files\\Python314\\Lib\\ctypes\\wintypes.py",
+    "type": "PYMODULE",
+    "sha256": "22948fd71cff56589e80eba0c9e41e34b21a341920e261e3bbf2839fe6c1f1fe",
+    "matches": []
+  },
+  {
+    "name": "ctypes",
+    "source": "C:\\Program Files\\Python314\\Lib\\ctypes\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "8c16b1320357ccfac6cc4b6d08e6d61b5dfb8bc700877b35fb711a840d65aecd",
+    "matches": []
+  },
+  {
+    "name": "ctypes._endian",
+    "source": "C:\\Program Files\\Python314\\Lib\\ctypes\\_endian.py",
+    "type": "PYMODULE",
+    "sha256": "f2752ab2425dac9bfaff5aa1a3c6cd66aa342fee0db2f2a42de568fc59d5cbea",
+    "matches": []
+  },
+  {
+    "name": "sysconfig",
+    "source": "C:\\Program Files\\Python314\\Lib\\sysconfig\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "2c73b4fcf9e4a938018a03f9e81801e2c81ed4f1fd59a394c69f62ca13e84e66",
+    "matches": []
+  },
+  {
+    "name": "_aix_support",
+    "source": "C:\\Program Files\\Python314\\Lib\\_aix_support.py",
+    "type": "PYMODULE",
+    "sha256": "4bbede7fc7b15c30dd3cdd54f40347dd21f9b6e65d1ca38bf831a7b50d456583",
+    "matches": []
+  },
+  {
+    "name": "ntpath",
+    "source": "C:\\Program Files\\Python314\\Lib\\ntpath.py",
+    "type": "PYMODULE",
+    "sha256": "5964199f4d108700723d503faf310d823747dd30c94360f3ab433d3c00cf50b3",
+    "matches": []
+  },
+  {
+    "name": "_weakrefset",
+    "source": "C:\\Program Files\\Python314\\Lib\\_weakrefset.py",
+    "type": "PYMODULE",
+    "sha256": "1240398ecc4a08560bd03eb6ac97a70e8a10541709ad178ccc901c2c39d352c4",
+    "matches": []
+  },
+  {
+    "name": "encodings.zlib_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\zlib_codec.py",
+    "type": "PYMODULE",
+    "sha256": "9b660028249bdb7e9b80af1d5432bf0c90b132a6d0dd205e2ded2a3b3275b728",
+    "matches": []
+  },
+  {
+    "name": "encodings.uu_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\uu_codec.py",
+    "type": "PYMODULE",
+    "sha256": "3991c68acbb5ce946c6ba71ccb044fbbb449f9eac9b76262456537eaebef9340",
+    "matches": []
+  },
+  {
+    "name": "encodings.utf_8_sig",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_8_sig.py",
+    "type": "PYMODULE",
+    "sha256": "21a95bb95448f2f064f08aa2c89e843b87a20a5a13c45c6c47c288f2be5219a4",
+    "matches": []
+  },
+  {
+    "name": "encodings.utf_8",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_8.py",
+    "type": "PYMODULE",
+    "sha256": "9c54c7db8ce0722ca4ddb5f45d4e170357e37991afb3fcdc091721bf6c09257e",
+    "matches": [
+      {
+        "line": 6,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.utf_7",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_7.py",
+    "type": "PYMODULE",
+    "sha256": "1be7fc4c85edaab33427d3f1230d56b8a4b0d75566f726d9dfc50facea36688b",
+    "matches": []
+  },
+  {
+    "name": "encodings.utf_32_le",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_32_le.py",
+    "type": "PYMODULE",
+    "sha256": "945af03d1da591640de7176bef879658594b399ac7bbe564d790893ca7b38a73",
+    "matches": []
+  },
+  {
+    "name": "encodings.utf_32_be",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_32_be.py",
+    "type": "PYMODULE",
+    "sha256": "a3698a68287cc78323117d14be3b0b40f46289a850eb06aa9a5328d44b2a30ef",
+    "matches": []
+  },
+  {
+    "name": "encodings.utf_32",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_32.py",
+    "type": "PYMODULE",
+    "sha256": "3b3f020333e96039b51b184f163b6f2021adddbd9737e19774d9d2b682555f81",
+    "matches": []
+  },
+  {
+    "name": "encodings.utf_16_le",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_16_le.py",
+    "type": "PYMODULE",
+    "sha256": "6d3b04f3abd9fb6151fee5ca0426c2e7ed2677ef1358c269747ff8946ffc02b9",
+    "matches": [
+      {
+        "line": 6,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.utf_16_be",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_16_be.py",
+    "type": "PYMODULE",
+    "sha256": "16329b46d794f4d13b38a7a2540002e72e176d85237872ca3a24bf3c90d7665c",
+    "matches": [
+      {
+        "line": 6,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.utf_16",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_16.py",
+    "type": "PYMODULE",
+    "sha256": "3a39a901a88a546d99131e5f0e6064629681acf662708eac1cb46bdb2ae6f2e0",
+    "matches": [
+      {
+        "line": 6,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.unicode_escape",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\unicode_escape.py",
+    "type": "PYMODULE",
+    "sha256": "1d1372cf4f46e2f99820070b78563bd3eeed60ffc43a932b483cc7918f3da5e9",
+    "matches": [
+      {
+        "line": 6,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.undefined",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\undefined.py",
+    "type": "PYMODULE",
+    "sha256": "b642384a53c14876fd053ab263293987ee5c20a42650b997c58e9b938055301e",
+    "matches": [
+      {
+        "line": 9,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.tis_620",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\tis_620.py",
+    "type": "PYMODULE",
+    "sha256": "18afe3a0fd28797d71762eaffadc9822e0cb8832be696af2298f6727ab92627f",
+    "matches": []
+  },
+  {
+    "name": "encodings.shift_jisx0213",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\shift_jisx0213.py",
+    "type": "PYMODULE",
+    "sha256": "16be3cdc9efa7c3a6ec5a683bc03bcaa9dbb41fcc70c92900130175a761a9d62",
+    "matches": []
+  },
+  {
+    "name": "encodings.shift_jis_2004",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\shift_jis_2004.py",
+    "type": "PYMODULE",
+    "sha256": "b806adf317a9920e69a1deb14c7f078f0d5a9bd26bd370c89492f4dd296aa52a",
+    "matches": []
+  },
+  {
+    "name": "encodings.shift_jis",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\shift_jis.py",
+    "type": "PYMODULE",
+    "sha256": "195c87bf032904002d5adb51c256ae14d99f4a69ffc15c989ca34dd51fc203d7",
+    "matches": []
+  },
+  {
+    "name": "encodings.rot_13",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\rot_13.py",
+    "type": "PYMODULE",
+    "sha256": "dc6052650356095a92a8cb3a6c63300b7f51a63b6cd3b6f636350b5f22cda32a",
+    "matches": []
+  },
+  {
+    "name": "encodings.raw_unicode_escape",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\raw_unicode_escape.py",
+    "type": "PYMODULE",
+    "sha256": "2cc24ffc2d06cab80423ada94e3dffc02c010346e17efc2fffe86825a6e07808",
+    "matches": [
+      {
+        "line": 6,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.quopri_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\quopri_codec.py",
+    "type": "PYMODULE",
+    "sha256": "4bf9a405b6f2359e5b931e0d9fb9bd9609b013688ce2e58aebbd9bfcb119a356",
+    "matches": []
+  },
+  {
+    "name": "encodings.punycode",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\punycode.py",
+    "type": "PYMODULE",
+    "sha256": "4e149846f99ae996dbbe81440667e1ade27db98febf85cf8a4e56fdb36f6dfa2",
+    "matches": []
+  },
+  {
+    "name": "encodings.ptcp154",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\ptcp154.py",
+    "type": "PYMODULE",
+    "sha256": "f3bda3c1415d37dd1c314e3f474529913f36f7021279d82ded0d11154eed55f2",
+    "matches": [
+      {
+        "line": 5,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      },
+      {
+        "line": 6,
+        "text": "(c) Copyright 2000 Guido van Rossum."
+      },
+      {
+        "line": 222,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.palmos",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\palmos.py",
+    "type": "PYMODULE",
+    "sha256": "c2e72409d363242111552d3908a67d761a3b477201e5cef8a77e029a811c1d4c",
+    "matches": [
+      {
+        "line": 218,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.oem",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\oem.py",
+    "type": "PYMODULE",
+    "sha256": "991d1fd2f4b815943eae7f7bfa9f87e2de980acb08932bea3258fb034902a15f",
+    "matches": []
+  },
+  {
+    "name": "encodings.mbcs",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mbcs.py",
+    "type": "PYMODULE",
+    "sha256": "b00887a6d93c97d320cbb1c3379bd7c6de767ccfc34ed13442891e06cc62f148",
+    "matches": [
+      {
+        "line": 7,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.mac_turkish",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_turkish.py",
+    "type": "PYMODULE",
+    "sha256": "e7f9e6c9f92513c69754aef1d7ab235b09e9eeadbbced4c86df6e2aa2d06a1ef",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.mac_romanian",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_romanian.py",
+    "type": "PYMODULE",
+    "sha256": "1de13f2703a62479c4312f9a39514c7691cf7f737958b3915af395a53a596183",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.mac_roman",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_roman.py",
+    "type": "PYMODULE",
+    "sha256": "6bf6fde10f2350232de5ee47d27cae885362602443b59a924de8eb6998b18bb2",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.mac_latin2",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_latin2.py",
+    "type": "PYMODULE",
+    "sha256": "74c9045009fabffa3e81b5b41d97a85860ba42d109db6673a276ea8ba9b59e56",
+    "matches": [
+      {
+        "line": 5,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      },
+      {
+        "line": 6,
+        "text": "(c) Copyright 2000 Guido van Rossum."
+      },
+      {
+        "line": 222,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.mac_iceland",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_iceland.py",
+    "type": "PYMODULE",
+    "sha256": "64de55fd0ea0fe4d2512b2303dcb3d20cc57061d78d08a11d3aa6f19e1877826",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.mac_greek",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_greek.py",
+    "type": "PYMODULE",
+    "sha256": "4c67d361f922b611213fd8feb9fcaaa9ff8cb57cd961f1ca1b5cf4483b1dee66",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.mac_farsi",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_farsi.py",
+    "type": "PYMODULE",
+    "sha256": "b0f1fa8399ad1844ef5f07acfcd523585ab576f411d845a008a610ff6a25ad31",
+    "matches": []
+  },
+  {
+    "name": "encodings.mac_cyrillic",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_cyrillic.py",
+    "type": "PYMODULE",
+    "sha256": "ac11e1f54789aff782d79fe7d6fd52183ef0f57b6ac4a0f680353fe0113f0d4d",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.mac_croatian",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_croatian.py",
+    "type": "PYMODULE",
+    "sha256": "68539ca54ffd5d96c07f3590e720d8a28009cb7caa13e607ac3084d19dd5a19a",
+    "matches": [
+      {
+        "line": 265,
+        "text": "    '\\xa9'     #  0xD9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.mac_arabic",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_arabic.py",
+    "type": "PYMODULE",
+    "sha256": "f5c262f930f3b7d83466283347f8b0d7b5c7cbf18dd6fceb4faf93dbcd58839e",
+    "matches": []
+  },
+  {
+    "name": "encodings.latin_1",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\latin_1.py",
+    "type": "PYMODULE",
+    "sha256": "6d5a6c46fe6675543ea3d04d9b27ccce8e04d6dfeb376691381b62d806a5d016",
+    "matches": [
+      {
+        "line": 6,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.kz1048",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\kz1048.py",
+    "type": "PYMODULE",
+    "sha256": "da8bac477f14620d8aa89eb6cb8963602e1c39724148369c88ef48c95d495011",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'      #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.koi8_u",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\koi8_u.py",
+    "type": "PYMODULE",
+    "sha256": "9f77f72f8a42a1ba97c7d53afdb6f6a6d4e08707caa4d4cd57d6c113156bb32b",
+    "matches": [
+      {
+        "line": 239,
+        "text": "    '\\xa9'     #  0xBF -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.koi8_t",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\koi8_t.py",
+    "type": "PYMODULE",
+    "sha256": "86d922a935afde1bd7c22cf8a9f23a237511c92c51509a80051dd2862a84d09f",
+    "matches": [
+      {
+        "line": 240,
+        "text": "    '\\xa9'     #  0xBF -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.koi8_r",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\koi8_r.py",
+    "type": "PYMODULE",
+    "sha256": "90a883b291d5f1e6dbb735413d51648c31580b1927500161c16624836d01e5ee",
+    "matches": [
+      {
+        "line": 239,
+        "text": "    '\\xa9'     #  0xBF -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.johab",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\johab.py",
+    "type": "PYMODULE",
+    "sha256": "c83aa2098ab15fbad7eb999c303b27350b0459ee9f6fc2b2bf4004d4285f9e8d",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso8859_9",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_9.py",
+    "type": "PYMODULE",
+    "sha256": "fd0ccfde95fcfebf48ba5ed5f697c4799c3303b853077f48ffef2fd9ef1e30c8",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.iso8859_8",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_8.py",
+    "type": "PYMODULE",
+    "sha256": "63d11b2592bdb036c8f4150ec1f968d1a6e01d22af8d7daf94f6c72e0a8fd752",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.iso8859_7",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_7.py",
+    "type": "PYMODULE",
+    "sha256": "41feb2bec72e3f07c0d67f0e421ff8e51a8e1688aa20af7c8a12ce0ddf464104",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.iso8859_6",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_6.py",
+    "type": "PYMODULE",
+    "sha256": "1543f9ad8dcc4aa912c5c901a5a216a4ea3db62fb19197a0d90ccc0ee69b4538",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso8859_5",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_5.py",
+    "type": "PYMODULE",
+    "sha256": "4622bb45469e23c852698a6b784b5e28afd8072fddb8e319c02d39b138cb9dbe",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso8859_4",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_4.py",
+    "type": "PYMODULE",
+    "sha256": "164c26a1a13dc22a21a7f80e5c0176ea9223111b759d2ed1cd8b3c55aab63bbd",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso8859_3",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_3.py",
+    "type": "PYMODULE",
+    "sha256": "e372e25b32e8657db9b57b3c9b53d68b67f3fc6651c53b071dcac6cab6662fca",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso8859_2",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_2.py",
+    "type": "PYMODULE",
+    "sha256": "d9102ae464030e5a0f4d1712435ac3bdb2fa98ecaa689b5965442ef92b13dfec",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso8859_16",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_16.py",
+    "type": "PYMODULE",
+    "sha256": "f49fff248546d510f7ecb5fc2c25c9b68925a2f483b938035cd7a54957a560a2",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.iso8859_15",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_15.py",
+    "type": "PYMODULE",
+    "sha256": "d703d64ae2d23602e38c2f387eeffd5d4e5792209bc3ce64928fee2f99dcd906",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.iso8859_14",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_14.py",
+    "type": "PYMODULE",
+    "sha256": "c498772fadf244077b650e468e7922ae1c0db74ed6984a2a81bc0e088631f0f9",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.iso8859_13",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_13.py",
+    "type": "PYMODULE",
+    "sha256": "bee45734b991c04e76c2aba2ba8c7208f6ba743324d815de95965945643d8084",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.iso8859_11",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_11.py",
+    "type": "PYMODULE",
+    "sha256": "5e346f5769e0c3eeb6b5547b954481a821481a970aa8fec33bffbf07b880689a",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso8859_10",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_10.py",
+    "type": "PYMODULE",
+    "sha256": "76216c65399de88b6d40e0be3209ed7b14d6dd87afb9c0a984adddd0cf6b559f",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso8859_1",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_1.py",
+    "type": "PYMODULE",
+    "sha256": "ccfdba207b483dcd38673d85b6e2a773a5bf64e8ae9db7e90a01f8014e62b24a",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.iso2022_kr",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_kr.py",
+    "type": "PYMODULE",
+    "sha256": "fd9efd7094361f6557d00857e332d7229e922597336a0714fb0fa2402c954029",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso2022_jp_ext",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_ext.py",
+    "type": "PYMODULE",
+    "sha256": "5b4439c7dbe65638166a70c5404cabb72552019d1f497193c6689b86bd3c4c94",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso2022_jp_3",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_3.py",
+    "type": "PYMODULE",
+    "sha256": "2a2ae4368d962c2e7b5db2f29ee89efd5a7fdb881def523c21670e0d1a1c50ce",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso2022_jp_2004",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_2004.py",
+    "type": "PYMODULE",
+    "sha256": "c8cb592df0cf38a6b7e8265c02d7784fb32052ef9ad94d0ff369889eda540273",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso2022_jp_2",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_2.py",
+    "type": "PYMODULE",
+    "sha256": "dc680a0e34dce73756f0e3b5cbb23dd819022be7e10f80e55289a5eab9ed7c2e",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso2022_jp_1",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_1.py",
+    "type": "PYMODULE",
+    "sha256": "627d3bdb5d3bc70dd00e51199b689d1c225efe747a2db8d5938e6af78263f572",
+    "matches": []
+  },
+  {
+    "name": "encodings.iso2022_jp",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp.py",
+    "type": "PYMODULE",
+    "sha256": "7169767dd6732a80a0b665315588ef9cff2df4d495a86bc0bdd22b5c9f0644b9",
+    "matches": []
+  },
+  {
+    "name": "encodings.idna",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\idna.py",
+    "type": "PYMODULE",
+    "sha256": "8b1c89ef38bc9df0988b6a2206c8423f1439de50ac8db0f848f921d2d91b1daf",
+    "matches": []
+  },
+  {
+    "name": "encodings.hz",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\hz.py",
+    "type": "PYMODULE",
+    "sha256": "2601dc6ef938ff87bd2024b3c4785254f2b3dd4d8d34d8f63e254d7b8545b077",
+    "matches": []
+  },
+  {
+    "name": "encodings.hp_roman8",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\hp_roman8.py",
+    "type": "PYMODULE",
+    "sha256": "681ff6a2273bd64450e04fc6f04b2ec63015a91490e30a31e25ed193708c99d4",
+    "matches": [
+      {
+        "line": 8,
+        "text": "    (Used with permission)"
+      }
+    ]
+  },
+  {
+    "name": "encodings.hex_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\hex_codec.py",
+    "type": "PYMODULE",
+    "sha256": "5881c1aeeeb5f9cd27ce0e0e62ab9d6551f094955dbd52dc8184165daf78aeba",
+    "matches": []
+  },
+  {
+    "name": "encodings.gbk",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\gbk.py",
+    "type": "PYMODULE",
+    "sha256": "9c7828e3b9661e39d4d75419a12b9d132fa9d0b4daec36f3df51ad1c3a638de3",
+    "matches": []
+  },
+  {
+    "name": "encodings.gb2312",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\gb2312.py",
+    "type": "PYMODULE",
+    "sha256": "2b5573ebf7fdc20dcf126633adf0b7283c08629d36dbefa669c985c9ddb98ea7",
+    "matches": []
+  },
+  {
+    "name": "encodings.gb18030",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\gb18030.py",
+    "type": "PYMODULE",
+    "sha256": "0d9c1db7e2959e60e4f6cb4b97c884585668c55b48f2d9d715b2bdaf5e78c671",
+    "matches": []
+  },
+  {
+    "name": "encodings.euc_kr",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\euc_kr.py",
+    "type": "PYMODULE",
+    "sha256": "03afe0cf8020529ead00a0ea26a7131d354994cd2352d42f9032216b3748ea91",
+    "matches": []
+  },
+  {
+    "name": "encodings.euc_jp",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\euc_jp.py",
+    "type": "PYMODULE",
+    "sha256": "8927683a4234b936be1935b8a799be78520438bb5ea072499d51e7fe3d182987",
+    "matches": []
+  },
+  {
+    "name": "encodings.euc_jisx0213",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\euc_jisx0213.py",
+    "type": "PYMODULE",
+    "sha256": "12ca22a7db25d9eeef9bf5facdc5594e3165ccf451528d36e3b68a03989521ac",
+    "matches": []
+  },
+  {
+    "name": "encodings.euc_jis_2004",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\euc_jis_2004.py",
+    "type": "PYMODULE",
+    "sha256": "78265ba431395662e7252a9b79bc2a75ffe438db872b2cf1cbcfb243d83f0c87",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp950",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp950.py",
+    "type": "PYMODULE",
+    "sha256": "8fd6e86dfb38006e753b3b0301aa4b377c64c25f4ec9e6333fc99c3f06e90917",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp949",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp949.py",
+    "type": "PYMODULE",
+    "sha256": "da13fd6f1bd7a1d3b48aed1fc75f7516d6a33814086cf971e030625590e9dda0",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp932",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp932.py",
+    "type": "PYMODULE",
+    "sha256": "f917db40f96f9f676e45fd9f1a7fa5d9bbb67a703bdf88b546ca4da84c4905f5",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp875",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp875.py",
+    "type": "PYMODULE",
+    "sha256": "5c42adfec39cf9d891fbb2ed19d882c6160a00b8487b7867f9e2296b9e2f491b",
+    "matches": [
+      {
+        "line": 299,
+        "text": "    '\\xa9'     #  0xFB -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp874",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp874.py",
+    "type": "PYMODULE",
+    "sha256": "94179e22722674527bd56386b5e9dac5427b0f55248d1aa63e204c105da18d8b",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp869",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp869.py",
+    "type": "PYMODULE",
+    "sha256": "4322e184d3c1dfa56edb013e895cbfb71130e7846f8f56bcafc4c0082373cb6a",
+    "matches": [
+      {
+        "line": 71,
+        "text": "    0x0097: 0x00a9,     #  COPYRIGHT SIGN"
+      },
+      {
+        "line": 332,
+        "text": "    '\\xa9'     #  0x0097 -> COPYRIGHT SIGN"
+      },
+      {
+        "line": 575,
+        "text": "    0x00a9: 0x0097,     #  COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp866",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp866.py",
+    "type": "PYMODULE",
+    "sha256": "e3a033b3b790018a0a02e9f67a03530753c7fb5f94b6aba84f5173d29fb389ae",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp865",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp865.py",
+    "type": "PYMODULE",
+    "sha256": "0722bbf3a0f93700e99b3816e9e52c75674e14319146f9ac3fd1e17f87e66cb0",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp864",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp864.py",
+    "type": "PYMODULE",
+    "sha256": "e8879db3682b0f234bfcf97fe74a3a7db63cfd5f40281f580e911932dec4a4d3",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp863",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp863.py",
+    "type": "PYMODULE",
+    "sha256": "32fc23645a773ebb3247b3692d0525ea43513b358dd0350ef3a171864e326335",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp862",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp862.py",
+    "type": "PYMODULE",
+    "sha256": "6d99c0415136ce45ab438c8238772a1a132e7b38212c623467c2170f1a8aae75",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp861",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp861.py",
+    "type": "PYMODULE",
+    "sha256": "d7fe52a55fdcac4e6e9ecdc4884c793d1feb345d0276b074214db1bf4bcf3033",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp860",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp860.py",
+    "type": "PYMODULE",
+    "sha256": "e2b8b4b2658ecc3dc53d4b0760aea95517be298fafbfa69574b08933747922be",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp858",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp858.py",
+    "type": "PYMODULE",
+    "sha256": "04a67b43efa1e0ce2d80791c290bc2c8ea01c3991eb3df37528b1dd575b12330",
+    "matches": [
+      {
+        "line": 104,
+        "text": "    0x00b8: 0x00a9,     #  COPYRIGHT SIGN"
+      },
+      {
+        "line": 365,
+        "text": "    '\\xa9'     #  0x00b8 -> COPYRIGHT SIGN"
+      },
+      {
+        "line": 579,
+        "text": "    0x00a9: 0x00b8,     #  COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp857",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp857.py",
+    "type": "PYMODULE",
+    "sha256": "8ae4cb6989342105c513678480ecbdf2d5d8e534e69704964d0fb4d2a960039b",
+    "matches": [
+      {
+        "line": 104,
+        "text": "    0x00b8: 0x00a9,     #  COPYRIGHT SIGN"
+      },
+      {
+        "line": 364,
+        "text": "    '\\xa9'     #  0x00b8 -> COPYRIGHT SIGN"
+      },
+      {
+        "line": 578,
+        "text": "    0x00a9: 0x00b8,     #  COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp856",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp856.py",
+    "type": "PYMODULE",
+    "sha256": "f0c9dac1b08d688b81b4f11ca603336fbd5c7fc4c1a30e8b7836283c2ad9a8e7",
+    "matches": [
+      {
+        "line": 232,
+        "text": "    '\\xa9'     #  0xB8 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp855",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp855.py",
+    "type": "PYMODULE",
+    "sha256": "f4f47a5cf3fe5a8cd269b68a73c1dc293a75cd3b9c0489cfa600919b47b35a4c",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp852",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp852.py",
+    "type": "PYMODULE",
+    "sha256": "8b6ad769607b3db0d60e4ba1a6321a3823ad8460890d48c816220dcdf8cbea98",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp850",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp850.py",
+    "type": "PYMODULE",
+    "sha256": "dcbe5938d7fe65072d4a286a184046db211544c30f0c3c370b9cd594cf3b36bd",
+    "matches": [
+      {
+        "line": 104,
+        "text": "    0x00b8: 0x00a9,     #  COPYRIGHT SIGN"
+      },
+      {
+        "line": 365,
+        "text": "    '\\xa9'     #  0x00b8 -> COPYRIGHT SIGN"
+      },
+      {
+        "line": 579,
+        "text": "    0x00a9: 0x00b8,     #  COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp775",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp775.py",
+    "type": "PYMODULE",
+    "sha256": "00f2a5e71ca98ed656ec430a80fc2e971988a0a33ebdea77661bdbe24fe2fbff",
+    "matches": [
+      {
+        "line": 87,
+        "text": "    0x00a8: 0x00a9,     #  COPYRIGHT SIGN"
+      },
+      {
+        "line": 348,
+        "text": "    '\\xa9'     #  0x00a8 -> COPYRIGHT SIGN"
+      },
+      {
+        "line": 575,
+        "text": "    0x00a9: 0x00a8,     #  COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp737",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp737.py",
+    "type": "PYMODULE",
+    "sha256": "f2da9d418b2364c2e1a587b7a6e26ff5601c16aa7993070f2c955ddf2a1f860d",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp720",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp720.py",
+    "type": "PYMODULE",
+    "sha256": "016bdb7208a0d6bfaf8972c1f6bb4b3de39c77e026b49ed106866d592be4810b",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp500",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp500.py",
+    "type": "PYMODULE",
+    "sha256": "a5cac573ed357cb6c2a672d01696212c25e306936586d94be0d0130354a4db6f",
+    "matches": [
+      {
+        "line": 228,
+        "text": "    '\\xa9'     #  0xB4 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp437",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp437.py",
+    "type": "PYMODULE",
+    "sha256": "7b0a9ae2e74d370354cc60cbcfb77af970364818be2e2a446187dcccf9e28acc",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp424",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp424.py",
+    "type": "PYMODULE",
+    "sha256": "ae6e956b42cf3ae32e988833772fc040f8393da007048ad2b4e1d621fe6523e7",
+    "matches": [
+      {
+        "line": 228,
+        "text": "    '\\xa9'     #  0xB4 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp273",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp273.py",
+    "type": "PYMODULE",
+    "sha256": "016c8da778e50cbcf76815bbd8f6d0d33dbf1faf852726d85a5a47651c371033",
+    "matches": [
+      {
+        "line": 228,
+        "text": "    '\\xa9'      #  0xB4 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1258",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1258.py",
+    "type": "PYMODULE",
+    "sha256": "a9e1e891dd1f28dea5abb5819aee1477156d288733eb2342f0696f1e5dd0a11d",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1257",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1257.py",
+    "type": "PYMODULE",
+    "sha256": "902262c0640fc0f21cf85a86456dc33d43e51b07e6c961526bf7f7ed4ce2ab8d",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1256",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1256.py",
+    "type": "PYMODULE",
+    "sha256": "24a69e11902cc4054280ec2de38ee836d0be22eabdb9cdc56d9a7b63c8cddb06",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1255",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1255.py",
+    "type": "PYMODULE",
+    "sha256": "c039ad62ee73102915d989cf390f76896c335ca8dbcdd4ca27d5441f76e081be",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1254",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1254.py",
+    "type": "PYMODULE",
+    "sha256": "0986acd9a25fe91c4720c912322253ad105ab951a2d0d364cf0e522e6e52c174",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1253",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1253.py",
+    "type": "PYMODULE",
+    "sha256": "e0b0afbd19db367c34c505f99a2fccafc6bae3dfd4e316f86375179dcfc60a28",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1252",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1252.py",
+    "type": "PYMODULE",
+    "sha256": "7acb7b80c29d9ffda0fe79540509439537216df3a259973d54e1fb23c34e7519",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1251",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1251.py",
+    "type": "PYMODULE",
+    "sha256": "46fa091d1822434e8d0af7a92439607018872598fcde44026f413dd973f14c98",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1250",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1250.py",
+    "type": "PYMODULE",
+    "sha256": "3ffea0100abef80f916bc2920b296b2eddd6ecb06fb3ca07549f95fc92ca1f11",
+    "matches": [
+      {
+        "line": 217,
+        "text": "    '\\xa9'     #  0xA9 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1140",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1140.py",
+    "type": "PYMODULE",
+    "sha256": "0451016f6a4b7013dea1ba35925412fbad743ddf46e857be2c272f2a2cb8d403",
+    "matches": [
+      {
+        "line": 228,
+        "text": "    '\\xa9'     #  0xB4 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1125",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1125.py",
+    "type": "PYMODULE",
+    "sha256": "5286e2162d53a6b189d83b242bc04ab59a48bbbc4ecf094c11bc1542c0604279",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp1026",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1026.py",
+    "type": "PYMODULE",
+    "sha256": "8c1d85be11a3a0a5e6a40101c68548480d0378df0414e3c16d9cbe9f923c028e",
+    "matches": [
+      {
+        "line": 228,
+        "text": "    '\\xa9'     #  0xB4 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.cp1006",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1006.py",
+    "type": "PYMODULE",
+    "sha256": "1fdcd59d3277c3768de74dd8ce4f5f8beea569c00cbaa3a20714500f3508b8cb",
+    "matches": []
+  },
+  {
+    "name": "encodings.cp037",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp037.py",
+    "type": "PYMODULE",
+    "sha256": "fa3ff4b328c72315ec622cd62feac21189a3c85bcc675552d0ec46677f16a42c",
+    "matches": [
+      {
+        "line": 228,
+        "text": "    '\\xa9'     #  0xB4 -> COPYRIGHT SIGN"
+      }
+    ]
+  },
+  {
+    "name": "encodings.charmap",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\charmap.py",
+    "type": "PYMODULE",
+    "sha256": "1ea641e7c63c0a022a663f5d2024a71124272e088c246583d2d44cdddf548a32",
+    "matches": [
+      {
+        "line": 9,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.bz2_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\bz2_codec.py",
+    "type": "PYMODULE",
+    "sha256": "a0a34436976bb5137403c148cb8b332653f14caa6cdf102150e82646d5249a5e",
+    "matches": []
+  },
+  {
+    "name": "encodings.big5hkscs",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\big5hkscs.py",
+    "type": "PYMODULE",
+    "sha256": "7fcf88553a656abe5e4dc1a8e89d1e279ddec83de79e22f971ac04e7632708e9",
+    "matches": []
+  },
+  {
+    "name": "encodings.big5",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\big5.py",
+    "type": "PYMODULE",
+    "sha256": "cadb1c66d355f551e4d99a895725b62211cc5cbde1f037c61fd4463932ff70cb",
+    "matches": []
+  },
+  {
+    "name": "encodings.base64_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\base64_codec.py",
+    "type": "PYMODULE",
+    "sha256": "ac4443ceb3e045f064335aed4c9c2143f1c256ddd25aaa5a9db4b5ee1bccf694",
+    "matches": []
+  },
+  {
+    "name": "encodings.ascii",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\ascii.py",
+    "type": "PYMODULE",
+    "sha256": "698c578b9b5df7bd6f8b2761d114f74cff854c1396083c8ab912b11fcae83b86",
+    "matches": [
+      {
+        "line": 6,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "encodings.aliases",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\aliases.py",
+    "type": "PYMODULE",
+    "sha256": "078e508591512436ec170f790ddaa8bfd36649b47eb10cdf3873991435cc4373",
+    "matches": []
+  },
+  {
+    "name": "encodings._win_cp_codecs",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\_win_cp_codecs.py",
+    "type": "PYMODULE",
+    "sha256": "344faac7c9b1702d987233c500f5793f1d2729b7722578ceb344747078883b8e",
+    "matches": []
+  },
+  {
+    "name": "encodings",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "dbf9022ec9b4d68d4f3f76c9cda44b008c3942df7f927189daba810321bcfddd",
+    "matches": [
+      {
+        "line": 27,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "copyreg",
+    "source": "C:\\Program Files\\Python314\\Lib\\copyreg.py",
+    "type": "PYMODULE",
+    "sha256": "b4fc88bc9f9ac782175728099b309f9818e29be635b97104f80dea52f8c95316",
+    "matches": []
+  },
+  {
+    "name": "posixpath",
+    "source": "C:\\Program Files\\Python314\\Lib\\posixpath.py",
+    "type": "PYMODULE",
+    "sha256": "eb4b02ede56f0e13d06f7a9c6ae35c4adb55469e06e663df67b1f60950efe97c",
+    "matches": []
+  },
+  {
+    "name": "weakref",
+    "source": "C:\\Program Files\\Python314\\Lib\\weakref.py",
+    "type": "PYMODULE",
+    "sha256": "02aeb820a71d78e65d602500368549905e25f273b896f65c61c716d74171a7e1",
+    "matches": []
+  },
+  {
+    "name": "warnings",
+    "source": "C:\\Program Files\\Python314\\Lib\\warnings.py",
+    "type": "PYMODULE",
+    "sha256": "ac8acfa4cacdbc548c5029fc7dbde4dca4d4d76868dd4b6e86c172e333c54a4e",
+    "matches": []
+  },
+  {
+    "name": "sre_constants",
+    "source": "C:\\Program Files\\Python314\\Lib\\sre_constants.py",
+    "type": "PYMODULE",
+    "sha256": "a74070fd00e873127617bee90a9fe54d2a710dfce80cc57678992b2d1b22500b",
+    "matches": []
+  },
+  {
+    "name": "heapq",
+    "source": "C:\\Program Files\\Python314\\Lib\\heapq.py",
+    "type": "PYMODULE",
+    "sha256": "827843053934cdb09ab4f4093ecdf494d09266153e43349c846828698d7b62e3",
+    "matches": []
+  },
+  {
+    "name": "operator",
+    "source": "C:\\Program Files\\Python314\\Lib\\operator.py",
+    "type": "PYMODULE",
+    "sha256": "eb4bd627ac1a6ecd480cdaa7521322095506dc0cbad4106e0a272a5195b04e10",
+    "matches": []
+  },
+  {
+    "name": "stat",
+    "source": "C:\\Program Files\\Python314\\Lib\\stat.py",
+    "type": "PYMODULE",
+    "sha256": "a79146ccc1baf78e60215e7f1b4b423adf58840978e0bfe5213d9fbfd3eff9c8",
+    "matches": [
+      {
+        "line": 90,
+        "text": "# Names for permission bits"
+      },
+      {
+        "line": 99,
+        "text": "S_IRWXU = 0o0700  # mask for owner permissions"
+      },
+      {
+        "line": 103,
+        "text": "S_IRWXG = 0o0070  # mask for group permissions"
+      },
+      {
+        "line": 107,
+        "text": "S_IRWXO = 0o0007  # mask for others (not in group) permissions"
+      }
+    ]
+  },
+  {
+    "name": "genericpath",
+    "source": "C:\\Program Files\\Python314\\Lib\\genericpath.py",
+    "type": "PYMODULE",
+    "sha256": "ad628dc3bb5c5f684a05f6a5322850e3875a65f32db9c865ee874d8b994e55a3",
+    "matches": []
+  },
+  {
+    "name": "reprlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\reprlib.py",
+    "type": "PYMODULE",
+    "sha256": "98924232fa398cf72a7820722ee37606b271be663612e79356ecf2bf14484b9c",
+    "matches": []
+  },
+  {
+    "name": "io",
+    "source": "C:\\Program Files\\Python314\\Lib\\io.py",
+    "type": "PYMODULE",
+    "sha256": "f1e213175399ef7d480379344c36fc80de1732f285834eb14c8ef9ebdfcb4116",
+    "matches": []
+  },
+  {
+    "name": "abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\abc.py",
+    "type": "PYMODULE",
+    "sha256": "d51c54428495cd62a5da4360315fa84f692b5aa9db21be986b3e14a83f7cf288",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright 2007 Google, Inc. All Rights Reserved."
+      },
+      {
+        "line": 2,
+        "text": "# Licensed to PSF under a Contributor Agreement."
+      }
+    ]
+  },
+  {
+    "name": "codecs",
+    "source": "C:\\Program Files\\Python314\\Lib\\codecs.py",
+    "type": "PYMODULE",
+    "sha256": "1a9c2322d454fdd4d733107c710eef94335be47c3bffd8d9eea07fbaefa5148d",
+    "matches": [
+      {
+        "line": 6,
+        "text": "(c) Copyright CNRI, All Rights Reserved. NO WARRANTY."
+      }
+    ]
+  },
+  {
+    "name": "collections",
+    "source": "C:\\Program Files\\Python314\\Lib\\collections\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "f52c917fbab8e0a695de27a389776a6a61e7df1831a9de56e5e2a63176a1992f",
+    "matches": []
+  },
+  {
+    "name": "sre_parse",
+    "source": "C:\\Program Files\\Python314\\Lib\\sre_parse.py",
+    "type": "PYMODULE",
+    "sha256": "7cfd6e20250e3fe0a4de263f99ade8b584109ce4dc5d198a26f0e1c2eb6780ca",
+    "matches": []
+  },
+  {
+    "name": "re._parser",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\_parser.py",
+    "type": "PYMODULE",
+    "sha256": "015f98b5d25dccd79209deecd4499648b37e8d4d6bde8dadc9a9e613cb7cc5bf",
+    "matches": [
+      {
+        "line": 6,
+        "text": "# Copyright (c) 1998-2001 by Secret Labs AB.  All rights reserved."
+      }
+    ]
+  },
+  {
+    "name": "re._constants",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\_constants.py",
+    "type": "PYMODULE",
+    "sha256": "4e6db98c59fec998d4145747536b3447c01d36e6f6e6bed18eb32682d81b3cf2",
+    "matches": [
+      {
+        "line": 7,
+        "text": "# Copyright (c) 1998-2001 by Secret Labs AB.  All rights reserved."
+      }
+    ]
+  },
+  {
+    "name": "re._compiler",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\_compiler.py",
+    "type": "PYMODULE",
+    "sha256": "2adaca25db0cfe86285f30b4575677b6fca46bada911c29e29801414c6148289",
+    "matches": [
+      {
+        "line": 6,
+        "text": "# Copyright (c) 1997-2001 by Secret Labs AB.  All rights reserved."
+      }
+    ]
+  },
+  {
+    "name": "re._casefix",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\_casefix.py",
+    "type": "PYMODULE",
+    "sha256": "b0dee234e5f8096fc9c1b035ec52d0b1b50cc1f3aea20b360b8be902e53ac752",
+    "matches": []
+  },
+  {
+    "name": "re",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\__init__.py",
+    "type": "PYMODULE",
+    "sha256": "5e285750c13fdf690a100379ec133d2038bb0f6c6e1b51206caf94e41288440b",
+    "matches": [
+      {
+        "line": 6,
+        "text": "# Copyright (c) 1998-2001 by Secret Labs AB.  All rights reserved."
+      },
+      {
+        "line": 9,
+        "text": "# Python 1.6 license.  For any other use, please contact Secret Labs"
+      }
+    ]
+  },
+  {
+    "name": "_collections_abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\_collections_abc.py",
+    "type": "PYMODULE",
+    "sha256": "65233950af4a4733ec37eb843e7c1c86ee740506871b4d2993047b2644a7f684",
+    "matches": [
+      {
+        "line": 1,
+        "text": "# Copyright 2007 Google, Inc. All Rights Reserved."
+      },
+      {
+        "line": 2,
+        "text": "# Licensed to PSF under a Contributor Agreement."
+      }
+    ]
+  },
+  {
+    "name": "types",
+    "source": "C:\\Program Files\\Python314\\Lib\\types.py",
+    "type": "PYMODULE",
+    "sha256": "51ef35ccc85536d3cd796967ad1ba896f0345a5a673ade848560715c7bef113c",
+    "matches": []
+  },
+  {
+    "name": "locale",
+    "source": "C:\\Program Files\\Python314\\Lib\\locale.py",
+    "type": "PYMODULE",
+    "sha256": "b51d687eb9ca52e21815352e17214f9a8d2dce7278181e99afeff9c668caee41",
+    "matches": []
+  },
+  {
+    "name": "keyword",
+    "source": "C:\\Program Files\\Python314\\Lib\\keyword.py",
+    "type": "PYMODULE",
+    "sha256": "1f28f509383273238ad86eda04a96343fa0dc10eeaf3189439959d75cdac0a0b",
+    "matches": []
+  },
+  {
+    "name": "enum",
+    "source": "C:\\Program Files\\Python314\\Lib\\enum.py",
+    "type": "PYMODULE",
+    "sha256": "81866aafa2a0a4ef1f542ce0b9aa26c8779086924704269e5df8c2676554741b",
+    "matches": []
+  },
+  {
+    "name": "functools",
+    "source": "C:\\Program Files\\Python314\\Lib\\functools.py",
+    "type": "PYMODULE",
+    "sha256": "169c8a9e3ff35cf6699500dcf1b46be093f6618178b71895c14ea07382abd897",
+    "matches": [
+      {
+        "line": 9,
+        "text": "#   Copyright (C) 2006 Python Software Foundation."
+      },
+      {
+        "line": 10,
+        "text": "# See C source code for _functools credits/copyright"
+      }
+    ]
+  },
+  {
+    "name": "linecache",
+    "source": "C:\\Program Files\\Python314\\Lib\\linecache.py",
+    "type": "PYMODULE",
+    "sha256": "8e61692af860972e6a9f6a7ef4b9e7b48f2638e875beb1f41d2561be1461a86f",
+    "matches": []
+  },
+  {
+    "name": "sre_compile",
+    "source": "C:\\Program Files\\Python314\\Lib\\sre_compile.py",
+    "type": "PYMODULE",
+    "sha256": "b4c466ee8901119b467141dcc30d2bd512b3ec384911b8e33842e169fdaf19f4",
+    "matches": []
+  },
+  {
+    "name": "traceback",
+    "source": "C:\\Program Files\\Python314\\Lib\\traceback.py",
+    "type": "PYMODULE",
+    "sha256": "45efef1e5ae42fa7fa85dcfbfa43ac8e9327d76376b9036d877a312560901f92",
+    "matches": []
+  },
+  {
+    "name": "os",
+    "source": "C:\\Program Files\\Python314\\Lib\\os.py",
+    "type": "PYMODULE",
+    "sha256": "8b9a446b736524e5838cd1d84803885b579c1c13c4063c322a82dcc3f3791258",
+    "matches": [
+      {
+        "line": 276,
+        "text": "    if you lack permissions needed to unlink the leaf directory or"
+      },
+      {
+        "line": 371,
+        "text": "        # We may not have read permission for top, in which case we can't"
+      }
+    ]
+  }
+]

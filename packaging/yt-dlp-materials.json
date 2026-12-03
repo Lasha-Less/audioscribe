@@ -1,0 +1,1119 @@
+{
+  "review_date": "2026-11-25",
+  "scope": "yt-dlp 2026.10.26 Windows x64 only; no FFmpeg or Deno changes",
+  "complete": false,
+  "findings": "packaging/YT-DLP-COMPLETION.md",
+  "binary_sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
+  "distributed_binary_matches": true,
+  "evidence": {
+    "path": "packaging/vendor/redistribution/yt-dlp-review-20261125/evidence.json",
+    "sha256": "76ebfde3be20901dc679e4ee444383bde027e6c2b80bda2ca3c9e986098e018e"
+  },
+  "inspection_script": {
+    "path": "packaging/vendor/redistribution/yt-dlp-review-20261125/review.py",
+    "sha256": "17bfbe3debb5bf412e55b746e87cf907225938e35f4e33b529435f745b454ff6"
+  },
+  "checks": {
+    "recorded_download_hashes": 51,
+    "sdists_matching_held_pypi_hashes": 13,
+    "existing_notice_hashes": 47,
+    "original_document_hashes": 15,
+    "native_files_inspected": 119,
+    "curl_recipe_hash_comparison": [
+      {
+        "component": "BROTLI",
+        "file": "curl-brotli-1.2.1.tar.gz",
+        "recipe_sha256": "98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f",
+        "actual_sha256": "98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f",
+        "equal": true
+      },
+      {
+        "component": "BORINGSSL",
+        "file": "curl-boringssl-156c7b7.tar.gz",
+        "recipe_sha256": "450e169b284697c6eafe523cb7679f4221fbe1a0993f773a566c33b188762844",
+        "actual_sha256": "4cbd70611e6400616fd5a58f42e19e7bafd568c674ecb3a6418c43ae1e3ac93b",
+        "equal": false
+      },
+      {
+        "component": "NGHTTP2",
+        "file": "curl-nghttp2-1.63.0.tar.bz2",
+        "recipe_sha256": "607b174554d22a828bc532d1d734fe0f729b5d5ed207f2f12e96a62e83f29c55",
+        "actual_sha256": "607b174554d22a828bc532d1d734fe0f729b5d5ed207f2f12e96a62e83f29c55",
+        "equal": true
+      },
+      {
+        "component": "NGHTTP3",
+        "file": "curl-nghttp3-1.15.0.tar.bz2",
+        "recipe_sha256": "c6c491a52804814098e446630e6efc459afc0d3da7952ffe6cbdc0b3f99b2b62",
+        "actual_sha256": "c6c491a52804814098e446630e6efc459afc0d3da7952ffe6cbdc0b3f99b2b62",
+        "equal": true
+      },
+      {
+        "component": "NGTCP2",
+        "file": "curl-ngtcp2-1.20.0.tar.bz2",
+        "recipe_sha256": "871ec97ad86803cf312901b0c393b0ee70163e25a87c9b2894d1234341ce4e97",
+        "actual_sha256": "871ec97ad86803cf312901b0c393b0ee70163e25a87c9b2894d1234341ce4e97",
+        "equal": true
+      },
+      {
+        "component": "ZLIB",
+        "file": "curl-zlib-1.3.1.tar.gz",
+        "recipe_sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+        "actual_sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+        "equal": true
+      },
+      {
+        "component": "ZSTD",
+        "file": "curl-zstd-1.5.7.tar.gz",
+        "recipe_sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+        "actual_sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+        "equal": true
+      },
+      {
+        "component": "CARES",
+        "file": "curl-cares-1.34.9.tar.gz",
+        "recipe_sha256": "9364b70a12eb59a06830fb488d9357f90100dff0d98b23ea3593a183d43e6f2f",
+        "actual_sha256": "9364b70a12eb59a06830fb488d9357f90100dff0d98b23ea3593a183d43e6f2f",
+        "equal": true
+      },
+      {
+        "component": "CURL",
+        "file": "curl-curl-8_23_0.tar.gz",
+        "recipe_sha256": "d0605d5883124ef5ae64c6d2b307e1417c482b362583b57491fdf37d9a99a792",
+        "actual_sha256": "d0605d5883124ef5ae64c6d2b307e1417c482b362583b57491fdf37d9a99a792",
+        "equal": true
+      }
+    ],
+    "held_prebuilt_bootloader_text_match": {
+      "held_prebuilt_sha256": "f2af204a78e3929f69c69d20bcc91972c76b5852734bc59e824de6ba55c63520",
+      "actual_sha256": "82bbd6f8606fad6aade5d750f9498ef48338604c9939abeb8bf1cc4a4a01e673",
+      "equal": false
+    }
+  },
+  "closed_subreviews": [
+    "Executable identity and embedded versions",
+    "All thirteen Python sdists available and published-hash verified",
+    "cffi 2.1.1 vendored Windows ffi source availability",
+    "PyCryptodome 3.24.1 source availability",
+    "Nine curl native source inputs and original notices available",
+    "Meriyah 6.1.4 and Astring 1.9.0 original notice availability",
+    "CPython-vendored Expat 2.9.0 source availability",
+    "Meriyah 6.1.4 and Astring 1.9.0 preferred source/build configuration acquisition",
+    "mpdecimal 4.0.0 exact Windows recipe source and permission documents acquired"
+  ],
+  "remaining": [
+    {
+      "id": "Y4",
+      "kind": "Exact Python VC payload/notice held; UCRT eligible-copy coverage and downstream grant/terms interpretation unresolved",
+      "components": [
+        "VCRUNTIME 14.51.36247.0",
+        "UCRT and all 42 API-set DLLs 10.0.26100.1742"
+      ],
+      "remaining_gap_ids": [
+        "Y4-V",
+        "Y4-U",
+        "Y4-T"
+      ]
+    },
+    {
+      "id": "Y5",
+      "kind": "unfinished final native/header notice consolidation",
+      "components": "Exact components/versions bounded by checklist"
+    },
+    {
+      "id": "Y6",
+      "kind": "unfinished bootloader/hooks exception and build classification",
+      "component": "yt-dlp custom PyInstaller 6.22.0, not AudioScribe 6.22.3"
+    },
+    {
+      "id": "Y7",
+      "kind": "missing final source handoff and unfinished role review",
+      "component": "Combined yt-dlp 2026.10.26 corresponding-source companion"
+    }
+  ],
+  "verified_inputs": [
+    {
+      "source": "https://api.github.com/repos/yt-dlp/yt-dlp/releases/tags/2026.10.26",
+      "path": "yt-dlp-release.json",
+      "bytes": 46570,
+      "sha256": "03c3c37441cb887a184e7e33772e251267ece575e467b9f178b3e110538a4a3b",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/2026.10.26/.github/workflows/build.yml",
+      "path": "yt-dlp-build.yml",
+      "bytes": 22613,
+      "sha256": "da2b4a3ac8869cb43434d62eb06afe34b321a623bfac0d3f5cd228844b5171a9",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/yt-dlp/yt-dlp/tar.gz/refs/tags/2026.10.26",
+      "path": "yt-dlp-build-source-2026.10.26.tar.gz",
+      "bytes": 3084414,
+      "sha256": "7d5da51731c3f5f5db13d16249fae085e170cc58807c43d68dcb41b7ede99a0d",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/mutagen/1.48.1/json",
+      "path": "pypi-mutagen.json",
+      "bytes": 3986,
+      "sha256": "9d04c5c8befb6750ddfe7ad97af875cdf61699acec08df1b947e67264aff38e2",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/certifi/2026.10.23/json",
+      "path": "pypi-certifi.json",
+      "bytes": 4631,
+      "sha256": "546ce90e02c152f5ff565baca6bc2a8f43c355855f637756f49a0143e312bdb2",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/curl_cffi/0.17.0/json",
+      "path": "pypi-curl-cffi.json",
+      "bytes": 46219,
+      "sha256": "bbbf3683287fd1dbc9bc35f0debc81e9ed425ab0d314e8454e71b9dff78e16b5",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/pycryptodomex/3.24.1/json",
+      "path": "pypi-pycryptodomex.json",
+      "bytes": 43768,
+      "sha256": "3715107b2ab54cf59f152f8bf871717d055534e65dbb36f469d7550bb5668cb2",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/brotli/1.2.1/json",
+      "path": "pypi-brotli.json",
+      "bytes": 129947,
+      "sha256": "071eef60a33f047afa95df6967d737304dc90dbc143525ffd9fa7c3cbcbdce2c",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/requests/2.34.2/json",
+      "path": "pypi-requests.json",
+      "bytes": 6811,
+      "sha256": "8622e50ffd295ed759ec793f2a009172a4ed0204bbc5e948de23111bc3d2aeae",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/urllib3/2.8.0/json",
+      "path": "pypi-urllib3.json",
+      "bytes": 9510,
+      "sha256": "5315e7401db3cacccd0c2ce5daf81f752a9cc3614b18c37f2b79930b7159ce2f",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/websockets/17.3/json",
+      "path": "pypi-websockets.json",
+      "bytes": 142959,
+      "sha256": "7dfabfeea0320d0048f578b94233eeadf942b786c338858769b02aa95c04c82c",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/yt-dlp-ejs/0.8.0/json",
+      "path": "pypi-ejs.json",
+      "bytes": 5709,
+      "sha256": "0fb174287bd859559a12a401f0147e62d34a2b2793ad9cebc8ce31c3e24c9188",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+      "path": "Python-3.14.10.tar.xz",
+      "bytes": 24240392,
+      "sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/cffi/2.1.1/json",
+      "path": "pypi-cffi.json",
+      "bytes": 89333,
+      "sha256": "2255e530e3f80593a354e3d84a29966924d0e10309d1e3a6d50f845ab7d8df66",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/charset-normalizer/3.5.2/json",
+      "path": "pypi-charset-normalizer.json",
+      "bytes": 202370,
+      "sha256": "9fda300857ae6a0486b4cd2d2fec7817ed2d45657249a6dfc0c2bbd1a44267b6",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/idna/3.20/json",
+      "path": "pypi-idna.json",
+      "bytes": 9180,
+      "sha256": "e7cbd26e23ce60f6cb3a151d2adf3b1b087bb8f10ac2d9d6db70fdccbf3bb041",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://pypi.org/pypi/pycparser/3.11/json",
+      "path": "pypi-pycparser.json",
+      "bytes": 10560,
+      "sha256": "f3711214301b5595f24eb4fe232a70836a6187ab4a93e895d0307006456ed41a",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://api.github.com/repos/yt-dlp/Pyinstaller-Builds/releases/tags/2026.08.19.215425",
+      "path": "yt-pyinstaller-release.json",
+      "bytes": 9040,
+      "sha256": "c4966fcbf653d72592fb2337c25a5ca973e325feaaee9f99dd8149b71a93e53c",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/cf/81/1546c983678a9b4e77cb4718eaedd1b2caf24a6cdbf1eb8775938d22aff7/brotli-1.2.1.tar.gz",
+      "path": "yt-dlp-sources/brotli-1.2.1.tar.gz",
+      "bytes": 7389447,
+      "sha256": "02b2f7b5a83485efe448a44ddf7983def05c3bb1dcf917d4f7154070260e13de",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/fd/11/b524cbd9bbdaca58608e4cf4053fd463417549e1959fa8d3aa18319f9555/certifi-2026.10.23.tar.gz",
+      "path": "yt-dlp-sources/certifi-2026.10.23.tar.gz",
+      "bytes": 136225,
+      "sha256": "a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz",
+      "path": "yt-dlp-sources/cffi-2.1.1.tar.gz",
+      "bytes": 530807,
+      "sha256": "dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/33/1c/f41d4e74c28ab327ff3acd36053f7ea506c55872d7a90b0fa71aa3ab0c89/charset_normalizer-3.5.2.tar.gz",
+      "path": "yt-dlp-sources/charset_normalizer-3.5.2.tar.gz",
+      "bytes": 172659,
+      "sha256": "39de2a259fc954455c57274dc94c79d5842774e1247a016aff30bc0efed0f4ef",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/96/4c/69074f9797d83a5401b3c6bc58c5de5aad6d1a085d0497b87a093a152e87/curl_cffi-0.17.0.tar.gz",
+      "path": "yt-dlp-sources/curl_cffi-0.17.0.tar.gz",
+      "bytes": 282294,
+      "sha256": "31ee8500d06d6502ce1ec0b7ded1c5aa8e8f3401bbe37ccd78d6153d859d8f3c",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/d3/e6/cceb9530e8f4e5940f6f7822d90e9d94f1b85343329a16baaf47bbbb3de1/yt_dlp_ejs-0.8.0.tar.gz",
+      "path": "yt-dlp-sources/yt_dlp_ejs-0.8.0.tar.gz",
+      "bytes": 96571,
+      "sha256": "d5fa1639f63b5c4af8d932495f60689d5370f1a095782c944f7f62a303eb104e",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz",
+      "path": "yt-dlp-sources/idna-3.20.tar.gz",
+      "bytes": 216463,
+      "sha256": "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/df/70/1675da133ea92227da41bf5b24e1c66be597ff736a1533ade41da986852f/mutagen-1.48.1.tar.gz",
+      "path": "yt-dlp-sources/mutagen-1.48.1.tar.gz",
+      "bytes": 1276978,
+      "sha256": "8f95637ab9f6f305cec6bd1294e197debe207998e3e068596563c74f86b0a173",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/da/a8/c5fdbeee588bb8ada9458774f43adf1bdd30bd59157055142183e769a024/pycparser-3.11.tar.gz",
+      "path": "yt-dlp-sources/pycparser-3.11.tar.gz",
+      "bytes": 113796,
+      "sha256": "d875f09c3507d00e1aba0eecc6dcadc1352f30fff09dc6bff2f1c2935e97c2bc",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/f4/e7/50e72301e32acb73a314e663c2014e1ddefc019d5f434ff14ec89861d664/pycryptodomex-3.24.1.tar.gz",
+      "path": "yt-dlp-sources/pycryptodomex-3.24.1.tar.gz",
+      "bytes": 4934627,
+      "sha256": "09081666ffc599976c0b8b29caf2cf82212c0f05bed233c8f8ed53e4f6e1d356",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz",
+      "path": "yt-dlp-sources/requests-2.34.2.tar.gz",
+      "bytes": 142856,
+      "sha256": "f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz",
+      "path": "yt-dlp-sources/urllib3-2.8.0.tar.gz",
+      "bytes": 458972,
+      "sha256": "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/30/4b/4692be6d5bf739ed049b3813901c42091f8c054df89d5c089343823dea0d/websockets-17.3.tar.gz",
+      "path": "yt-dlp-sources/websockets-17.3.tar.gz",
+      "bytes": 188878,
+      "sha256": "1c7dd93a1c9f89297471493674b1fc1d9467cafd45374f2172213046bdb3a329",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://github.com/yt-dlp/Pyinstaller-Builds/releases/download/2026.08.19.215425/pyinstaller-6.22.0.tar.gz",
+      "path": "yt-pyinstaller-6.22.0.tar.gz",
+      "bytes": 3527013,
+      "sha256": "2fadbed5d951d53f003ed899312823a07dbba59990a223cbe538933e1c42a168",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://raw.githubusercontent.com/yt-dlp/Pyinstaller-Builds/2026.08.19.215425/.github/workflows/build.yml",
+      "path": "yt-pyinstaller-build.yml",
+      "bytes": 8863,
+      "sha256": "4b065facf2f20493e534534980ac64557c5ead4f3de24f9282b55cc8d5735fb8",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://api.github.com/repos/lexiforest/curl-impersonate/releases/tags/v2.3.1",
+      "path": "yt-curl-impersonate-release.json",
+      "bytes": 94338,
+      "sha256": "cb62e0582dd0b128ee9c33c14a42fa958537f5f31d29908358c40f2c1233c65a",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/lexiforest/curl-impersonate/tar.gz/refs/tags/v2.3.1",
+      "path": "yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "bytes": 268217,
+      "sha256": "7ba6eb87aefa6fb5c0974945e84783bf55faed0d08c70972e3f2807125264451",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.3.1/libcurl-impersonate-v2.3.1.x86_64-win32.tar.gz",
+      "path": "yt-dlp-sources/libcurl-impersonate-v2.3.1.x86_64-win32.tar.gz",
+      "bytes": 7114105,
+      "sha256": "22753b8eaeb2d69fa4272e0b8282106e6d411195e6515399a21767c26750a64c",
+      "publisher_hash_checked": true
+    },
+    {
+      "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/bzip2-1.0.8",
+      "path": "yt-dlp-sources/cpython-bzip2-1.0.8.tar.gz",
+      "bytes": 818771,
+      "sha256": "ab8d1b0cc087c20d4c32c0e4fcf7d0c733a95da12cedc6d63b3f0a9af07427e2",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/libffi-3.4.4",
+      "path": "yt-dlp-sources/cpython-libffi-3.4.4.tar.gz",
+      "bytes": 1375889,
+      "sha256": "9d802681adfea27d84cae0487a785fb9caa925bdad44c401b364c59ab2b8edda",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/openssl-3.5.9",
+      "path": "yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+      "bytes": 53469014,
+      "sha256": "d6cf0d9a651f25fe506f6b3dc133a80b9b79a0bc565f570dcf8fdbd597551485",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/sqlite-3.50.4.0",
+      "path": "yt-dlp-sources/cpython-sqlite-3.50.4.0.tar.gz",
+      "bytes": 2845090,
+      "sha256": "fb5ab81f27612b0a7b4861ba655906c76dc85ee969e7a4905d2075aff931e8d0",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/xz-5.2.5",
+      "path": "yt-dlp-sources/cpython-xz-5.2.5.tar.gz",
+      "bytes": 1744796,
+      "sha256": "a15c168e39e87d750c3dc766edc7f19bdda57dacf01e509678467eace91ad282",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/zlib-ng-2.2.4",
+      "path": "yt-dlp-sources/cpython-zlib-ng-2.2.4.tar.gz",
+      "bytes": 2415819,
+      "sha256": "00bbd88709bc416cb96160ab61d3e1c8f76e106799af7328d0fe434dc7dd5004",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/google/boringssl/tar.gz/156c7b75ae9b8c3b3f847acf264f17594c3859fb",
+      "path": "yt-dlp-sources/curl-boringssl-156c7b7.tar.gz",
+      "bytes": 74515087,
+      "sha256": "4cbd70611e6400616fd5a58f42e19e7bafd568c674ecb3a6418c43ae1e3ac93b",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/google/brotli/tar.gz/refs/tags/v1.2.1",
+      "path": "yt-dlp-sources/curl-brotli-1.2.1.tar.gz",
+      "bytes": 646598,
+      "sha256": "98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://github.com/nghttp2/nghttp2/releases/download/v1.63.0/nghttp2-1.63.0.tar.bz2",
+      "path": "yt-dlp-sources/curl-nghttp2-1.63.0.tar.bz2",
+      "bytes": 2012107,
+      "sha256": "607b174554d22a828bc532d1d734fe0f729b5d5ed207f2f12e96a62e83f29c55",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://github.com/ngtcp2/ngtcp2/releases/download/v1.20.0/ngtcp2-1.20.0.tar.bz2",
+      "path": "yt-dlp-sources/curl-ngtcp2-1.20.0.tar.bz2",
+      "bytes": 898205,
+      "sha256": "871ec97ad86803cf312901b0c393b0ee70163e25a87c9b2894d1234341ce4e97",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://github.com/ngtcp2/nghttp3/releases/download/v1.15.0/nghttp3-1.15.0.tar.bz2",
+      "path": "yt-dlp-sources/curl-nghttp3-1.15.0.tar.bz2",
+      "bytes": 519681,
+      "sha256": "c6c491a52804814098e446630e6efc459afc0d3da7952ffe6cbdc0b3f99b2b62",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz",
+      "path": "yt-dlp-sources/curl-cares-1.34.9.tar.gz",
+      "bytes": 1083895,
+      "sha256": "9364b70a12eb59a06830fb488d9357f90100dff0d98b23ea3593a183d43e6f2f",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz",
+      "path": "yt-dlp-sources/curl-zstd-1.5.7.tar.gz",
+      "bytes": 2434947,
+      "sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz",
+      "path": "yt-dlp-sources/curl-zlib-1.3.1.tar.gz",
+      "bytes": 1512791,
+      "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+      "publisher_hash_checked": false
+    },
+    {
+      "source": "https://codeload.github.com/curl/curl/tar.gz/refs/tags/curl-8_23_0",
+      "path": "yt-dlp-sources/curl-curl-8_23_0.tar.gz",
+      "bytes": 3750602,
+      "sha256": "d0605d5883124ef5ae64c6d2b307e1417c482b362583b57491fdf37d9a99a792",
+      "publisher_hash_checked": false
+    }
+  ],
+  "original_extracted_documents": [
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-pyinstaller-6.22.0.tar.gz",
+      "member": "pyinstaller-6.22.0/COPYING.txt",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\pyinstaller-6.22.0\\COPYING.txt",
+      "sha256": "dcf75fdb959db1e3b41c0f8505069d2ece781b5ec6b3d0a4d30975cfc6580245"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/get_externals.bat",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\Python-3.14.10\\PCbuild\\get_externals.bat",
+      "sha256": "afb1932898d14e67f99dbc7cb7ee609e042504e8f272fdb9b8fe06e1616caa88"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/_decimal.vcxproj",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\Python-3.14.10\\PCbuild\\_decimal.vcxproj",
+      "sha256": "98a96e657aa0b8b28d57cf241ab8f99e8c347b60fbb86bee32aee7d4a0488a8b"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/Modules/expat/expat.h",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\Python-3.14.10\\Modules\\expat\\expat.h",
+      "sha256": "805f17ae5f597eeb9f058f60428a1a62268de242a096af17cbcc2e17af111bad"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\yt_dlp_ejs-0.8.0.tar.gz",
+      "member": "yt_dlp_ejs-0.8.0/package.json",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\yt_dlp_ejs-0.8.0\\package.json",
+      "sha256": "949ba3a4319db5cf991e04e378292c349b7fa6a69f72ac9ed83fc6ac10bed9cc"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\yt_dlp_ejs-0.8.0.tar.gz",
+      "member": "yt_dlp_ejs-0.8.0/package-lock.json",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\yt_dlp_ejs-0.8.0\\package-lock.json",
+      "sha256": "dd1660d8db3804297a11e1769015e7a2b1390697cdf81c2a6905bd1dae292837"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\yt_dlp_ejs-0.8.0.tar.gz",
+      "member": "yt_dlp_ejs-0.8.0/rollup.config.js",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\yt_dlp_ejs-0.8.0\\rollup.config.js",
+      "sha256": "6add4d9bf3291a7fc5720103857faf4484a32b467fd1116a3d2ae6a6d14cf026"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\cffi-2.1.1.tar.gz",
+      "member": "cffi-2.1.1/src/c/libffi_x86_x64/ffi.c",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\cffi-2.1.1\\src\\c\\libffi_x86_x64\\ffi.c",
+      "sha256": "1abda6df884d78f33be1ee8abf99c6dc1c8b60b6f72ac41ac27b42a98329334a"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\cffi-2.1.1.tar.gz",
+      "member": "cffi-2.1.1/src/c/libffi_x86_x64/win64.asm",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\cffi-2.1.1\\src\\c\\libffi_x86_x64\\win64.asm",
+      "sha256": "020ed36b231fadd51fcd93c1a92648c1346df9ec6a536ae892b807aed20cc1ad"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/CMakeLists.txt",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\curl-impersonate-2.3.1\\CMakeLists.txt",
+      "sha256": "dc1992ff7577938225e1a5719a095a069bc23f0c43467a6a6da0532570c11be7"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/win/build.bat",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\curl-impersonate-2.3.1\\win\\build.bat",
+      "sha256": "19f5fa23474e93fce66d9f92c478bee5053185d9b067429eb3e43e53201f7fb5"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PC/crtlicense.txt",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\Python-3.14.10\\PC\\crtlicense.txt",
+      "sha256": "3c71b3ae243121f6f227374cd1ef7c59ed07b1969b330d0e947f91a3a1b3fd73"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/python.props",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\Python-3.14.10\\PCbuild\\python.props",
+      "sha256": "5dd7777e5db0b696c3305ca01ea48f952792fd185eb843aa295fe2a43bd0c658"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/Modules/expat/COPYING",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\Python-3.14.10\\Modules\\expat\\COPYING",
+      "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87"
+    },
+    {
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/Modules/_decimal/libmpdec/mpdecimal.h",
+      "path": "packaging\\vendor\\redistribution\\yt-dlp-review-20261125\\Python-3.14.10\\Modules\\_decimal\\libmpdec\\mpdecimal.h",
+      "sha256": "ea0b9c6b296c13aed6ecaa50b463e39a9c1bdc059b84f50507fd8247b2e660f9"
+    }
+  ],
+  "inventory_unchanged": {
+    "yt_dlp": {
+      "path": "yt-dlp/LICENSES.txt",
+      "source": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26",
+      "sha256": "c47b60cce700fcfc79c2fc8d63aa3564f8cb4b0738461a3e3626dc3342c5fb0e",
+      "reviewed": true
+    },
+    "yt_dlp_third_party": {
+      "path": "yt-dlp/THIRD-PARTY-LICENSES.txt",
+      "source": "https://github.com/yt-dlp/yt-dlp/blob/2026.10.26/THIRD_PARTY_LICENSES.txt",
+      "sha256": "bf1cfd486448ab17d96a4e1ec065d2607c897af16f0f45adb367b634c1e87d37",
+      "reviewed": false
+    },
+    "yt_dlp_corresponding_source": {
+      "path": "sources/yt-dlp-complete-corresponding-source.tar.xz",
+      "source": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26",
+      "sha256": null,
+      "reviewed": false
+    }
+  },
+  "limitations": [
+    "No source or binary downloads",
+    "No application execution or tests",
+    "No full rebuild or source completeness claim",
+    "No release assets assembled"
+  ],
+  "ejs_source_followup": {
+    "date": "2026-11-25",
+    "status": "complete: preferred source and upstream build configuration held",
+    "evidence": {
+      "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/source-evidence.json",
+      "origin": "Local static review of exact upstream and npm archives",
+      "bytes": 15187,
+      "sha256": "828a0dd78040a7cc05fd8f2d57a502076c1bac651280cdf225fdfc489595bbfc"
+    },
+    "components": [
+      {
+        "name": "meriyah",
+        "version": "6.1.4",
+        "source_gap_closed": true,
+        "published_package": {
+          "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/meriyah-6.1.4.tgz",
+          "origin": "https://registry.npmjs.org/meriyah/-/meriyah-6.1.4.tgz",
+          "bytes": 278043,
+          "sha256": "c0f105d9fb01bb48c76ea6ee382e6099277b95e3f351fb99b67ddfb79d6088b8"
+        },
+        "published_integrity": "sha512-Sz8FzjzI0kN13GK/6MVEsVzMZEPvOhnmmI1lU5+/1cGOiK3QUahntrNNtdVeihrO7t9JpoH75iMNXg6R6uWflQ==",
+        "sri_verified": true,
+        "metadata": {
+          "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/meriyah-6.1.4-registry.json",
+          "origin": "https://registry.npmjs.org/meriyah/6.1.4",
+          "bytes": 4055,
+          "sha256": "de439868c73d49d66b18120706b33846833111bca7b5000dcc5e69add7824001"
+        },
+        "git_head": "abbbfe0c4e4d52649716028a4416bd0fe6644e57",
+        "upstream": {
+          "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/meriyah-6.1.4-upstream-abbbfe0c4e4d52649716028a4416bd0fe6644e57.tar.gz",
+          "origin": "https://codeload.github.com/meriyah/meriyah/tar.gz/abbbfe0c4e4d52649716028a4416bd0fe6644e57",
+          "bytes": 944070,
+          "sha256": "addecf994d152cfdfbe0acf492ce9a51aa16220ace76a5538de17d1cee46b2d1"
+        },
+        "upstream_checksum_scope": "Locally measured SHA-256; exact commit from npm gitHead, not an independent publisher checksum",
+        "package_manifest_equal": true,
+        "package_and_source_permission_bytes_equal": true,
+        "preferred_source": "24 src/ TypeScript files",
+        "build_configuration_present": true,
+        "build_input_limit": "No committed dependency lock; build/dev tools use manifest ranges. Historical resolved tool versions unknown; no offline tool cache acquired.",
+        "file_index": {
+          "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/meriyah-6.1.4-source-file-index.json",
+          "origin": "https://codeload.github.com/meriyah/meriyah/tar.gz/abbbfe0c4e4d52649716028a4416bd0fe6644e57",
+          "bytes": 66396,
+          "sha256": "aa6c9b3fa6899c2a836eb733da5171aad8cf838416a65f794103b1be4ce906af"
+        }
+      },
+      {
+        "name": "astring",
+        "version": "1.9.0",
+        "source_gap_closed": true,
+        "published_package": {
+          "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/astring-1.9.0.tgz",
+          "origin": "https://registry.npmjs.org/astring/-/astring-1.9.0.tgz",
+          "bytes": 60574,
+          "sha256": "422cca9707aca293e85eb54fdbbc5a0a167ad415236a325ff342e720e67afb49"
+        },
+        "published_integrity": "sha512-LElXdjswlqjWrPpJFg1Fx4wpkOCxj1TDHlSV4PlaRxHGWko024xICaa97ZkMfs6DRKlCguiAI+rbXv5GWwXIkg==",
+        "sri_verified": true,
+        "metadata": {
+          "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/astring-1.9.0-registry.json",
+          "origin": "https://registry.npmjs.org/astring/1.9.0",
+          "bytes": 3721,
+          "sha256": "7f56d79b105038b12fc0f21304624b360c07f4920ff9dd4fa837e18813f9021f"
+        },
+        "git_head": "96dfb2b347fc7e4f359b26579198097b9f0b1256",
+        "upstream": {
+          "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/astring-1.9.0-upstream-96dfb2b347fc7e4f359b26579198097b9f0b1256.tar.gz",
+          "origin": "https://codeload.github.com/davidbonnet/astring/tar.gz/96dfb2b347fc7e4f359b26579198097b9f0b1256",
+          "bytes": 153057,
+          "sha256": "cc907fe097a83c529235823820c787b1112d77c6ff216cae5fe17b14e5524fd5"
+        },
+        "upstream_checksum_scope": "Locally measured SHA-256; exact commit from npm gitHead, not an independent publisher checksum",
+        "package_manifest_equal": true,
+        "package_and_source_permission_bytes_equal": true,
+        "preferred_source": "src/astring.js; byte-identical to published dist/astring.mjs",
+        "build_configuration_present": true,
+        "build_input_limit": "package-lock.json and Babel config held; build/dev tools not downloaded or installed.",
+        "file_index": {
+          "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/astring-1.9.0-source-file-index.json",
+          "origin": "https://codeload.github.com/davidbonnet/astring/tar.gz/96dfb2b347fc7e4f359b26579198097b9f0b1256",
+          "bytes": 12323,
+          "sha256": "965ad8a7261a0f2e95ab47a51ccc31905866087a6759ac0632592dc392461886"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/meriyah-6.1.4.tgz",
+        "origin": "https://registry.npmjs.org/meriyah/-/meriyah-6.1.4.tgz",
+        "bytes": 278043,
+        "sha256": "c0f105d9fb01bb48c76ea6ee382e6099277b95e3f351fb99b67ddfb79d6088b8"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/meriyah-6.1.4-upstream-abbbfe0c4e4d52649716028a4416bd0fe6644e57.tar.gz",
+        "origin": "https://codeload.github.com/meriyah/meriyah/tar.gz/abbbfe0c4e4d52649716028a4416bd0fe6644e57",
+        "bytes": 944070,
+        "sha256": "addecf994d152cfdfbe0acf492ce9a51aa16220ace76a5538de17d1cee46b2d1"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/meriyah-6.1.4-registry.json",
+        "origin": "https://registry.npmjs.org/meriyah/6.1.4",
+        "bytes": 4055,
+        "sha256": "de439868c73d49d66b18120706b33846833111bca7b5000dcc5e69add7824001"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/astring-1.9.0.tgz",
+        "origin": "https://registry.npmjs.org/astring/-/astring-1.9.0.tgz",
+        "bytes": 60574,
+        "sha256": "422cca9707aca293e85eb54fdbbc5a0a167ad415236a325ff342e720e67afb49"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/astring-1.9.0-upstream-96dfb2b347fc7e4f359b26579198097b9f0b1256.tar.gz",
+        "origin": "https://codeload.github.com/davidbonnet/astring/tar.gz/96dfb2b347fc7e4f359b26579198097b9f0b1256",
+        "bytes": 153057,
+        "sha256": "cc907fe097a83c529235823820c787b1112d77c6ff216cae5fe17b14e5524fd5"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-ejs-source-20261125/astring-1.9.0-registry.json",
+        "origin": "https://registry.npmjs.org/astring/1.9.0",
+        "bytes": 3721,
+        "sha256": "7f56d79b105038b12fc0f21304624b360c07f4920ff9dd4fa837e18813f9021f"
+      }
+    ],
+    "download_total_bytes": 1443520,
+    "remaining_build_input_limitations": [
+      "No committed dependency lock; build/dev tools use manifest ranges. Historical resolved tool versions unknown; no offline tool cache acquired.",
+      "package-lock.json and Babel config held; build/dev tools not downloaded or installed."
+    ]
+  },
+  "completed_checklist": {
+    "Y1": "complete: preferred source and upstream build configuration held",
+    "Y2": "complete: exact Windows-selected source and original permission documents held",
+    "Y3": "Bounded native source/build-instruction mapping with explicitly labelled, statically checked OpenSSL reconstruction"
+  },
+  "mpdecimal_source_followup": {
+    "date": "2026-11-25",
+    "status": "complete: exact Windows-selected source and original permission documents held",
+    "evidence": {
+      "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/source-evidence.json",
+      "origin": "Local review of official mpdecimal and CPython materials",
+      "bytes": 11768,
+      "sha256": "a39f4446e60a523f580bbbf549739308d1ab11e4488e403e91fe785ba5ed1ecd"
+    },
+    "component": "mpdecimal",
+    "version": "4.0.0",
+    "downloads": [
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/mpdecimal-4.0.0-ref.json",
+        "origin": "https://api.github.com/repos/python/cpython-source-deps/git/ref/tags/mpdecimal-4.0.0",
+        "bytes": 385,
+        "sha256": "d57da694a22d5b11e0bfdbd5a45f1332be0d93d5ff1b492e0add8aa86bcb368d"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/mpdecimal-4.0.0-tag.json",
+        "origin": "https://api.github.com/repos/python/cpython-source-deps/git/tags/780e21d43a92832d12c2add68fcc8e03cee38bcf",
+        "bytes": 1340,
+        "sha256": "3e3a1d3880e49fdcdc795f70aed68476b04e663c4eafa5c2d168befd26218d8f"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/mpdecimal-4.0.0-commit.json",
+        "origin": "https://api.github.com/repos/python/cpython-source-deps/git/commits/48316ec025c1ebe500854c332be0a12c640c7301",
+        "bytes": 1767,
+        "sha256": "12f6e244f28ca8340f6c6e49ce96b4a4a90b25696b81d66a52fded5c2084c1a2"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/mpdecimal-4.0.0-tree.json",
+        "origin": "https://api.github.com/repos/python/cpython-source-deps/git/trees/1ecd3b3fb74d2b6c93f384b553a6023a88e0de34?recursive=1",
+        "bytes": 37780,
+        "sha256": "b1e34cbf22379779757d0e884f379315ffb1c9f9adf081aedef285b72f0da89a"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/mpdecimal-download.html",
+        "origin": "https://www.bytereef.org/mpdecimal/download.html",
+        "bytes": 13431,
+        "sha256": "7244fd4a844c066f18e6816b7d32180576fa9116b61d8c7d70ae6e0f1cd20791"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/cpython-mpdecimal-4.0.0.zip",
+        "origin": "https://github.com/python/cpython-source-deps/archive/mpdecimal-4.0.0.zip",
+        "bytes": 406042,
+        "sha256": "270f5fbee4cc02f6ebe28d5be9c4e1268696bff9ead14d1e7f674e2eef759a07"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/mpdecimal-4.0.0.tar.gz",
+        "origin": "https://www.bytereef.org/software/mpdecimal/releases/mpdecimal-4.0.0.tar.gz",
+        "bytes": 315325,
+        "sha256": "942445c3245b22730fd41a67a7c5c231d11cb1b9936b9c0f76334fb7d0b4468c"
+      }
+    ],
+    "download_bytes": 776070,
+    "commit": "48316ec025c1ebe500854c332be0a12c640c7301",
+    "integrity": {
+      "publisher_release_sha256_verified": true,
+      "cpython_source_files_verified_against_official_git_blobs": 142,
+      "tag_signature_github_report": true,
+      "independent_local_signature_verification": false,
+      "note": "Recipe ZIP has a local SHA-256 and Git-tree content verification, not an invented publisher archive checksum"
+    },
+    "upstream_comparison": {
+      "upstream_regular_files": 141,
+      "identical_files": 141,
+      "changed_files": [],
+      "cpython_added_files": [
+        "README.md"
+      ],
+      "cpython_omitted_files": []
+    },
+    "recipe_mapping": {
+      "python": {
+        "path": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+        "origin": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+        "bytes": 24240392,
+        "sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032"
+      },
+      "destination": "Python-3.14.10/externals/mpdecimal-4.0.0/",
+      "project_listed_paths": [
+        "libmpdec/basearith.c",
+        "libmpdec/basearith.h",
+        "libmpdec/bits.h",
+        "libmpdec/constants.c",
+        "libmpdec/constants.h",
+        "libmpdec/context.c",
+        "libmpdec/convolute.c",
+        "libmpdec/convolute.h",
+        "libmpdec/crt.c",
+        "libmpdec/crt.h",
+        "libmpdec/difradix2.c",
+        "libmpdec/difradix2.h",
+        "libmpdec/fnt.c",
+        "libmpdec/fnt.h",
+        "libmpdec/fourstep.c",
+        "libmpdec/fourstep.h",
+        "libmpdec/io.c",
+        "libmpdec/mpalloc.c",
+        "libmpdec/mpdecimal.c",
+        "libmpdec/mpdecimal32vc.h",
+        "libmpdec/mpdecimal64vc.h",
+        "libmpdec/numbertheory.c",
+        "libmpdec/numbertheory.h",
+        "libmpdec/sixstep.c",
+        "libmpdec/sixstep.h",
+        "libmpdec/transpose.c",
+        "libmpdec/transpose.h",
+        "libmpdec/typearith.h",
+        "libmpdec/umodarith.h",
+        "libmpdec/vccompat.h",
+        "libmpdec/vcdiv64.asm"
+      ],
+      "available_input_paths": [
+        "libmpdec/basearith.c",
+        "libmpdec/basearith.h",
+        "libmpdec/bits.h",
+        "libmpdec/constants.c",
+        "libmpdec/constants.h",
+        "libmpdec/context.c",
+        "libmpdec/convolute.c",
+        "libmpdec/convolute.h",
+        "libmpdec/crt.c",
+        "libmpdec/crt.h",
+        "libmpdec/difradix2.c",
+        "libmpdec/difradix2.h",
+        "libmpdec/fnt.c",
+        "libmpdec/fnt.h",
+        "libmpdec/fourstep.c",
+        "libmpdec/fourstep.h",
+        "libmpdec/io.c",
+        "libmpdec/mpalloc.c",
+        "libmpdec/mpdecimal.c",
+        "libmpdec/mpdecimal32vc.h",
+        "libmpdec/mpdecimal64vc.h",
+        "libmpdec/numbertheory.c",
+        "libmpdec/numbertheory.h",
+        "libmpdec/sixstep.c",
+        "libmpdec/sixstep.h",
+        "libmpdec/transpose.c",
+        "libmpdec/transpose.h",
+        "libmpdec/typearith.h",
+        "libmpdec/umodarith.h",
+        "libmpdec/vcdiv64.asm"
+      ],
+      "all_compilation_and_assembly_inputs_present": true,
+      "missing_project_metadata_only": {
+        "path": "libmpdec/vccompat.h",
+        "item_type": "ClInclude",
+        "evidence": "Only header-list metadata references the obsolete file; no mpdecimal 4.0.0 or Python Modules/_decimal source references it",
+        "interpretation": "Stale project header listing, not a missing compiler input; original project preserved, no fabricated header or patch",
+        "primary_item_type_reference": "https://learn.microsoft.com/en-us/cpp/build/walkthrough-using-msbuild-to-create-a-visual-cpp-project?view=msvc-170"
+      },
+      "x64_header": "libmpdec/mpdecimal64vc.h",
+      "assembly": "libmpdec/vcdiv64.asm compiled with ml64 by _decimal.vcxproj"
+    },
+    "binary_corroboration": {
+      "member": "_decimal.pyd",
+      "sha256": "9605f332fb52636d77a3125abc7e42ba22b3838dcf136d81f37fe5875cbd62d6",
+      "version_4_0_0_literal_offset": 188024,
+      "version_export_name_offset": 187928,
+      "scope": "Static version-literal corroboration of the Windows recipe; no execution or rebuild"
+    },
+    "original_documents": [
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/Python-3.14.10/PCbuild/get_externals.bat",
+        "origin": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+        "bytes": 4746,
+        "sha256": "afb1932898d14e67f99dbc7cb7ee609e042504e8f272fdb9b8fe06e1616caa88",
+        "member": "Python-3.14.10/PCbuild/get_externals.bat"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/Python-3.14.10/PCbuild/get_external.py",
+        "origin": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+        "bytes": 3056,
+        "sha256": "4387f99e1e3de7b183f2c893ba0a2c7ea406da028c6a7a4b5284f47cd1f0c26d",
+        "member": "Python-3.14.10/PCbuild/get_external.py"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/Python-3.14.10/PCbuild/python.props",
+        "origin": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+        "bytes": 19096,
+        "sha256": "5dd7777e5db0b696c3305ca01ea48f952792fd185eb843aa295fe2a43bd0c658",
+        "member": "Python-3.14.10/PCbuild/python.props"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/Python-3.14.10/PCbuild/_decimal.vcxproj",
+        "origin": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+        "bytes": 8217,
+        "sha256": "98a96e657aa0b8b28d57cf241ab8f99e8c347b60fbb86bee32aee7d4a0488a8b",
+        "member": "Python-3.14.10/PCbuild/_decimal.vcxproj"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/Python-3.14.10/Modules/_decimal/windows/mpdecimal.h",
+        "origin": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+        "bytes": 443,
+        "sha256": "c3a76cb711189457c8ba373bf9de3250b4651737c3499a472344950089ef25a8",
+        "member": "Python-3.14.10/Modules/_decimal/windows/mpdecimal.h"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/mpdecimal-4.0.0/COPYRIGHT.txt",
+        "origin": "https://github.com/python/cpython-source-deps/archive/mpdecimal-4.0.0.zip",
+        "bytes": 1285,
+        "sha256": "2713324211652ce4a60e6e21e54f9dc3004299e591b0933a352f1a89c5fb53c2",
+        "member": "cpython-source-deps-mpdecimal-4.0.0/COPYRIGHT.txt"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/mpdecimal-4.0.0/doc/COPYRIGHT.txt",
+        "origin": "https://github.com/python/cpython-source-deps/archive/mpdecimal-4.0.0.zip",
+        "bytes": 2943,
+        "sha256": "25329ef0e2a8823b88786a39f168304a65a3138f720ab39ffc1e9fbee67b74a9",
+        "member": "cpython-source-deps-mpdecimal-4.0.0/doc/COPYRIGHT.txt"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/mpdecimal-4.0.0/README.md",
+        "origin": "https://github.com/python/cpython-source-deps/archive/mpdecimal-4.0.0.zip",
+        "bytes": 576,
+        "sha256": "da8dfa4c12486f4e6ac0a000db4ba0a77e5d71ce947f10534cd3b3f48ef2cbe0",
+        "member": "cpython-source-deps-mpdecimal-4.0.0/README.md"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/mpdecimal-4.0.0/INSTALL.txt",
+        "origin": "https://github.com/python/cpython-source-deps/archive/mpdecimal-4.0.0.zip",
+        "bytes": 2970,
+        "sha256": "683eed8af06c83835bec33ea82ae2544a16d8018a4910c68a81f1a8c1b4564da",
+        "member": "cpython-source-deps-mpdecimal-4.0.0/INSTALL.txt"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/mpdecimal-4.0.0/vcbuild/README.txt",
+        "origin": "https://github.com/python/cpython-source-deps/archive/mpdecimal-4.0.0.zip",
+        "bytes": 1616,
+        "sha256": "89746c999ba9dbab07645b1df369abbd6e8721f6207121e2ce6cdc2b197ed15b",
+        "member": "cpython-source-deps-mpdecimal-4.0.0/vcbuild/README.txt"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/documents/mpdecimal-4.0.0/libmpdec/mpdecimal64vc.h",
+        "origin": "https://github.com/python/cpython-source-deps/archive/mpdecimal-4.0.0.zip",
+        "bytes": 43960,
+        "sha256": "fff57112e49da13308af5a6fb454b38c7f4fdb6a8dc121aa434773b144ac02f3",
+        "member": "cpython-source-deps-mpdecimal-4.0.0/libmpdec/mpdecimal64vc.h"
+      }
+    ],
+    "remaining_component_source_gap": null,
+    "limitations": [
+      "No installation, compilation or application execution",
+      "Y3 full native source/build mapping and Y5 final notice consolidation remain open",
+      "Y7 final corresponding-source handoff not assembled"
+    ]
+  },
+  "native_mapping_followup": {
+    "review_date": "2026-11-25",
+    "complete": true,
+    "status": "Bounded native source/build-instruction mapping with explicitly labelled, statically checked OpenSSL reconstruction",
+    "evidence": {
+      "path": "packaging/yt-dlp-native-materials.json",
+      "bytes": 115476,
+      "sha256": "db0df1c411ee93ef2f333414b73c5c441e6d655a5acc82a70560cb355a406d56"
+    },
+    "instructions": {
+      "path": "packaging/YT-DLP-NATIVE-BUILD.md",
+      "bytes": 20389,
+      "sha256": "9f73817fab693da6fd0ab5dc7c49d31ed99ea5252ebc0c547427e5e97134fe7b"
+    },
+    "check_counts": {
+      "rehash_native_parent_archives": 17,
+      "component_roles_mapped": 18,
+      "direct_project_file_references": 281,
+      "patch_applicability_passed": 5
+    },
+    "remaining_gaps": []
+  },
+  "openssl_historical_recipe_followup": {
+    "review_date": "2026-11-26",
+    "complete": false,
+    "evidence": {
+      "path": "packaging/yt-dlp-openssl-recipe.json",
+      "bytes": 16697,
+      "sha256": "30ed4d9f2e3a0311b53f2e9764fd83277533195b67f206e78341990ea3dc413d"
+    },
+    "findings": {
+      "path": "packaging/YT-DLP-OPENSSL-RECIPE.md",
+      "bytes": 8003,
+      "sha256": "4ddd386a706ef835a7cbcaf3e569babb84e4f3ef512c0038f30e9e461d48d343"
+    },
+    "status": "Historical x64 route identified; suffix concern corrected; producing recipe and licence-copy treatment unproven",
+    "next_action": "Prepare the minimal pinned reconstruction and explicit licence-copy diff for review; compilation separately authorized"
+  },
+  "openssl_reconstruction_followup": {
+    "review_date": "2026-11-26",
+    "complete": true,
+    "scope": "Bounded native source/build-instruction mapping with explicitly labelled, statically checked OpenSSL reconstruction",
+    "evidence": {
+      "path": "packaging/yt-dlp-openssl-reconstruction.json",
+      "bytes": 8418,
+      "sha256": "0ca695945ffa269a3ff310cb4210241be2285bd811c7a3c4afc7e95b539665ca"
+    },
+    "findings": {
+      "path": "packaging/openssl-reconstruction/README.md",
+      "bytes": 8324,
+      "sha256": "cb3c8719da48271de4eb962b08feac04bf084918e32388198c5a0be6855fe67a"
+    },
+    "recovered_original_recipe": false,
+    "compilation_executed": false,
+    "remaining_Y3_requirements": []
+  },
+  "microsoft_runtime_followup": {
+    "review_date": "2026-11-26",
+    "complete": false,
+    "evidence": {
+      "path": "packaging/yt-dlp-microsoft-runtimes.json",
+      "bytes": 44717,
+      "sha256": "fd9f0ee84bed7b445e9958b4667cdbe3c2d54c93c203335db426836784573bef"
+    },
+    "findings": {
+      "path": "packaging/YT-DLP-MICROSOFT-RUNTIMES.md",
+      "bytes": 16180,
+      "sha256": "66f375e581f1ffaf3b1fffc7eac4a908de43b75b969c6737c2fd308f24af58eb"
+    },
+    "remaining_gap_ids": [
+      "Y4-V",
+      "Y4-U",
+      "Y4-T"
+    ],
+    "status": "User raw log matches expected job and appears complete; selected Python ZIP known; exact Microsoft paths/grant linkage and terms arrangement unresolved"
+  },
+  "microsoft_provenance_followup": {
+    "review_date": "2026-11-26",
+    "complete": false,
+    "evidence": {
+      "path": "packaging/yt-dlp-microsoft-provenance.json",
+      "bytes": 15246,
+      "sha256": "49a52440ed13a9a3e78c9423e35b1896eb8cf8d1875a0c07a8cf3213e5d5e3ff"
+    },
+    "findings": {
+      "path": "packaging/YT-DLP-MICROSOFT-PROVENANCE.md",
+      "bytes": 12878,
+      "sha256": "1345b96fa338ccb47c9a0b997b430a0220c776520259d666a100b6abf9645876"
+    },
+    "status": "User raw log matches expected job and appears complete; selected Python ZIP known; exact Microsoft paths/grant linkage and terms arrangement unresolved"
+  },
+  "microsoft_build_log_followup": {
+    "review_date": "2026-11-26",
+    "complete": false,
+    "evidence": {
+      "path": "packaging/yt-dlp-microsoft-build-log.json",
+      "bytes": 13859,
+      "sha256": "fed569ae686f5716b403e9b9be1c060045c910c346d2ae5c7b3127890888ec5a"
+    },
+    "findings": {
+      "path": "packaging/YT-DLP-MICROSOFT-BUILD-LOG.md",
+      "bytes": 9229,
+      "sha256": "72cc44fb7b18330ab666660b637707d4d26f019ce64f4df70b3c2e9c5883b505"
+    },
+    "status": "User raw log matches expected job and appears complete; selected Python ZIP known; exact Microsoft paths/grant linkage and terms arrangement unresolved"
+  },
+  "python_package_followup": {
+    "review_date": "2026-11-26",
+    "complete": false,
+    "package_inspection_complete": true,
+    "evidence": {
+      "path": "packaging/yt-dlp-python-package.json",
+      "bytes": 29482,
+      "sha256": "376eb79dcf48b4f784a4012dcca1ea683921673b678b2053b0af55b4ca4697fd"
+    },
+    "findings": {
+      "path": "packaging/YT-DLP-PYTHON-PACKAGE.md",
+      "bytes": 10767,
+      "sha256": "3d18f024f9f31182c171edf2e4ae86b6c19fc4b58a130fb3993971f6a3d25183"
+    },
+    "status": "Two exact VC matches and original conditional notice; 43 UCRT/API-set installed files absent; grant/terms questions remain"
+  }
+}

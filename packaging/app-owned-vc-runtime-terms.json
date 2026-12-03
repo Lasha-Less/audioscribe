@@ -1,0 +1,1143 @@
+{
+  "date": "2026-11-26",
+  "scope": "AudioScribe-owned Python-supplied VC runtime only",
+  "terms_assessment_complete": false,
+  "VC_TERMS_closed": false,
+  "overall_release_ready": false,
+  "onward_redistribution": "Supported conditional downstream route through Python Windows notice and Microsoft VS2022 section 4(a); reasoned reliance, not a recovered PSF developer contract",
+  "runtime_files": [
+    {
+      "name": "vcruntime140.dll",
+      "version": "14.42.34438.0",
+      "copies": [
+        {
+          "path": "C:\\Program Files\\Python314\\vcruntime140.dll",
+          "bytes": 120400,
+          "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4"
+        },
+        {
+          "path": "C:\\Users\\lasha\\Projects\\audioscribe\\dist\\AudioScribe\\_internal\\vcruntime140.dll",
+          "bytes": 120400,
+          "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4"
+        },
+        {
+          "path": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\gui-ucrt-experiment-20261126\\output-reviewed\\AudioScribe\\_internal\\vcruntime140.dll",
+          "bytes": 120400,
+          "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4"
+        },
+        {
+          "path": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\gui-eps-ucrt-candidate-20261126\\output-reviewed\\AudioScribe\\_internal\\vcruntime140.dll",
+          "bytes": 120400,
+          "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4"
+        }
+      ]
+    },
+    {
+      "name": "vcruntime140_1.dll",
+      "version": "14.42.34438.0",
+      "copies": [
+        {
+          "path": "C:\\Program Files\\Python314\\vcruntime140_1.dll",
+          "bytes": 49776,
+          "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
+        },
+        {
+          "path": "C:\\Users\\lasha\\Projects\\audioscribe\\dist\\AudioScribe\\_internal\\vcruntime140_1.dll",
+          "bytes": 49776,
+          "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
+        },
+        {
+          "path": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\gui-ucrt-experiment-20261126\\output-reviewed\\AudioScribe\\_internal\\vcruntime140_1.dll",
+          "bytes": 49776,
+          "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
+        },
+        {
+          "path": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\gui-eps-ucrt-candidate-20261126\\output-reviewed\\AudioScribe\\_internal\\vcruntime140_1.dll",
+          "bytes": 49776,
+          "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
+        }
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "clause": "VS2022 4(a); REDIST Visual C++ Runtime Files; Python CRT notice",
+      "condition": "authorized unchanged runtime as part of substantive application",
+      "assessment": "supported conditional upstream route; exact PSF edition not established"
+    },
+    {
+      "clause": "VS2022 4(b) functionality",
+      "condition": "significant primary functionality",
+      "assessment": "supported by existing app"
+    },
+    {
+      "clause": "VS2022 4(b) recipient agreement; Python CRT notice",
+      "condition": "adequate protective terms agreed by downstream distributors/end users",
+      "assessment": "draft prepared; wording/assent decision pending"
+    },
+    {
+      "clause": "REDIST; VS2022 7; Python CRT notice",
+      "condition": "unmodified objects; retain notices",
+      "assessment": "DLL identities verified; original Python notice retained; final packaging still pending"
+    },
+    {
+      "clause": "VS2022 4(c)",
+      "condition": "release-only; no misleading branding; no source-relicensing Microsoft code under Excluded License",
+      "assessment": "proposed free Windows app compatible in principle; final application licence remains undecided"
+    },
+    {
+      "clause": "Python CRT notice",
+      "condition": "Microsoft platform; no malicious/deceptive/unlawful program",
+      "assessment": "proposed Windows11 personal-productivity scope consistent"
+    },
+    {
+      "clause": "VS2022 7,10,12-14",
+      "condition": "reserved-rights, export, warranty/liability protections subject to mandatory rights",
+      "assessment": "component-specific draft; agreement sufficiency remains interpretation"
+    }
+  ],
+  "not_imposed": [
+    "Visual Studio purchase/installation as an automatic downstream requirement",
+    "2026 indemnity on recipients",
+    "Microsoft restrictions on unrelated app/third-party code"
+  ],
+  "remaining_exact_decision": "Establish which grant/conditions cover the identified native CRT startup in unchanged Python and PyInstaller binaries; do not assume the separate-DLL directory grant or a custom agreement automatically settles this.",
+  "downloaded_documents": [
+    {
+      "url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/11/Visual-Studio-2022-Community-License-EN.docx",
+      "resolved_url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/11/Visual-Studio-2022-Community-License-EN.docx",
+      "status": 200,
+      "path": "Visual-Studio-2022-Community-License-EN.docx",
+      "bytes": 62859,
+      "sha256": "41a207b10c8ab91d0d2f10a854715f73dca54509581692d2fe179aa3ffcb8540"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution",
+      "resolved_url": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution",
+      "status": 200,
+      "path": "vs2022-redistribution.html",
+      "bytes": 62616,
+      "sha256": "476af70cfdfc26a80338df8264bac5745a9e8b3a37dfd71decbaa56f301c9c22"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.14.5/PC/crtlicense.txt",
+      "resolved_url": "https://raw.githubusercontent.com/python/cpython/v3.14.5/PC/crtlicense.txt",
+      "status": 200,
+      "path": "python-3.14.5-crtlicense.txt",
+      "bytes": 1738,
+      "sha256": "3c71b3ae243121f6f227374cd1ef7c59ed07b1969b330d0e947f91a3a1b3fd73"
+    }
+  ],
+  "downloaded_bytes": 127213,
+  "verification": {
+    "dist/AudioScribe": 1019,
+    "packaging/vendor/gui-ucrt-experiment-20261126": 1978,
+    "packaging/vendor/gui-eps-ucrt-candidate-20261126": 1022,
+    "original_spec_unchanged": true,
+    "release_manifest_unchanged": true,
+    "installed_Python_license_matches_held": true,
+    "exact_version_CRT_notice_present": true,
+    "primary_response_hashes": 3
+  },
+  "manual_checks": "none",
+  "tests": "not rerun for documentation/terms only",
+  "records": [
+    {
+      "path": "packaging/APP-OWNED-VC-RUNTIME-TERMS.md",
+      "bytes": 38789,
+      "sha256": "f7bf9052a3ebdeeb0d38771981f9059fb280692f761820aa342eb2f23b588427"
+    },
+    {
+      "path": "packaging/drafts/MICROSOFT-COMPONENT-TERMS.proposed.md",
+      "bytes": 2555,
+      "sha256": "31f4d05c2cb1948dd129a50189068cf28c95c966ed70eda1e590f7509f3e9ca4"
+    },
+    {
+      "path": "packaging/vendor/app-vc-terms-review-20261126/preservation.json",
+      "bytes": 695285,
+      "sha256": "328dc2b81e5dd117af60a7297452cca58c17ed74c80f31893193e9492d2a182c"
+    },
+    {
+      "path": "packaging/vendor/app-vc-terms-review-20261126/python-3.14.5-crtlicense.txt",
+      "bytes": 1738,
+      "sha256": "3c71b3ae243121f6f227374cd1ef7c59ed07b1969b330d0e947f91a3a1b3fd73"
+    },
+    {
+      "path": "packaging/vendor/app-vc-terms-review-20261126/responses.jsonl",
+      "bytes": 1069,
+      "sha256": "640bcd209d07ca4dc411766ca3be489cfea8960a65433caa74e063a6703e3daa"
+    },
+    {
+      "path": "packaging/vendor/app-vc-terms-review-20261126/retrieve.py",
+      "bytes": 1551,
+      "sha256": "b670ce17bfa96bfdfdf0779bd86fd1588e1ea3afa2477b67f27c69622d4c6307"
+    },
+    {
+      "path": "packaging/vendor/app-vc-terms-review-20261126/runtime-identities.json",
+      "bytes": 2287,
+      "sha256": "320ceb1e64b383ed8e0eb401034a157bbdffb2df0640f133b227b5506f43d84a"
+    },
+    {
+      "path": "packaging/vendor/app-vc-terms-review-20261126/verification.json",
+      "bytes": 356,
+      "sha256": "5d395f0deffebd62b0e01a1d4a9f13b7ebfaf54a48c3e17fd36995ac4b49a47e"
+    },
+    {
+      "path": "packaging/vendor/app-vc-terms-review-20261126/Visual-Studio-2022-Community-License-EN.docx",
+      "bytes": 62859,
+      "sha256": "41a207b10c8ab91d0d2f10a854715f73dca54509581692d2fe179aa3ffcb8540"
+    },
+    {
+      "path": "packaging/vendor/app-vc-terms-review-20261126/vs2022-community.derived.txt",
+      "bytes": 19043,
+      "sha256": "a38d10afc3ef8fb2e64af972a9c64d998ef964de8101b9f7a59703f72fa3a5ab"
+    },
+    {
+      "path": "packaging/vendor/app-vc-terms-review-20261126/vs2022-redistribution.html",
+      "bytes": 62616,
+      "sha256": "476af70cfdfc26a80338df8264bac5745a9e8b3a37dfd71decbaa56f301c9c22"
+    }
+  ],
+  "separate_DLL_assessment": "Previously completed conditional route; exact incorporated-code grant/downstream interpretation unresolved",
+  "incorporated_code_follow_up": {
+    "date": "2026-11-26",
+    "evidence": {
+      "binaries": [
+        {
+          "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/output-reviewed/AudioScribe/AudioScribe.exe",
+          "bytes": 2424643,
+          "sha256": "ad2c986caf94786568fa6ac871dc7b5b62c1b34267dea9b43b5fa4e374b0ffce",
+          "machine": "0x8664",
+          "linker_version": "14.51",
+          "entry_rva": "0xe770",
+          "entry_bytes": "4883ec28e8870200004883c428e96efeffffcccccccccccccccccccccccccccc4883ec28e86708000085c0742c65488b042530000000488b480833c0f0480fb1",
+          "call_offset": 4,
+          "local_cookie_initializer_rva": "0xea00",
+          "local_routine_bytes": "40534883ec30488b053396030048bb32a2df2d992b0000483bc3741048f7d04889055a9603004883c4305bc3488d4c244048c744244000000000ff1558480200488b4424404889442420ff15404802008bc04831442420ff15db4602008bc0488d4c24484831442420ff1551470200488b4424488bc848c1e1204833c8488d44242048334c24204833c848b8ffffffffffff00004823c848b833a2df2d992b0000483bcb480f44c848890d9195030048f7d148890dc79503004883c4305bc3",
+          "local_routine_length": 191,
+          "security_cookie_va": "0x140048040",
+          "IAT_calls_in_routine": [
+            {
+              "instruction_rva": "0xea3a",
+              "library": "KERNEL32.dll",
+              "function": "GetSystemTimeAsFileTime"
+            },
+            {
+              "instruction_rva": "0xea4a",
+              "library": "KERNEL32.dll",
+              "function": "GetCurrentThreadId"
+            },
+            {
+              "instruction_rva": "0xea57",
+              "library": "KERNEL32.dll",
+              "function": "GetCurrentProcessId"
+            },
+            {
+              "instruction_rva": "0xea69",
+              "library": "KERNEL32.dll",
+              "function": "QueryPerformanceCounter"
+            }
+          ],
+          "RIP_relative_data_references": [
+            {
+              "instruction_rva": "0xea06",
+              "encoding": "488b05",
+              "target_va": "0x140048040",
+              "PE_security_cookie": true
+            },
+            {
+              "instruction_rva": "0xea1f",
+              "encoding": "488905",
+              "target_va": "0x140048080",
+              "PE_security_cookie": false
+            },
+            {
+              "instruction_rva": "0xeaa8",
+              "encoding": "48890d",
+              "target_va": "0x140048040",
+              "PE_security_cookie": true
+            },
+            {
+              "instruction_rva": "0xeab2",
+              "encoding": "48890d",
+              "target_va": "0x140048080",
+              "PE_security_cookie": false
+            }
+          ],
+          "import_libraries": [
+            "USER32.dll",
+            "COMCTL32.dll",
+            "KERNEL32.dll",
+            "ADVAPI32.dll",
+            "GDI32.dll"
+          ],
+          "imports": [
+            {
+              "library": "USER32.dll",
+              "functions": [
+                "CreateWindowExW",
+                "ShutdownBlockReasonCreate",
+                "MsgWaitForMultipleObjects",
+                "ShowWindow",
+                "DestroyWindow",
+                "RegisterClassW",
+                "DefWindowProcW",
+                "PeekMessageW",
+                "DispatchMessageW",
+                "TranslateMessage",
+                "GetMonitorInfoW",
+                "MonitorFromPoint",
+                "GetCursorPos",
+                "GetSystemMetrics",
+                "PostMessageW",
+                "GetMessageW",
+                "MessageBoxW",
+                "MessageBoxA",
+                "SystemParametersInfoW",
+                "DestroyIcon",
+                "SetWindowLongPtrW",
+                "GetWindowLongPtrW",
+                "GetClientRect",
+                "InvalidateRect",
+                "ReleaseDC",
+                "GetDC",
+                "DrawTextW",
+                "GetDialogBaseUnits",
+                "EndDialog",
+                "DialogBoxIndirectParamW",
+                "MoveWindow",
+                "SendMessageW"
+              ]
+            },
+            {
+              "library": "COMCTL32.dll",
+              "functions": [
+                380
+              ]
+            },
+            {
+              "library": "KERNEL32.dll",
+              "functions": [
+                "GetACP",
+                "IsValidCodePage",
+                "GetStringTypeW",
+                "GetFileAttributesExW",
+                "SetEnvironmentVariableW",
+                "FlushFileBuffers",
+                "LCMapStringW",
+                "CompareStringW",
+                "VirtualProtect",
+                "GetCurrentDirectoryW",
+                "HeapAlloc",
+                "GetFileSizeEx",
+                "GetConsoleOutputCP",
+                "GetOEMCP",
+                "GetCPInfo",
+                "GetLastError",
+                "FreeLibrary",
+                "GetProcAddress",
+                "LoadLibraryExW",
+                "GetModuleHandleW",
+                "MulDiv",
+                "FormatMessageW",
+                "CloseHandle",
+                "GetCurrentProcess",
+                "GetModuleFileNameW",
+                "SetDllDirectoryW",
+                "GetEnvironmentStringsW",
+                "SetErrorMode",
+                "GetCurrentProcessId",
+                "OpenProcess",
+                "QueryFullProcessImageNameW",
+                "CreateToolhelp32Snapshot",
+                "Process32FirstW",
+                "Process32NextW",
+                "CreateDirectoryW",
+                "GetCommandLineW",
+                "GetEnvironmentVariableW",
+                "ExpandEnvironmentStringsW",
+                "DeleteFileW",
+                "FindClose",
+                "FindFirstFileW",
+                "FindNextFileW",
+                "GetDriveTypeW",
+                "RemoveDirectoryW",
+                "GetTempPathW",
+                "QueryPerformanceCounter",
+                "QueryPerformanceFrequency",
+                "WaitForSingleObject",
+                "Sleep",
+                "TerminateProcess",
+                "GetExitCodeProcess",
+                "CreateProcessW",
+                "GetStartupInfoW",
+                "LocalFree",
+                "SetConsoleCtrlHandler",
+                "K32EnumProcessModules",
+                "K32GetModuleFileNameExW",
+                "CreateFileW",
+                "FindFirstFileExW",
+                "GetFinalPathNameByHandleW",
+                "MultiByteToWideChar",
+                "WideCharToMultiByte",
+                "SetFilePointerEx",
+                "FreeEnvironmentStringsW",
+                "GetProcessHeap",
+                "GetTimeZoneInformation",
+                "HeapSize",
+                "HeapReAlloc",
+                "WriteConsoleW",
+                "SetEndOfFile",
+                "CreateSymbolicLinkW",
+                "GetCurrentThreadId",
+                "GetSystemTimeAsFileTime",
+                "InitializeSListHead",
+                "SetUnhandledExceptionFilter",
+                "RtlUnwindEx",
+                "SetLastError",
+                "FlsAlloc",
+                "FlsGetValue",
+                "FlsSetValue",
+                "FlsFree",
+                "EnterCriticalSection",
+                "LeaveCriticalSection",
+                "InitializeCriticalSectionEx",
+                "DeleteCriticalSection",
+                "RtlLookupFunctionEntry",
+                "EncodePointer",
+                "RaiseException",
+                "RtlPcToFileHeader",
+                "GetCommandLineA",
+                "GetFileInformationByHandle",
+                "GetFileType",
+                "PeekNamedPipe",
+                "SystemTimeToTzSpecificLocalTime",
+                "FileTimeToSystemTime",
+                "ReadFile",
+                "GetFullPathNameW",
+                "SetStdHandle",
+                "GetStdHandle",
+                "WriteFile",
+                "ExitProcess",
+                "GetModuleHandleExW",
+                "IsProcessorFeaturePresent",
+                "RtlCaptureContext",
+                "RtlVirtualUnwind",
+                "IsDebuggerPresent",
+                "UnhandledExceptionFilter",
+                "HeapFree",
+                "GetConsoleMode",
+                "ReadConsoleW"
+              ]
+            },
+            {
+              "library": "ADVAPI32.dll",
+              "functions": [
+                "GetTokenInformation",
+                "OpenProcessToken",
+                "ConvertSidToStringSidW",
+                "ConvertStringSecurityDescriptorToSecurityDescriptorW"
+              ]
+            },
+            {
+              "library": "GDI32.dll",
+              "functions": [
+                "SelectObject",
+                "DeleteObject",
+                "CreateFontIndirectW"
+              ]
+            }
+          ],
+          "delay_imports": [],
+          "COFF_symbol_count": 0,
+          "PDB": [],
+          "interpretation": "Local CRT /GS initializer behavior positively identified; function name inferred, not recovered from symbols. Exact archive member/version not established."
+        },
+        {
+          "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/output-reviewed/AudioScribe/_internal/python314.dll",
+          "bytes": 6776544,
+          "sha256": "18310593c50ad109fc5c95db1fd5c92ecec9e1bfc66c976df9fc11dd62616d5a",
+          "machine": "0x8664",
+          "linker_version": "14.44",
+          "entry_rva": "0x1e4174",
+          "entry_bytes": "48895c24084889742410574883ec20498bf88bda488bf183fa017505e8270400004c8bc78bd3488bce488b5c2430488b7424384883c4205fe99bfeffffcccccc",
+          "call_offset": 28,
+          "local_cookie_initializer_rva": "0x1e45bc",
+          "local_routine_bytes": "48895c241855488bec4883ec30488b05704a3c0048bb32a2df2d992b0000483bc37577488d4d1048c7451000000000ff154fed1300488b4510488945f0ff1571f013008bc0483145f0ff15c5ea13008bc0488d4d18483145f0ff1555ef13008b4518488d4df048c1e02048334518483345f04833c148b9ffffffffffff00004823c148b933a2df2d992b0000483bc3480f44c1488905ea493c00488b5c245048f7d04889051b4a3c004883c4305dc3",
+          "local_routine_length": 175,
+          "security_cookie_va": "0x1805a9040",
+          "IAT_calls_in_routine": [
+            {
+              "instruction_rva": "0x1e45eb",
+              "library": "KERNEL32.dll",
+              "function": "GetSystemTimeAsFileTime"
+            },
+            {
+              "instruction_rva": "0x1e45f9",
+              "library": "KERNEL32.dll",
+              "function": "GetCurrentThreadId"
+            },
+            {
+              "instruction_rva": "0x1e4605",
+              "library": "KERNEL32.dll",
+              "function": "GetCurrentProcessId"
+            },
+            {
+              "instruction_rva": "0x1e4615",
+              "library": "KERNEL32.dll",
+              "function": "QueryPerformanceCounter"
+            }
+          ],
+          "RIP_relative_data_references": [
+            {
+              "instruction_rva": "0x1e45c9",
+              "encoding": "488b05",
+              "target_va": "0x1805a9040",
+              "PE_security_cookie": true
+            },
+            {
+              "instruction_rva": "0x1e464f",
+              "encoding": "488905",
+              "target_va": "0x1805a9040",
+              "PE_security_cookie": true
+            },
+            {
+              "instruction_rva": "0x1e465e",
+              "encoding": "488905",
+              "target_va": "0x1805a9080",
+              "PE_security_cookie": false
+            }
+          ],
+          "import_libraries": [
+            "VERSION.dll",
+            "WS2_32.dll",
+            "api-ms-win-core-path-l1-1-0.dll",
+            "bcrypt.dll",
+            "ADVAPI32.dll",
+            "KERNEL32.dll",
+            "VCRUNTIME140.dll",
+            "api-ms-win-crt-stdio-l1-1-0.dll",
+            "api-ms-win-crt-environment-l1-1-0.dll",
+            "api-ms-win-crt-string-l1-1-0.dll",
+            "api-ms-win-crt-runtime-l1-1-0.dll",
+            "api-ms-win-crt-heap-l1-1-0.dll",
+            "api-ms-win-crt-locale-l1-1-0.dll",
+            "api-ms-win-crt-convert-l1-1-0.dll",
+            "api-ms-win-crt-math-l1-1-0.dll",
+            "api-ms-win-crt-time-l1-1-0.dll",
+            "api-ms-win-crt-process-l1-1-0.dll",
+            "api-ms-win-crt-conio-l1-1-0.dll",
+            "api-ms-win-crt-filesystem-l1-1-0.dll"
+          ],
+          "imports": [
+            {
+              "library": "VERSION.dll",
+              "functions": [
+                "VerQueryValueW",
+                "GetFileVersionInfoW",
+                "GetFileVersionInfoSizeW"
+              ]
+            },
+            {
+              "library": "WS2_32.dll",
+              "functions": [
+                "WSAGetLastError",
+                "getsockopt",
+                "send"
+              ]
+            },
+            {
+              "library": "api-ms-win-core-path-l1-1-0.dll",
+              "functions": [
+                "PathCchSkipRoot",
+                "PathCchCombineEx"
+              ]
+            },
+            {
+              "library": "bcrypt.dll",
+              "functions": [
+                "BCryptGenRandom"
+              ]
+            },
+            {
+              "library": "ADVAPI32.dll",
+              "functions": [
+                "OpenProcessToken",
+                "RegDeleteKeyExW",
+                "RegQueryInfoKeyW",
+                "RegDeleteKeyW",
+                "RegFlushKey",
+                "RegCreateKeyExW",
+                "RegSaveKeyW",
+                "RegSetValueExW",
+                "RegLoadKeyW",
+                "RegCreateKeyW",
+                "RegConnectRegistryW",
+                "RegDeleteValueW",
+                "RegEnumValueW",
+                "LsaNtStatusToWinError",
+                "GetUserNameW",
+                "ConvertStringSecurityDescriptorToSecurityDescriptorW",
+                "RegQueryValueExW",
+                "RegOpenKeyExW",
+                "RegCloseKey",
+                "RegEnumKeyExW",
+                "LookupPrivilegeValueA",
+                "AdjustTokenPrivileges"
+              ]
+            },
+            {
+              "library": "KERNEL32.dll",
+              "functions": [
+                "SetUnhandledExceptionFilter",
+                "IsProcessorFeaturePresent",
+                "IsDebuggerPresent",
+                "GetCurrentProcessId",
+                "InitializeSListHead",
+                "SleepEx",
+                "TlsGetValue",
+                "OpenThread",
+                "UnhandledExceptionFilter",
+                "RtlVirtualUnwind",
+                "RtlLookupFunctionEntry",
+                "TlsFree",
+                "GetFinalPathNameByHandleW",
+                "GetModuleFileNameW",
+                "CompareStringOrdinal",
+                "CreateFileW",
+                "GetFileAttributesW",
+                "GetLastError",
+                "CloseHandle",
+                "GetLocaleInfoA",
+                "GetACP",
+                "RemoveVectoredExceptionHandler",
+                "SetErrorMode",
+                "RaiseException",
+                "AddVectoredExceptionHandler",
+                "GetCurrentProcess",
+                "SetEndOfFile",
+                "OpenFileMappingW",
+                "UnmapViewOfFile",
+                "DuplicateHandle",
+                "FlushViewOfFile",
+                "GetSystemInfo",
+                "SetFilePointerEx",
+                "GetFileSize",
+                "CreateFileMappingW",
+                "MapViewOfFile",
+                "CreateDirectoryW",
+                "GetFileInformationByHandleEx",
+                "FindFirstFileW",
+                "SetHandleInformation",
+                "FindFirstVolumeW",
+                "GetConsoleScreenBufferInfo",
+                "SetLastError",
+                "AddDllDirectory",
+                "GetHandleInformation",
+                "GetFullPathNameW",
+                "FindNextFileW",
+                "GetStdHandle",
+                "RemoveDllDirectory",
+                "DeviceIoControl",
+                "TerminateProcess",
+                "RemoveDirectoryW",
+                "SetFileTime",
+                "SetEnvironmentVariableW",
+                "CreatePipe",
+                "PssQuerySnapshot",
+                "CreateHardLinkW",
+                "FindClose",
+                "GetVolumePathNameW",
+                "OpenProcess",
+                "SetFileAttributesW",
+                "GetLogicalDriveStringsW",
+                "GetConsoleMode",
+                "GetFileInformationByHandle",
+                "GetFileAttributesExW",
+                "SetFileInformationByHandle",
+                "PssFreeSnapshot",
+                "GetDiskFreeSpaceExW",
+                "DeleteFileW",
+                "LoadLibraryW",
+                "GetActiveProcessorCount",
+                "GetCurrentDirectoryW",
+                "SetCurrentDirectoryW",
+                "GetProcAddress",
+                "LocalFree",
+                "MoveFileExW",
+                "FindVolumeClose",
+                "GetModuleHandleW",
+                "FreeLibrary",
+                "CreateSymbolicLinkW",
+                "GetVolumePathNamesForVolumeNameW",
+                "GetSystemTimeAsFileTime",
+                "GetFileType",
+                "PssCaptureSnapshot",
+                "FindNextVolumeW",
+                "GetProcessTimes",
+                "GetDriveTypeW",
+                "GenerateConsoleCtrlEvent",
+                "SetEvent",
+                "CreateEventA",
+                "GetCurrentThread",
+                "WaitForMultipleObjects",
+                "WaitForSingleObject",
+                "Sleep",
+                "GetTimeZoneInformation",
+                "SetWaitableTimerEx",
+                "ResetEvent",
+                "GetThreadTimes",
+                "CreateWaitableTimerExW",
+                "SwitchToThread",
+                "MultiByteToWideChar",
+                "ReadConsoleW",
+                "WaitForSingleObjectEx",
+                "WriteConsoleW",
+                "GetNumberOfConsoleInputEvents",
+                "WideCharToMultiByte",
+                "GetStringTypeW",
+                "ReadFile",
+                "SetNamedPipeHandleState",
+                "NeedCurrentDirectoryForExePathW",
+                "GetLongPathNameW",
+                "WriteFile",
+                "GetShortPathNameW",
+                "CreateNamedPipeW",
+                "InitializeProcThreadAttributeList",
+                "PeekNamedPipe",
+                "CreateMutexW",
+                "OpenEventW",
+                "ReleaseMutex",
+                "ResumeThread",
+                "GetVersion",
+                "CreateEventW",
+                "GetExitCodeThread",
+                "GetTickCount64",
+                "LCMapStringEx",
+                "UpdateProcThreadAttribute",
+                "TerminateThread",
+                "CancelIoEx",
+                "CreateThread",
+                "DeleteProcThreadAttributeList",
+                "GetOverlappedResult",
+                "ExitProcess",
+                "CopyFile2",
+                "CreateProcessW",
+                "OpenMutexW",
+                "WaitNamedPipeW",
+                "VirtualQuery",
+                "ConnectNamedPipe",
+                "GetExitCodeProcess",
+                "GetNumaHighestNodeNumber",
+                "VirtualProtect",
+                "VirtualFree",
+                "WriteConsoleA",
+                "VirtualAlloc",
+                "GetLargePageMinimum",
+                "GetEnvironmentVariableA",
+                "FlsSetValue",
+                "GetNumaNodeProcessorMask",
+                "LoadLibraryA",
+                "QueryPerformanceFrequency",
+                "GetCurrentProcessorNumber",
+                "QueryPerformanceCounter",
+                "FlsFree",
+                "FlsAlloc",
+                "ExpandEnvironmentStringsW",
+                "GetErrorMode",
+                "GetCurrentThreadStackLimits",
+                "SetThreadStackGuarantee",
+                "FormatMessageW",
+                "LoadLibraryExW",
+                "GetConsoleOutputCP",
+                "GetConsoleCP",
+                "GetNamedPipeHandleStateW",
+                "InitializeSRWLock",
+                "WakeConditionVariable",
+                "InitializeConditionVariable",
+                "ReleaseSRWLockExclusive",
+                "AcquireSRWLockExclusive",
+                "SleepConditionVariableSRW",
+                "FlushInstructionCache",
+                "ReleaseSemaphore",
+                "CreateSemaphoreA",
+                "OutputDebugStringW",
+                "GetSystemTimePreciseAsFileTime",
+                "WriteProcessMemory",
+                "CreateToolhelp32Snapshot",
+                "Module32FirstW",
+                "CreateFileMappingA",
+                "ReadProcessMemory",
+                "Module32NextW",
+                "GetVersionExW",
+                "TlsSetValue",
+                "HeapFree",
+                "GetCurrentThreadId",
+                "TlsAlloc",
+                "HeapAlloc",
+                "GetProcessHeap",
+                "RtlCaptureContext"
+              ]
+            },
+            {
+              "library": "VCRUNTIME140.dll",
+              "functions": [
+                "memcpy",
+                "memmove",
+                "memcmp",
+                "wcschr",
+                "strchr",
+                "__C_specific_handler",
+                "wcsrchr",
+                "strstr",
+                "strrchr",
+                "wcsstr",
+                "memset",
+                "__std_type_info_destroy_list",
+                "memchr"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+              "functions": [
+                "_open_osfhandle",
+                "getc",
+                "_wfopen",
+                "puts",
+                "ungetc",
+                "putchar",
+                "setvbuf",
+                "__stdio_common_vswprintf",
+                "_chsize_s",
+                "rewind",
+                "__acrt_iob_func",
+                "fclose",
+                "__stdio_common_vfprintf",
+                "_locking",
+                "_kbhit",
+                "_lseeki64",
+                "_wopen",
+                "_commit",
+                "ftell",
+                "_setmode",
+                "feof",
+                "fgets",
+                "_get_osfhandle",
+                "__stdio_common_vsprintf",
+                "fputs",
+                "_isatty",
+                "_fileno",
+                "_lseek",
+                "_dup2",
+                "fputc",
+                "_close",
+                "fwrite",
+                "clearerr",
+                "_open",
+                "_read",
+                "_dup",
+                "_write",
+                "ferror",
+                "fflush",
+                "fread"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-environment-l1-1-0.dll",
+              "functions": [
+                "_wputenv_s",
+                "_wgetenv",
+                "_wgetcwd",
+                "getenv",
+                "__p__wenviron",
+                "_wputenv"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-string-l1-1-0.dll",
+              "functions": [
+                "strncmp",
+                "strncpy",
+                "wcsncpy_s",
+                "wcsxfrm",
+                "wcscat_s",
+                "wcscpy_s",
+                "strcspn",
+                "_wcsicmp",
+                "_strdup",
+                "strcmp",
+                "isalnum",
+                "_stricmp",
+                "tolower",
+                "toupper",
+                "wcsnlen",
+                "wcstok_s",
+                "wcscoll",
+                "wcsncmp",
+                "strpbrk",
+                "wcscmp"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+              "functions": [
+                "_set_thread_local_invalid_parameter_handler",
+                "_initterm_e",
+                "_initterm",
+                "_cexit",
+                "_crt_atexit",
+                "_execute_onexit_table",
+                "_register_onexit_function",
+                "_initialize_onexit_table",
+                "_getpid",
+                "_initialize_narrow_environment",
+                "raise",
+                "abort",
+                "_exit",
+                "_wsystem",
+                "_configure_narrow_argv",
+                "strerror",
+                "exit",
+                "_seh_filter_dll",
+                "_beginthreadex",
+                "__sys_errlist",
+                "__sys_nerr",
+                "__doserrno",
+                "_endthreadex",
+                "_set_abort_behavior",
+                "signal",
+                "__fpe_flt_rounds",
+                "_errno"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-heap-l1-1-0.dll",
+              "functions": [
+                "calloc",
+                "realloc",
+                "malloc",
+                "_aligned_malloc",
+                "_heapmin",
+                "free",
+                "_aligned_free"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-locale-l1-1-0.dll",
+              "functions": [
+                "setlocale",
+                "localeconv"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-convert-l1-1-0.dll",
+              "functions": [
+                "strtol",
+                "mbstowcs",
+                "wcstombs",
+                "strtoul",
+                "wcstol"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-math-l1-1-0.dll",
+              "functions": [
+                "tan",
+                "nextafter",
+                "atan2",
+                "acosh",
+                "exp",
+                "frexp",
+                "exp2",
+                "tanh",
+                "erfc",
+                "sqrt",
+                "cbrt",
+                "acos",
+                "erf",
+                "expm1",
+                "atanh",
+                "asin",
+                "ldexp",
+                "sinh",
+                "asinh",
+                "cos",
+                "sin",
+                "modf",
+                "atan",
+                "round",
+                "copysign",
+                "log1p",
+                "_dclass",
+                "_fdopen",
+                "ceil",
+                "floor",
+                "fabs",
+                "pow",
+                "log2",
+                "log10",
+                "log",
+                "fmod",
+                "fma",
+                "cosh",
+                "hypot"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-time-l1-1-0.dll",
+              "functions": [
+                "__timezone",
+                "strftime",
+                "_tzset",
+                "_localtime64_s",
+                "_gmtime64_s",
+                "clock",
+                "_time64",
+                "wcsftime",
+                "__daylight",
+                "_mktime64"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-process-l1-1-0.dll",
+              "functions": [
+                "_wexecv",
+                "_cwait",
+                "_wexecve",
+                "_wspawnve",
+                "_wspawnv"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-conio-l1-1-0.dll",
+              "functions": [
+                "_getch",
+                "_getche",
+                "_putwch",
+                "_getwche",
+                "_ungetch",
+                "_ungetwch",
+                "_putch",
+                "_getwch"
+              ]
+            },
+            {
+              "library": "api-ms-win-crt-filesystem-l1-1-0.dll",
+              "functions": [
+                "_wstat64i32",
+                "_umask"
+              ]
+            }
+          ],
+          "delay_imports": [],
+          "COFF_symbol_count": 0,
+          "PDB": [
+            "3FB16E441E7A40548CB886EBF783E4A41:D:\\a\\1\\b\\bin\\amd64\\python314.pdb"
+          ],
+          "interpretation": "Local CRT /GS initializer behavior positively identified; function name inferred, not recovered from symbols. Exact archive member/version not established."
+        }
+      ],
+      "candidate_text_matches_pinned_runw": "67bdc7f5eeccf01180cd5b3621be7d0265efa6a44742496a7a6c6f9076ef4b1f",
+      "runw_matches_pinned_wheel": true,
+      "pinned_wheel_sha256": "500bd58c7bf7e584a8435adccbd763a0b918d5c12b08d74ff50fd79b2915458b",
+      "Python_matches_installed": true,
+      "preserved_file_counts": {
+        "dist/AudioScribe": 1019,
+        "packaging/vendor/gui-ucrt-experiment-20261126": 1978,
+        "packaging/vendor/gui-eps-ucrt-candidate-20261126": 1022
+      },
+      "original_spec_and_release_manifest_unchanged": true,
+      "downloads": 0,
+      "binaries_executed": false,
+      "no_new_binary_or_symbol_files_acquired": true
+    },
+    "technical_result": "Local CRT startup/security-cookie initializer present in both binaries; Python has substantial dynamic VC/UCRT imports; PyInstaller static-CRT description applies to the matching pinned runw code. Exact archive members/runtime revision unproved.",
+    "legal_result": "Specific incorporated-code grant/producer agreement not mapped. Preserve Python original notice; custom agreement or acceptance screen is not established as necessary for a DLL-free arrangement.",
+    "primary_online_sources_consulted_without_saving_new_payloads": [
+      "https://github.com/python/cpython/blob/v3.14.5/PCbuild/pyproject.props",
+      "https://github.com/pyinstaller/pyinstaller/blob/v6.22.3/bootloader/wscript",
+      "https://pyinstaller.org/en/v6.22.3/bootloader-building.html#building-for-windows",
+      "https://learn.microsoft.com/en-us/cpp/c-runtime-library/crt-library-features?view=msvc-170",
+      "https://learn.microsoft.com/en-us/cpp/build/run-time-library-behavior?view=msvc-170",
+      "https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/security-init-cookie?view=msvc-170"
+    ],
+    "one_next_step": "Scoped authoritative licensing interpretation for the identified startup-code contributions in unchanged Python/PyInstaller output, rather than another broad collection or automatic agreement implementation.",
+    "records": [
+      {
+        "path": "packaging/vendor/app-incorporated-runtime-review-20261126/APP-ONLY-COMPLETION.md.before",
+        "bytes": 11210,
+        "sha256": "0f528312c785a35bd2dcf12e26f4f71fbf1455981dfa9ab0fd5d0e876a95fe86"
+      },
+      {
+        "path": "packaging/vendor/app-incorporated-runtime-review-20261126/app-owned-vc-runtime-terms.json.before",
+        "bytes": 8987,
+        "sha256": "66d7a44d885761d23e7634606499801337f6a2d93854cf1753a7e3c404702fed"
+      },
+      {
+        "path": "packaging/vendor/app-incorporated-runtime-review-20261126/APP-OWNED-VC-RUNTIME-TERMS.md.before",
+        "bytes": 13776,
+        "sha256": "72fc24769371f9ae401e9e5e14664ec30ed96e202340284b8e350b34c8e86404"
+      },
+      {
+        "path": "packaging/vendor/app-incorporated-runtime-review-20261126/binary-evidence.json",
+        "bytes": 26420,
+        "sha256": "fd9379e40d4987884de012263946fea04be457e76606d16cb61e65ae14ecb6a7"
+      },
+      {
+        "path": "packaging/vendor/app-incorporated-runtime-review-20261126/inspect.py",
+        "bytes": 6792,
+        "sha256": "1fcb18df9b4b9847612503de6e08062eabb0632a8bba4587ae72880fcd568113"
+      },
+      {
+        "path": "packaging/vendor/app-incorporated-runtime-review-20261126/preservation.json",
+        "bytes": 695285,
+        "sha256": "328dc2b81e5dd117af60a7297452cca58c17ed74c80f31893193e9492d2a182c"
+      }
+    ]
+  },
+  "official_guidance_review": {
+    "date": "2026-11-26",
+    "complete_at_requested_lookup_scope": true,
+    "precise_static_startup_Microsoft_grant_established": false,
+    "Python_permission": "PSF v2 section 2 plus historical/component terms; Windows CRT notice expressly supplies conditional downstream guidance",
+    "PyInstaller_permission": "6.22.3 COPYING Bootloader Exception, with dependency terms preserved by doc/license.rst",
+    "separate_VC_DLLs": "Prior conditional distribution route preserved; not automatically a static-library grant",
+    "recipient_conditions": "Preserve original licences/notices; Windows CRT notice explicitly passes protective-terms conditions for Microsoft code. Custom contract/acceptance mechanism not expressly prescribed or established as necessary.",
+    "unresolved_clause": "Which section 4(a) or other Microsoft grant covers the incorporated startup objects, and which section 4(b)-equivalent downstream conditions apply to unchanged outputs without VC DLLs?",
+    "clarification_authorities": [
+      "Microsoft licensing authority for Microsoft grant scope",
+      "PSF Windows release/licensing representatives for exact Python upstream terms",
+      "PyInstaller release maintainers for exact bootloader producer terms"
+    ],
+    "next_step": "Prepare one scoped clarification question for user review; send nothing without authorization.",
+    "new_binary_or_source_downloads": 0,
+    "overall_release_ready": false
+  },
+  "presentation_proposal": {
+    "manifest": {
+      "path": "packaging/drafts/notice-presentation-manifest.json",
+      "bytes": 13330,
+      "sha256": "fde3b8922b98f7d6fd64a9925ae4067a05d5b6c0469fecdd402f114559f2a27b"
+    },
+    "inactive": true,
+    "custom_draft_simplified": true,
+    "method": "Explicit local first-launch agreement to unchanged Python Windows Microsoft conditions; offline notice packet; no implementation",
+    "content_condition": "Original upstream notice plus acknowledgement must provide required protection under applicable grant; sufficiency not established merely by inclusion",
+    "next_action": "User review of concrete wording and presentation; only scoped grant/content interpretation if needed, no compiler/archive expansion",
+    "original_text": {
+      "path": "packaging/drafts/upstream/Python-3.14.5-Windows-CRT-NOTICE.txt",
+      "bytes": 1738,
+      "sha256": "3c71b3ae243121f6f227374cd1ef7c59ed07b1969b330d0e947f91a3a1b3fd73"
+    }
+  },
+  "adopted_project_decision": {
+    "wording_adopted": true,
+    "canonical_resource": "audioscribe/resources/component-terms/microsoft-components.txt",
+    "implementation_delivered": true,
+    "manual_visual_acceptance": "passed by user: wording, appearance, window behavior, scrolling, buttons, licence selector and full-document reading",
+    "legal_sufficiency_certified": false,
+    "overall_release_ready": false,
+    "record": "packaging/agreement-implementation.json",
+    "research_action_items": "historical, superseded by explicit user adoption; do not reopen"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "purpose": "Final app-only RELEASE CANDIDATE for owner review; not published or approved",
+  "release_candidate": "20261203-rc1",
+  "zip": "C:\\Users\\lasha\\Projects\\audioscribe\\dist\\release-candidates\\20261203-rc1\\AudioScribe-windows-x64-app-only-20261203-rc1.zip",
+  "bytes": 12710856,
+  "sha256": "84c4723bdb60f70e658d5df31606c27a32cfd4d2d909f59707fd61cbf5ee3a2a",
+  "program": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\release-candidate-20261203-rc1\\output\\AudioScribe",
+  "extracted": "C:\\Users\\lasha\\Projects\\audioscribe\\dist\\release-candidates\\20261203-rc1\\verification\\extracted\\AudioScribe",
+  "files": 1027,
+  "unpacked_bytes": 28404716,
+  "executable_sha256": "29de93d64a53de467153de3e627acac77c379354b3a10c85b05dbbaa3762fe2e",
+  "inventory_sha256": "0402fccf8f6bc51f5d3d49e57f920b60a53279c202f86738ab527bda97cf7002",
+  "documents": {
+    "LICENSE": "00baa113a0c889580b325e967d26e215901d1b8fae7cb72232148019230c2678",
+    "README.txt": "0b8871265d29800aac4125f81f1a0380740bbfed99f99556821d4dda3c7dca35",
+    "TOOL-SETUP.md": "6119e0ab80c32f297a91e300af7751e9be7a3cf538af55785d37503569ed320d",
+    "tools/README.txt": "7da761fa83a754b84f8e9fbd435fd4d46a5b23c6fc4c81a3759b9b19e19b32d5"
+  },
+  "all_required_inventory_hashes_and_embedded_layout": "passed",
+  "guide_byte_identity_and_README_txt_placement": "passed",
+  "private_data_tools_sources_UCRT_EPS_exclusions": "passed via exact allowlists and policy",
+  "zip_CRC_safe_members_and_all_extracted_file_hashes": "passed",
+  "same_python_modules_executable_code_constants": 167,
+  "changes_from_private_extraction": [
+    "AudioScribe.exe",
+    "README.txt",
+    "TOOL-SETUP.md",
+    "_internal/base_library.zip",
+    "tools/README.txt"
+  ],
+  "runtime_and_other_resources": "byte-identical to prior private extraction",
+  "protected_files_hash_checked": 4118,
+  "real_settings_acceptance": "unchanged",
+  "functional_results": "carried forward per release-verification-20261203.json; no new manual pass",
+  "new_functional_tests_or_live_downloads": false,
+  "font_measurement": "deferred, not measured",
+  "public_gate": "Public app-only release blocked: distribution_review",
+  "remaining_blocker": "Owner final release review/approval",
+  "published": false,
+  "additional_runtime_comparison": {
+    "bootloader_prefix_changes": "PE file/debug timestamps and checksum only",
+    "prefix_differing_byte_offsets": [
+      264,
+      265,
+      266,
+      344,
+      345,
+      273076,
+      273077,
+      273078
+    ],
+    "allowed_timestamp_checksum_field_offsets": [
+      264,
+      344,
+      273076
+    ],
+    "non_PYZ_CArchive_members_unchanged_or_semantic_equal": 9,
+    "base_library_members_byte_identical_or_semantic_equal": 155,
+    "application_code_or_runtime_change": false,
+    "scope": "Read-only archive/code inspection, not executing code or functional tests"
+  },
+  "focused_packaging_checks": {
+    "passed": 22,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "reason": "Guide placement and inventory approval records changed; no functional tests rerun"
+  },
+  "evidence_sha256": "3541a9f483fc165642cb80d1510100f1df135e9d0325df8e2a3d8fa97775f8d1"
+}

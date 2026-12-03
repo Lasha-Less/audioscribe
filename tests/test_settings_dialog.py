@@ -65,6 +65,19 @@ class RealSettingsDialogTests(unittest.TestCase):
         self.roots.append(root)
         return AudioScribeWindow(root)
 
+    def test_text_menus_are_wired_to_main_and_settings_fields_only(self):
+        """Real widgets share the menu helper without replacing the browser selector."""
+        app = self.application()
+        self.assertFalse(app.urls._text_context_menu.read_only)
+        self.assertTrue(app.results._text_context_menu.read_only)
+        dialog = SettingsWindow(app)
+        for entry in (dialog.folder_entry, dialog.cookies_file_entry):
+            self.assertFalse(entry._text_context_menu.read_only)
+            self.assertEqual(entry._text_context_menu.actions, ("Cut", "Copy", "Paste", "Select all"))
+        selector = next(w for w in self.widgets(dialog.window) if isinstance(w, ttk.Combobox))
+        self.assertFalse(hasattr(selector, "_text_context_menu"))
+        dialog.cancel()
+
     def widgets(self, parent):
         """Enumerate the constructed widget tree in visible-layout construction order."""
         result = []

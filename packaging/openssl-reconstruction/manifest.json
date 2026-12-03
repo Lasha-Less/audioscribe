@@ -1,0 +1,107 @@
+{
+  "component": "OpenSSL 3.5.9 x64 preparation reconstruction",
+  "recovered_producing_recipe": false,
+  "historical_project": {
+    "commit": "d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58",
+    "url": "https://raw.githubusercontent.com/python/cpython/d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58/PCbuild/openssl.vcxproj",
+    "sha256": "169b7d2129e26dbbffe5b9b3cc05885e6ba9e78d9d85d5fce0de17001e7e9153"
+  },
+  "input_archives": [
+    {
+      "source": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+      "path": "Python-3.14.10.tar.xz",
+      "bytes": 24240392,
+      "sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+      "publisher_hash_checked": false,
+      "local_path": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz"
+    },
+    {
+      "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/openssl-3.5.9",
+      "path": "yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+      "bytes": 53469014,
+      "sha256": "d6cf0d9a651f25fe506f6b3dc133a80b9b79a0bc565f570dcf8fdbd597551485",
+      "publisher_hash_checked": false,
+      "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-openssl-3.5.9.tar.gz"
+    }
+  ],
+  "correction": "Only the source licence-copy item changes from LICENSE to LICENSE.txt; all other bytes preserved",
+  "configuration": {
+    "platform": "x64",
+    "configuration": "Release",
+    "target": "VC-WIN64A-masm",
+    "options": [
+      "no-asm",
+      "no-uplink"
+    ],
+    "build_directory": "<openssl source>/tmp64dll",
+    "staging_directory": "<Python externals>/openssl-bin-3.5.9/amd64"
+  },
+  "expected_outputs": [
+    "libcrypto-3.dll",
+    "libssl-3.dll",
+    "libcrypto.lib",
+    "libssl.lib",
+    "include/openssl/ssl.h",
+    "include/openssl/crypto.h",
+    "include/openssl/opensslv.h",
+    "include/openssl/configuration.h",
+    "LICENSE.txt"
+  ],
+  "optional_outputs": [
+    "libcrypto-*.pdb",
+    "libssl-*.pdb"
+  ],
+  "unknown_producer_details": [
+    "Actual invoked script/command and property overrides",
+    "Actual compiler, SDK, MSBuild and Perl versions",
+    "Producer licence-copy workaround and optional signing",
+    "Unrecorded local changes and exact original environment"
+  ],
+  "executed": {
+    "configuration": false,
+    "compilation": false,
+    "output_layout_validation": false
+  },
+  "original_licence": {
+    "path": "LICENSE.python.txt",
+    "archive_member": "Python-3.14.10/LICENSE",
+    "scope": "Upstream Python source licence for the copied historical project; not an AudioScribe application licence"
+  },
+  "files": [
+    {
+      "path": "original/openssl.vcxproj",
+      "bytes": 4493,
+      "sha256": "169b7d2129e26dbbffe5b9b3cc05885e6ba9e78d9d85d5fce0de17001e7e9153"
+    },
+    {
+      "path": "reconstructed/openssl.vcxproj",
+      "bytes": 4497,
+      "sha256": "a8b8414d9a5836f0d40af7073af97307fd188c583b554faf8dc8c8f52af3ae0b"
+    },
+    {
+      "path": "license-copy.patch",
+      "bytes": 502,
+      "sha256": "3e5d0432c73269b4e036dbeaa945275147b7956039db4c734e2b31cab2cd5365"
+    },
+    {
+      "path": "LICENSE.python.txt",
+      "bytes": 13804,
+      "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231"
+    },
+    {
+      "path": "reconstruct.py",
+      "bytes": 2316,
+      "sha256": "a5f65c580c0197762811b8142eaf9167f3fbea43fd540f9594152295eb73526f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8324,
+      "sha256": "cb3c8719da48271de4eb962b08feac04bf084918e32388198c5a0be6855fe67a"
+    },
+    {
+      "path": "CHANGES.txt",
+      "bytes": 855,
+      "sha256": "8dcaeb77121d9acf7107936cf4bf6ca5f0b8057987358b0c2b11c32917543e8c"
+    }
+  ]
+}

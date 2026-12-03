@@ -10,10 +10,11 @@ from tkinter import filedialog, font as tkfont, ttk
 from audioscribe.fonts import register_private_fonts
 
 from audioscribe.gui_controls import (
-    MediaSelector, Tooltip, desktop_work_area, gear_image, native_frame_size, tint_title_bar,
+    MediaSelector, TextContextMenu, Tooltip, desktop_work_area, gear_image, native_frame_size, tint_title_bar,
 )
 
 from audioscribe.core.ingest import ingest
+from audioscribe.core.tools import preflight_tools
 from audioscribe.core.config import (
     BROWSERS, load_saved_settings, resolve_cookie_settings, save_settings,
     validate_cookie_settings,
@@ -260,6 +261,8 @@ class AudioScribeWindow:
             highlightbackground=SHADES["border"],
             highlightcolor=COLORS["accent"], padx=8, pady=6,
         )
+        TextContextMenu(text, read_only=state == tk.DISABLED, font=self.body_font,
+                        colors=COLORS, background=SHADES["input"])
         scrollbar = ttk.Scrollbar(frame, orient=tk.VERTICAL, command=text.yview)
         text.configure(yscrollcommand=scrollbar.set)
         text.grid(row=0, column=0, sticky="nsew")
@@ -607,7 +610,12 @@ class AudioScribeWindow:
         self.messages.put(("progress", dict(event)))
 
     def run_download(self, options):
+        """Preflight packaged tools on the worker before ingest can create a download job."""
         try:
+            failure = preflight_tools()
+            if failure is not None:
+                self.messages.put(("tool_setup", failure))
+                return
             result = ingest(**options, on_event=self.queue_progress)
         except Exception as exc:
             self.messages.put(("error", str(exc)))
@@ -628,7 +636,13 @@ class AudioScribeWindow:
             self.settings_button.configure(state=tk.NORMAL)
             self.media_selector.set_enabled(True)
             self.download_button.configure(state=tk.NORMAL, text="Download")
-            if kind == "error":
+            if kind == "tool_setup":
+                self.status.set("Tool setup required")
+                self.progress_detail.set("No download started. See Results for setup instructions.")
+                self.completed_count.set("No items started")
+                self.show_results(payload.message)
+                self._show_notice("Tool setup required", payload.summary + "\n\nSee Results for setup steps.")
+            elif kind == "error":
                 self.status.set("Failed")
                 self.progress_detail.set("Download stopped. See the error below.")
                 self.show_results(f"Download failed:\n{payload}")
@@ -764,7 +778,9 @@ class SettingsWindow:
         folder = ttk.Frame(frame)
         folder.grid(row=2, column=0, sticky="ew")
         folder.columnconfigure(0, weight=1)
-        ttk.Entry(folder, textvariable=self.output_dir, width=1, font=self.owner.path_font).grid(
+        self.folder_entry = ttk.Entry(folder, textvariable=self.output_dir, width=1, font=self.owner.path_font)
+        TextContextMenu(self.folder_entry, font=self.owner.body_font, colors=COLORS, background=SHADES["input"])
+        self.folder_entry.grid(
             row=0, column=0, sticky="ew")
         ttk.Button(folder, text="Browse…", style="Browse.TButton", width=0,
                    command=self.choose_folder).grid(row=0, column=1, padx=(8, 0), sticky="ns")
@@ -791,7 +807,9 @@ class SettingsWindow:
         self.file_controls = ttk.Frame(frame)
         self.file_controls.grid(row=7, column=0, sticky="ew")
         self.file_controls.columnconfigure(0, weight=1)
-        ttk.Entry(self.file_controls, textvariable=self.cookies_file, width=1, font=self.owner.path_font).grid(
+        self.cookies_file_entry = ttk.Entry(self.file_controls, textvariable=self.cookies_file, width=1, font=self.owner.path_font)
+        TextContextMenu(self.cookies_file_entry, font=self.owner.body_font, colors=COLORS, background=SHADES["input"])
+        self.cookies_file_entry.grid(
             row=0, column=0, sticky="ew")
         ttk.Button(self.file_controls, text="Browse…", style="Browse.TButton", width=0,
                    command=self.choose_cookies_file).grid(

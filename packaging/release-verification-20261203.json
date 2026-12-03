@@ -1,0 +1,109 @@
+{
+  "scope": "Final Windows app-only release candidate; technical preparation, not publication approval",
+  "recorded_date": "2026-12-03",
+  "android_client_decision": {
+    "status": "complete",
+    "decision": "Retain the current yt-dlp configuration, including Android-client override, unchanged for this release. User explicitly instructed that no further release decision is required.",
+    "application_code_changed": false,
+    "jobs_source": {
+      "path": "audioscribe/core/jobs.py",
+      "sha256": "4598621da6bd46304baa27b8d8d0f52ba5ba154da7199ac92f9ea3ff881d72ab"
+    }
+  },
+  "independent_runtime": {
+    "status": "reviewed under user-accepted scope",
+    "source": "User-reported separate Windows 11 laptop: Python never installed; startup and appearance satisfactory. No screenshots/logs supplied; not described as pristine.",
+    "private_font_measurement": "deferred, not measured, non-blocking by user decision; no investigation"
+  },
+  "functional_evidence": [
+    {
+      "source": "SL09 user manual report",
+      "passed": [
+        "single audio",
+        "single video",
+        "playlist progress and processed counts",
+        "mixed valid/invalid URLs with partial-success results",
+        "Settings disabled during download and restored afterward"
+      ],
+      "carry_forward": "Unchanged progress/result/control paths; not a new final-candidate manual pass"
+    },
+    {
+      "source": "Independent private-ZIP user report",
+      "passed": [
+        "agreement acceptance and persistence",
+        "missing-tool guidance",
+        "single audio",
+        "single video",
+        "audio playlist",
+        "video playlist",
+        "output playback"
+      ],
+      "limits": "Cookie mode, URLs, playlist counts, PATH and other development tools unspecified"
+    },
+    {
+      "source": "Later user private-ZIP candidate reports",
+      "passed": [
+        "fresh extraction and right-click Copy/Paste menu",
+        "remembered/session-only folder persistence",
+        "folder handover: settings restored, external files preserved, both copies intact",
+        "actual tool/media handling with spaces/non-ASCII program and output paths"
+      ],
+      "limits": "No extra unreported operations or measurements inferred"
+    }
+  ],
+  "automated_evidence": [
+    {
+      "path": "packaging/vendor/text-menus-evidence-20261127/full-suite.log",
+      "sha256": "82b55b90f6c341cddff18623aad601e14b1b7286c58058a87f3ffae7c1b5dbea"
+    },
+    {
+      "path": "packaging/vendor/text-menus-evidence-20261127/verification.json",
+      "sha256": "08b426c4ed48b5796e4a3abab883c8dd6b801c75b28c80410a90d25b2d100063"
+    }
+  ],
+  "recorded_tests": {
+    "full_suite": 208,
+    "latest_guide_packaging_checks": 22,
+    "rerun_for_this_record": false
+  },
+  "carry_forward_basis": "Prior review confirmed unchanged handlers and matching current-source/private-ZIP executable code. Final candidate semantic equality and runtime/resource identities must be checked in candidate verification. No functional matrix is required for unchanged behavior.",
+  "private_zip": {
+    "path": "dist/private-tests/20261127/AudioScribe-windows-x64-private-test-20261127.zip",
+    "sha256": "6c63f9775c861a9e6b506b349e58e2d531d005a638a63d8de509f962e3bd3247"
+  },
+  "release_approval": "pending owner review of final artifact; no publication authorization",
+  "warning": "Repeated Windows security warning unidentified; investigation deferred by user choice; no diagnosis or fix claimed",
+  "final_candidate": {
+    "zip": "C:\\Users\\lasha\\Projects\\audioscribe\\dist\\release-candidates\\20261203-rc1\\AudioScribe-windows-x64-app-only-20261203-rc1.zip",
+    "bytes": 12710856,
+    "sha256": "84c4723bdb60f70e658d5df31606c27a32cfd4d2d909f59707fd61cbf5ee3a2a",
+    "files": 1027,
+    "unpacked_bytes": 28404716,
+    "same_executable_Python_modules": 167,
+    "runtime_comparison": {
+      "bootloader_prefix_changes": "PE file/debug timestamps and checksum only",
+      "prefix_differing_byte_offsets": [
+        264,
+        265,
+        266,
+        344,
+        345,
+        273076,
+        273077,
+        273078
+      ],
+      "allowed_timestamp_checksum_field_offsets": [
+        264,
+        344,
+        273076
+      ],
+      "non_PYZ_CArchive_members_unchanged_or_semantic_equal": 9,
+      "base_library_members_byte_identical_or_semantic_equal": 155,
+      "application_code_or_runtime_change": false,
+      "scope": "Read-only archive/code inspection, not executing code or functional tests"
+    },
+    "functional_carry_forward_conditions": "satisfied by semantic equality, unchanged native/runtime resources and previously recorded results; no new manual result claimed",
+    "guides": "Approved README.txt, TOOL-SETUP.md and tools/README.txt verified byte-identical to current source; LICENSE and original notices verified",
+    "artifact_verification_record": "dist/release-candidates/20261203-rc1/RELEASE-CANDIDATE.json"
+  }
+}

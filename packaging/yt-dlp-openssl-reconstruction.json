@@ -1,0 +1,184 @@
+{
+  "review_date": "2026-11-26",
+  "Y3_complete": true,
+  "completion_scope": "Bounded native source/build-instruction mapping with explicitly labelled, statically checked OpenSSL reconstruction",
+  "recovered_original_recipe": false,
+  "configuration_or_compilation_executed": false,
+  "resources": [
+    {
+      "path": "packaging/openssl-reconstruction/original/openssl.vcxproj",
+      "bytes": 4493,
+      "sha256": "169b7d2129e26dbbffe5b9b3cc05885e6ba9e78d9d85d5fce0de17001e7e9153"
+    },
+    {
+      "path": "packaging/openssl-reconstruction/reconstructed/openssl.vcxproj",
+      "bytes": 4497,
+      "sha256": "a8b8414d9a5836f0d40af7073af97307fd188c583b554faf8dc8c8f52af3ae0b"
+    },
+    {
+      "path": "packaging/openssl-reconstruction/license-copy.patch",
+      "bytes": 502,
+      "sha256": "3e5d0432c73269b4e036dbeaa945275147b7956039db4c734e2b31cab2cd5365"
+    },
+    {
+      "path": "packaging/openssl-reconstruction/LICENSE.python.txt",
+      "bytes": 13804,
+      "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231"
+    },
+    {
+      "path": "packaging/openssl-reconstruction/reconstruct.py",
+      "bytes": 2316,
+      "sha256": "a5f65c580c0197762811b8142eaf9167f3fbea43fd540f9594152295eb73526f"
+    },
+    {
+      "path": "packaging/openssl-reconstruction/README.md",
+      "bytes": 8324,
+      "sha256": "cb3c8719da48271de4eb962b08feac04bf084918e32388198c5a0be6855fe67a"
+    },
+    {
+      "path": "packaging/openssl-reconstruction/CHANGES.txt",
+      "bytes": 855,
+      "sha256": "8dcaeb77121d9acf7107936cf4bf6ca5f0b8057987358b0c2b11c32917543e8c"
+    },
+    {
+      "path": "packaging/openssl-reconstruction/manifest.json",
+      "bytes": 3796,
+      "sha256": "a0571b013a177e0a6fbd82d572e78213fd2a46819bcce49f2a409c865c0d5448"
+    }
+  ],
+  "static_checks": {
+    "path": "packaging/vendor/redistribution/yt-openssl-reconstruction-20261126/static-checks.json",
+    "bytes": 568,
+    "sha256": "7b8eb205830f97cc3a0f322e0d06a7b81ef44f2f0be9b8337b70aa9c9a81824a"
+  },
+  "check_results": {
+    "single_xml_item_and_no_other_byte_changes": true,
+    "historical_x64_settings_preserved": {
+      "ConfigurationType": "Makefile",
+      "Bitness": "64",
+      "ArchName": "amd64",
+      "OpenSSLPlatform": "VC-WIN64A-masm",
+      "SupportSigning": "true"
+    },
+    "source_naming_options_templates_and_staging_checked": true,
+    "pinned_archives_rehashed": 2,
+    "unexpected_baselines_rejected": 2,
+    "patch_check_returncode": 0,
+    "independent_cwd_output_matches": true,
+    "existing_output_refused": true,
+    "configure_compilation_or_msbuild_executed": false
+  },
+  "packaging_regression_tests": {
+    "command": ".venv/Scripts/python.exe -B -m unittest discover -s tests -p test_packaging.py -v",
+    "tests": 27,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "scope": "Existing fixture-based packaging tests; no actual application build or release assembly"
+  },
+  "historical_baseline": {
+    "commit": "d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58",
+    "url": "https://raw.githubusercontent.com/python/cpython/d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58/PCbuild/openssl.vcxproj",
+    "sha256": "169b7d2129e26dbbffe5b9b3cc05885e6ba9e78d9d85d5fce0de17001e7e9153"
+  },
+  "pinned_input_archives": [
+    {
+      "source": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+      "path": "Python-3.14.10.tar.xz",
+      "bytes": 24240392,
+      "sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+      "publisher_hash_checked": false,
+      "local_path": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz"
+    },
+    {
+      "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/openssl-3.5.9",
+      "path": "yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+      "bytes": 53469014,
+      "sha256": "d6cf0d9a651f25fe506f6b3dc133a80b9b79a0bc565f570dcf8fdbd597551485",
+      "publisher_hash_checked": false,
+      "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-openssl-3.5.9.tar.gz"
+    }
+  ],
+  "steps": [
+    {
+      "step": "Prepopulate a disposable full Python/OpenSSL source layout",
+      "evidence": "Pinned archives, Python 3.14.10 PCbuild/python.props/get_externals; no auto-fetch wrapper"
+    },
+    {
+      "step": "Retain original project and create one-item licence-copy derivative",
+      "evidence": "Historical d260631 project hash, manifest, byte-exact transformation and explicit diff"
+    },
+    {
+      "step": "Select x64/Release VC-WIN64A-masm no-asm no-uplink and nmake",
+      "evidence": "Historical project XML plus held 3.5.9 target and Configure option support; unexecuted"
+    },
+    {
+      "step": "Build under tmp64dll; stage DLL/import/source+generated headers to openssl-bin-3.5.9/amd64",
+      "evidence": "Historical IntDir/OutDir/_CopyToOutput, Python openssl.props, header templates and root build.info GENERATE declarations"
+    },
+    {
+      "step": "Check matching output set before any downstream execution validation",
+      "evidence": "Declared expected output contract; no generated output or runtime result claimed"
+    }
+  ],
+  "expected_output_contract": [
+    "libcrypto-3.dll",
+    "libssl-3.dll",
+    "libcrypto.lib",
+    "libssl.lib",
+    "include/openssl/ssl.h",
+    "include/openssl/crypto.h",
+    "include/openssl/opensslv.h",
+    "include/openssl/configuration.h",
+    "LICENSE.txt"
+  ],
+  "correction": "Only the source licence-copy item changes from LICENSE to LICENSE.txt; all other bytes preserved",
+  "unknown_producer_details": [
+    "Actual invoked script/command and property overrides",
+    "Actual compiler, SDK, MSBuild and Perl versions",
+    "Producer licence-copy workaround and optional signing",
+    "Unrecorded local changes and exact original environment"
+  ],
+  "requirements_assessment": {
+    "decision": "Adequate for scoped Y3 mapping/instruction preparation; not a certification of overall corresponding-source completeness",
+    "primary_text": {
+      "path": "packaging/vendor/redistribution/audit-20261120/GPL-3.0.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "basis": "GPLv3 section 1 requires needed source/build/install/run/modify scripts, section 6 governs delivery; neither expressly requires original private invocation recovery, original general-purpose toolchain SDK delivery or byte-identical rebuilding",
+    "project_checks_met": "Original/source pins, reproducible derivative and explicit change record, static command/naming/header/staging mapping and generator checks",
+    "execution_necessary_for_this_scope": false,
+    "stronger_goals_not_claimed": [
+      "Successful native build",
+      "Validated compiled output layout",
+      "Recovered producer environment",
+      "Byte-identical binary reproduction"
+    ],
+    "final_review_retained": "Y7 must include and assess the complete mapped inputs and labelled reconstruction; no reviewed-role/presence/hash gate is bypassed"
+  },
+  "current_execution_download_requirement_bytes": 0,
+  "optional_future_execution": {
+    "scope": "OpenSSL-only x64 configure/nmake and output/import/header-layout check, without app or full Python build",
+    "tools": [
+      "MSVC/MSBuild/NMake and Windows SDK",
+      "Native Windows Perl; no NASM for no-asm"
+    ],
+    "installed_tool_probe": "No matching PATH tools or standard vswhere result found; not a complete machine inventory",
+    "download_and_disk_sizes": "No installation proposed. If optional execution is commissioned, select exact official components and obtain their real size manifest before installing; no fabricated estimate."
+  },
+  "findings": {
+    "path": "packaging/openssl-reconstruction/README.md",
+    "bytes": 8324,
+    "sha256": "cb3c8719da48271de4eb962b08feac04bf084918e32388198c5a0be6855fe67a"
+  },
+  "remaining_Y3_requirements": [],
+  "remaining_separate_work": [
+    "Y4 runtime conditions/System Libraries",
+    "Y5 notices",
+    "Y6 bootloader review",
+    "Y7 final source handoff/review",
+    "Independent Windows release verification"
+  ],
+  "inventory_manifest_sha256_unchanged": "fd524f524d9e543647babfa98b497d7d509d4fcd790ebccad7fdfd75797495f1"
+}

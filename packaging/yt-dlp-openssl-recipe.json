@@ -1,0 +1,307 @@
+{
+  "review_date": "2026-11-26",
+  "scope": "Y3 exact OpenSSL 3.5.9 historical recipe investigation only",
+  "producing_commit": "ddb46a415b4995440723183e644f8d2c346567a2",
+  "exact_producing_recipe_proven": false,
+  "Y3_complete": true,
+  "provenance_query_results": {
+    "check_runs": 0,
+    "statuses": 0,
+    "same_commit_actions_runs": 0,
+    "associated_pull_requests": 0
+  },
+  "access": {
+    "sign_in_block_observed": false,
+    "all_queried_metadata_http_200": true,
+    "identifiable_log_run_or_filename": null
+  },
+  "responses": [
+    {
+      "url": "https://api.github.com/repos/python/cpython-bin-deps/commits/ddb46a415b4995440723183e644f8d2c346567a2/check-runs?per_page=100",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/check-runs.json",
+      "status": 200,
+      "bytes": 33,
+      "sha256": "e83cfac35507982a40cfeb776ce85aa0367e7646f81fe857df4a6c841ea8a170"
+    },
+    {
+      "url": "https://api.github.com/repos/python/cpython-bin-deps/commits/ddb46a415b4995440723183e644f8d2c346567a2/status",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/combined-status.json",
+      "status": 200,
+      "bytes": 4699,
+      "sha256": "31997a8227a0095056412e1419ba273c33815fdf87a28571a602521408c01026"
+    },
+    {
+      "url": "https://api.github.com/repos/python/cpython-bin-deps/actions/runs?head_sha=ddb46a415b4995440723183e644f8d2c346567a2&per_page=100",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/same-sha-runs.json",
+      "status": 200,
+      "bytes": 36,
+      "sha256": "a2790a384d7d281e7395679000c35d27768d89dbd7052f725b8f4688beb59915"
+    },
+    {
+      "url": "https://api.github.com/repos/python/cpython-bin-deps/commits/ddb46a415b4995440723183e644f8d2c346567a2/pulls?per_page=100",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/associated-pulls.json",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.github.com/repos/python/cpython/commits?path=PCbuild/prepare_ssl.bat&until=2026-09-29T15:36:49Z&per_page=1",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/prepare_ssl.bat-history.json",
+      "status": 200,
+      "bytes": 3237,
+      "sha256": "7ebc5e2032bbe60f6853d7c6764408ee7879f9723905d75067e05722c2c1b927"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/python/cpython/fb7e7505ed1337bf40fa7b8b68317d1e86675a86/PCbuild/prepare_ssl.bat",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/prepare_ssl.bat-fb7e7505ed1337bf40fa7b8b68317d1e86675a86",
+      "status": 200,
+      "bytes": 2115,
+      "sha256": "5c06b7c7e961e32e466f300d80f902f7fa73f205662caa46d833f6c3c00ba9c3"
+    },
+    {
+      "url": "https://api.github.com/repos/python/cpython/commits?path=PCbuild/openssl.vcxproj&until=2026-09-29T15:36:49Z&per_page=1",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/openssl.vcxproj-history.json",
+      "status": 200,
+      "bytes": 4765,
+      "sha256": "47f0e2175083c440d13c98b5bc3820d2c84cc72065a983019f60e2c258c67f32"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/python/cpython/d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58/PCbuild/openssl.vcxproj",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/openssl.vcxproj-d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58",
+      "status": 200,
+      "bytes": 4493,
+      "sha256": "169b7d2129e26dbbffe5b9b3cc05885e6ba9e78d9d85d5fce0de17001e7e9153"
+    },
+    {
+      "url": "https://api.github.com/repos/python/cpython/commits?path=PCbuild/prepare_ssl.py&until=2026-09-29T15:36:49Z&per_page=1",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/prepare_ssl.py-history.json",
+      "status": 200,
+      "bytes": 4333,
+      "sha256": "c7074b1af8bf110d24e7d078e916c99cd376f1f69eb155ba706d7bd681c88fd5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/python/cpython/2904ec2273762df58645a8e245b2281884855b8c/PCbuild/prepare_ssl.py",
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/prepare_ssl.py-2904ec2273762df58645a8e245b2281884855b8c",
+      "status": 200,
+      "bytes": 6951,
+      "sha256": "559789f4e722a25b00cc4d2239806da8a7f17a0788a5de6a36533cad56dfde33"
+    }
+  ],
+  "response_download_bytes": 30664,
+  "historical_files": [
+    {
+      "path": "PCbuild/prepare_ssl.bat",
+      "historical_commit": "fb7e7505ed1337bf40fa7b8b68317d1e86675a86",
+      "historical_commit_date": "2019-05-15T22:38:55Z",
+      "historical_commit_message": "bpo-35926: Add support for OpenSSL 1.1.1b on Windows (GH-11779)",
+      "raw_url": "https://raw.githubusercontent.com/python/cpython/fb7e7505ed1337bf40fa7b8b68317d1e86675a86/PCbuild/prepare_ssl.bat",
+      "local_path": "prepare_ssl.bat-fb7e7505ed1337bf40fa7b8b68317d1e86675a86",
+      "http_status": 200,
+      "sha256": "5c06b7c7e961e32e466f300d80f902f7fa73f205662caa46d833f6c3c00ba9c3",
+      "held_file": {
+        "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/Python-3.14.10/PCbuild/prepare_ssl.bat",
+        "bytes": 2173,
+        "sha256": "bc033317ee210d8e9c4fe60fcbf41fe20dbe601c229a68eb431af545edfbce32"
+      },
+      "historical_file": {
+        "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/prepare_ssl.bat-fb7e7505ed1337bf40fa7b8b68317d1e86675a86",
+        "bytes": 2115,
+        "sha256": "5c06b7c7e961e32e466f300d80f902f7fa73f205662caa46d833f6c3c00ba9c3"
+      },
+      "equal_after_only_BOM_line_ending_normalization": true
+    },
+    {
+      "path": "PCbuild/openssl.vcxproj",
+      "historical_commit": "d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58",
+      "historical_commit_date": "2025-03-28T15:07:57Z",
+      "historical_commit_message": "gh-131423: Update to OpenSSL 3.0.16. (GH-131839)\n\nThe bin tag is 3.0.16.1 because we rebuilt without uplink support to fix gh-131804.\nThis PR also prevents making calls that are now unsafe without uplink, and updates\nthe tests to property interpret these failures as unsupported.",
+      "raw_url": "https://raw.githubusercontent.com/python/cpython/d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58/PCbuild/openssl.vcxproj",
+      "local_path": "openssl.vcxproj-d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58",
+      "http_status": 200,
+      "sha256": "169b7d2129e26dbbffe5b9b3cc05885e6ba9e78d9d85d5fce0de17001e7e9153",
+      "held_file": {
+        "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/Python-3.14.10/PCbuild/openssl.vcxproj",
+        "bytes": 4607,
+        "sha256": "704e76f4b00900ab40123a00d3f329c5bbdaaf20bd27817324cd0d10d7eef9de"
+      },
+      "historical_file": {
+        "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/openssl.vcxproj-d260631be063d97f1a6d1c8f9fa2ce9b0e4f8a58",
+        "bytes": 4493,
+        "sha256": "169b7d2129e26dbbffe5b9b3cc05885e6ba9e78d9d85d5fce0de17001e7e9153"
+      },
+      "equal_after_only_BOM_line_ending_normalization": true
+    },
+    {
+      "path": "PCbuild/prepare_ssl.py",
+      "historical_commit": "2904ec2273762df58645a8e245b2281884855b8c",
+      "historical_commit_date": "2025-03-05T17:08:30Z",
+      "historical_commit_message": "gh-130878: Add extra check to prepare_ssl.py (GH-130879)",
+      "raw_url": "https://raw.githubusercontent.com/python/cpython/2904ec2273762df58645a8e245b2281884855b8c/PCbuild/prepare_ssl.py",
+      "local_path": "prepare_ssl.py-2904ec2273762df58645a8e245b2281884855b8c",
+      "http_status": 200,
+      "sha256": "559789f4e722a25b00cc4d2239806da8a7f17a0788a5de6a36533cad56dfde33",
+      "held_file": {
+        "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/Python-3.14.10/PCbuild/prepare_ssl.py",
+        "bytes": 6951,
+        "sha256": "559789f4e722a25b00cc4d2239806da8a7f17a0788a5de6a36533cad56dfde33"
+      },
+      "historical_file": {
+        "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/prepare_ssl.py-2904ec2273762df58645a8e245b2281884855b8c",
+        "bytes": 6951,
+        "sha256": "559789f4e722a25b00cc4d2239806da8a7f17a0788a5de6a36533cad56dfde33"
+      },
+      "equal_after_only_BOM_line_ending_normalization": true
+    }
+  ],
+  "original_source_documents": [
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/Python-3.14.10/PCbuild/prepare_ssl.bat",
+      "bytes": 2173,
+      "sha256": "bc033317ee210d8e9c4fe60fcbf41fe20dbe601c229a68eb431af545edfbce32",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/prepare_ssl.bat"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/Python-3.14.10/PCbuild/openssl.vcxproj",
+      "bytes": 4607,
+      "sha256": "704e76f4b00900ab40123a00d3f329c5bbdaaf20bd27817324cd0d10d7eef9de",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/openssl.vcxproj"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/Python-3.14.10/PCbuild/prepare_ssl.py",
+      "bytes": 6951,
+      "sha256": "559789f4e722a25b00cc4d2239806da8a7f17a0788a5de6a36533cad56dfde33",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/prepare_ssl.py"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/Python-3.14.10/PCbuild/openssl.props",
+      "bytes": 1744,
+      "sha256": "02c2037ca9a4e89fa2ccfb557f51b4a71672bbbacd2bbd3851026f2e7f8dea0e",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/openssl.props"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/Python-3.14.10/PCbuild/python.props",
+      "bytes": 19096,
+      "sha256": "5dd7777e5db0b696c3305ca01ea48f952792fd185eb843aa295fe2a43bd0c658",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/python.props"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/cpython-source-deps-openssl-3.5.9/Configurations/50-masm.conf",
+      "bytes": 907,
+      "sha256": "4dbc497901e2ca523531b3c2bed6781962a68646058c3e401e542060d846ff9e",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+      "member": "cpython-source-deps-openssl-3.5.9/Configurations/50-masm.conf"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/cpython-source-deps-openssl-3.5.9/Configurations/10-main.conf",
+      "bytes": 93322,
+      "sha256": "25d1cb4bfe4f4f7354f35df3640eeebd5d72df35600485a4428e5f8de5f43d36",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+      "member": "cpython-source-deps-openssl-3.5.9/Configurations/10-main.conf"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/cpython-source-deps-openssl-3.5.9/Configurations/platform/Windows.pm",
+      "bytes": 1979,
+      "sha256": "00034cc5580883e601549eacd08ab8a21a700856a451a585c5fa182d0246c23a",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+      "member": "cpython-source-deps-openssl-3.5.9/Configurations/platform/Windows.pm"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/cpython-source-deps-openssl-3.5.9/Configurations/platform/BASE.pm",
+      "bytes": 3753,
+      "sha256": "ab8d97b27a3f82817d437f532330f18baf5fb3b8bbaf9e22c49d7ef92c52f0c2",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+      "member": "cpython-source-deps-openssl-3.5.9/Configurations/platform/BASE.pm"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/cpython-source-deps-openssl-3.5.9/VERSION.dat",
+      "bytes": 100,
+      "sha256": "6dae52ea88792578bc22594ec2a0a26b2cf675b925ce81ce8792a1ccdf10cdb5",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+      "member": "cpython-source-deps-openssl-3.5.9/VERSION.dat"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-openssl-recipe-20261126/documents/cpython-source-deps-openssl-3.5.9/Configure",
+      "bytes": 142172,
+      "sha256": "3d3ed5a3e4c69a917cee593643c4614a0d6ccc074c0e2b4ecad3293de47aa452",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+      "member": "cpython-source-deps-openssl-3.5.9/Configure"
+    }
+  ],
+  "established_historical_route": {
+    "target": "VC-WIN64A-masm",
+    "flags": [
+      "no-asm",
+      "no-uplink"
+    ],
+    "commands": [
+      "Perl Configure VC-WIN64A-masm no-asm no-uplink",
+      "nmake"
+    ],
+    "build_directory": "<openssl source>/tmp64dll",
+    "staging_directory": "<Python externals>/openssl-bin-3.5.9/amd64",
+    "source_changes_proven_required": [],
+    "note": "Historical availability and held-source applicability, not proof producer invoked it"
+  },
+  "corrected_prior_finding": "Generic VC-WIN64A -x64 concern does not apply: historical x64 helper uses VC-WIN64A-masm, whose target has no multilib suffix",
+  "naming_evidence": [
+    "Configurations/50-masm.conf target inheritance",
+    "Configurations/platform/Windows.pm",
+    "VERSION.dat SHLIB_VERSION=3"
+  ],
+  "retained_helpers": {
+    "prepare_ssl.bat_and_vcxproj": "Historical x64 route exists; licence staging mismatch prevents accepting unchanged helper",
+    "prepare_ssl.py": "Not applicable replacement: legacy makefile/do_win64a layout absent; not invoked by batch wrapper"
+  },
+  "remaining_uncertainty": [
+    "No producing run, actual invoked script or local configure/override record established",
+    "Historical LICENSE copy conflicts with held LICENSE.txt; producer treatment unknown",
+    "Compiler/SDK environment, optional signing and any unrecorded local changes not established"
+  ],
+  "proposed_reconstruction": {
+    "accepted": true,
+    "implemented": true,
+    "tested": false,
+    "basis": "Pinned historical x64 project and held exact OpenSSL source",
+    "explicit_change": "Change only source licence-copy item LICENSE to LICENSE.txt in disposable reconstruction; retain original and diff",
+    "renaming_dlls": false,
+    "assessment": "Potential practical source-build directions after review and scoped validation; not proof of producing recipe, byte-identical rebuild or overall completeness",
+    "accepted_scope": "Bounded native source/build-instruction mapping with explicitly labelled, statically checked OpenSSL reconstruction",
+    "static_checks_passed": true
+  },
+  "next_action": "Prepare the minimal pinned reconstruction and explicit licence-copy diff for review; compilation separately authorized",
+  "findings": {
+    "path": "packaging/YT-DLP-OPENSSL-RECIPE.md",
+    "bytes": 8003,
+    "sha256": "4ddd386a706ef835a7cbcaf3e569babb84e4f3ef512c0038f30e9e461d48d343"
+  },
+  "limitations": [
+    "Only bounded metadata and three historical preparation-text downloads; no source/binary archives or builds",
+    "No application or environment changes",
+    "No log/run is invented for manual retrieval",
+    "No release flag advancement"
+  ],
+  "Y3_complete_at_initial_historical_review": false,
+  "openssl_reconstruction_followup": {
+    "review_date": "2026-11-26",
+    "complete": true,
+    "scope": "Bounded native source/build-instruction mapping with explicitly labelled, statically checked OpenSSL reconstruction",
+    "evidence": {
+      "path": "packaging/yt-dlp-openssl-reconstruction.json",
+      "bytes": 8418,
+      "sha256": "0ca695945ffa269a3ff310cb4210241be2285bd811c7a3c4afc7e95b539665ca"
+    },
+    "findings": {
+      "path": "packaging/openssl-reconstruction/README.md",
+      "bytes": 8324,
+      "sha256": "cb3c8719da48271de4eb962b08feac04bf084918e32388198c5a0be6855fe67a"
+    },
+    "recovered_original_recipe": false,
+    "compilation_executed": false,
+    "remaining_Y3_requirements": []
+  }
+}

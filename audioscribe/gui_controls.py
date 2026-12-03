@@ -8,6 +8,101 @@ import tkinter as tk
 from tkinter import font as tkfont
 
 
+class TextContextMenu:
+    """Offer safe text actions without moving the cursor or clearing a right-click selection."""
+
+    def __init__(self, widget, *, colors, background, read_only=False, font=None):
+        """Attach a themed menu to a Text or Entry; leave class/key bindings unchanged."""
+        self.widget = widget
+        self.read_only = read_only
+        self.is_text = isinstance(widget, tk.Text)
+        self.menu = tk.Menu(widget, tearoff=False, font=font or widget.cget("font"),
+                            background=background, foreground=colors["text"],
+                            activebackground=colors["accent"], activeforeground=colors["background"],
+                            disabledforeground=colors["secondary"])
+        self.actions = ("Copy", "Select all") if read_only else ("Cut", "Copy", "Paste", "Select all")
+        for action in self.actions:
+            self.menu.add_command(label=action, command=lambda name=action: self.perform(name))
+        widget.bind("<Button-3>", self.popup, add="+")
+        widget._text_context_menu = self
+
+    def selection(self):
+        """Read this widget's selection without accessing another widget or PRIMARY owner."""
+        try:
+            if self.is_text:
+                return self.widget.get("sel.first", "sel.last")
+            return self.widget.get()[self.widget.index("sel.first"):self.widget.index("sel.last")]
+        except tk.TclError:
+            return ""
+
+    def clipboard(self):
+        """Return available textual clipboard content, treating inaccessible data as empty."""
+        try:
+            return self.widget.clipboard_get()
+        except tk.TclError:
+            return ""
+
+    def states(self):
+        """Recheck content, selection, clipboard and live disabled/readonly state."""
+        widget = self.widget
+        editable = not self.read_only and str(widget.cget("state")) == "normal"
+        if hasattr(widget, "instate"):
+            editable = editable and not widget.instate(("disabled",)) and not widget.instate(("readonly",))
+        content = widget.get("1.0", "end-1c") if self.is_text else widget.get()
+        selected = bool(self.selection())
+        return {"Cut": editable and selected, "Copy": selected,
+                "Paste": editable and bool(self.clipboard()), "Select all": bool(content)}
+
+    def refresh(self):
+        """Disable unavailable menu entries immediately before showing the menu."""
+        states = self.states()
+        for index, action in enumerate(self.actions):
+            self.menu.entryconfigure(index, state="normal" if states[action] else "disabled")
+
+    def perform(self, action):
+        """Apply an available action without ever enabling a readonly or disabled widget."""
+        widget = self.widget
+        if action not in self.actions or not self.states()[action]:
+            return
+        try:
+            if action in ("Cut", "Copy"):
+                selected = self.selection()
+                widget.clipboard_clear()
+                widget.clipboard_append(selected)
+                if action == "Cut":
+                    widget.delete("sel.first", "sel.last")
+            elif action == "Paste":
+                content = self.clipboard()
+                if not content:
+                    return
+                if self.selection():
+                    if self.is_text:
+                        widget.mark_set("insert", "sel.first")
+                    else:
+                        widget.icursor("sel.first")
+                    widget.delete("sel.first", "sel.last")
+                widget.insert("insert", content)
+            elif self.is_text:
+                widget.tag_add("sel", "1.0", "end-1c")
+            else:
+                widget.selection_range(0, "end")
+        except tk.TclError:
+            # A clipboard owner or widget state may change while the menu is open.
+            return
+
+    def popup(self, event):
+        """Post at the pointer without changing selection, focus or a dialog's modal grab."""
+        previous_grab = self.widget.grab_current()
+        self.refresh()
+        try:
+            self.menu.tk_popup(event.x_root, event.y_root)
+        finally:
+            self.menu.grab_release()
+            if previous_grab is not None and previous_grab.winfo_exists():
+                previous_grab.grab_set()
+        return "break"
+
+
 def native_frame_size(window):
     """Measure native borders and caption so client geometry fits the monitor work area."""
     if sys.platform == "win32":

@@ -1,0 +1,6392 @@
+[
+  {
+    "name": "audioscribe\\resources\\fonts\\Inter-Bold.ttf",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\resources\\fonts\\Inter-Bold.ttf",
+    "type": "DATA"
+  },
+  {
+    "name": "audioscribe\\resources\\fonts\\Inter-Regular.ttf",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\resources\\fonts\\Inter-Regular.ttf",
+    "type": "DATA"
+  },
+  {
+    "name": "pyi_rth_inspect",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py",
+    "type": "PYSOURCE"
+  },
+  {
+    "name": "pyi_rth__tkinter",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py",
+    "type": "PYSOURCE"
+  },
+  {
+    "name": "probe_entry",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\gui-ucrt-experiment-20261126\\probe_entry.py",
+    "type": "PYSOURCE"
+  },
+  {
+    "name": "zipfile",
+    "source": "C:\\Program Files\\Python314\\Lib\\zipfile\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "zipfile._path",
+    "source": "C:\\Program Files\\Python314\\Lib\\zipfile\\_path\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "zipfile._path.glob",
+    "source": "C:\\Program Files\\Python314\\Lib\\zipfile\\_path\\glob.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "contextlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\contextlib.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "argparse",
+    "source": "C:\\Program Files\\Python314\\Lib\\argparse.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "difflib",
+    "source": "C:\\Program Files\\Python314\\Lib\\difflib.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "textwrap",
+    "source": "C:\\Program Files\\Python314\\Lib\\textwrap.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_colorize",
+    "source": "C:\\Program Files\\Python314\\Lib\\_colorize.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "typing",
+    "source": "C:\\Program Files\\Python314\\Lib\\typing.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "annotationlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\annotationlib.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "ast",
+    "source": "C:\\Program Files\\Python314\\Lib\\ast.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_ast_unparse",
+    "source": "C:\\Program Files\\Python314\\Lib\\_ast_unparse.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "dataclasses",
+    "source": "C:\\Program Files\\Python314\\Lib\\dataclasses.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "copy",
+    "source": "C:\\Program Files\\Python314\\Lib\\copy.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "gettext",
+    "source": "C:\\Program Files\\Python314\\Lib\\gettext.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "py_compile",
+    "source": "C:\\Program Files\\Python314\\Lib\\py_compile.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.machinery",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\machinery.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib._bootstrap",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\_bootstrap.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib._bootstrap_external",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\_bootstrap_external.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.metadata",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "csv",
+    "source": "C:\\Program Files\\Python314\\Lib\\csv.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.metadata._adapters",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_adapters.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.metadata._text",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_text.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.message",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\message.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.policy",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\policy.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.contentmanager",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\contentmanager.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.quoprimime",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\quoprimime.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "string",
+    "source": "C:\\Program Files\\Python314\\Lib\\string\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.headerregistry",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\headerregistry.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email._header_value_parser",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\_header_value_parser.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "urllib",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.iterators",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\iterators.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.generator",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\generator.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "random",
+    "source": "C:\\Program Files\\Python314\\Lib\\random.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "statistics",
+    "source": "C:\\Program Files\\Python314\\Lib\\statistics.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "fractions",
+    "source": "C:\\Program Files\\Python314\\Lib\\fractions.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "numbers",
+    "source": "C:\\Program Files\\Python314\\Lib\\numbers.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "bisect",
+    "source": "C:\\Program Files\\Python314\\Lib\\bisect.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email._encoded_words",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\_encoded_words.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "base64",
+    "source": "C:\\Program Files\\Python314\\Lib\\base64.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "getopt",
+    "source": "C:\\Program Files\\Python314\\Lib\\getopt.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.charset",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\charset.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.encoders",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\encoders.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.base64mime",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\base64mime.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email._policybase",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\_policybase.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.header",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\header.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.errors",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\errors.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.utils",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\utils.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "socket",
+    "source": "C:\\Program Files\\Python314\\Lib\\socket.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "selectors",
+    "source": "C:\\Program Files\\Python314\\Lib\\selectors.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email._parseaddr",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\_parseaddr.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "calendar",
+    "source": "C:\\Program Files\\Python314\\Lib\\calendar.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "urllib.parse",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\parse.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "ipaddress",
+    "source": "C:\\Program Files\\Python314\\Lib\\ipaddress.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "datetime",
+    "source": "C:\\Program Files\\Python314\\Lib\\datetime.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_pydatetime",
+    "source": "C:\\Program Files\\Python314\\Lib\\_pydatetime.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_strptime",
+    "source": "C:\\Program Files\\Python314\\Lib\\_strptime.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "quopri",
+    "source": "C:\\Program Files\\Python314\\Lib\\quopri.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\abc.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib._abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\_abc.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.metadata._itertools",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_itertools.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.metadata._functools",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_functools.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.metadata._collections",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_collections.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.metadata._meta",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\metadata\\_meta.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.parser",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\parser.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "email.feedparser",
+    "source": "C:\\Program Files\\Python314\\Lib\\email\\feedparser.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "__future__",
+    "source": "C:\\Program Files\\Python314\\Lib\\__future__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.readers",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\readers.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.resources.readers",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\readers.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.resources._itertools",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\_itertools.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.resources.abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\abc.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.resources",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.resources._functional",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\_functional.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.resources._common",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\_common.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.resources._adapters",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\resources\\_adapters.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tempfile",
+    "source": "C:\\Program Files\\Python314\\Lib\\tempfile.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tokenize",
+    "source": "C:\\Program Files\\Python314\\Lib\\tokenize.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "token",
+    "source": "C:\\Program Files\\Python314\\Lib\\token.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "threading",
+    "source": "C:\\Program Files\\Python314\\Lib\\threading.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_threading_local",
+    "source": "C:\\Program Files\\Python314\\Lib\\_threading_local.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "struct",
+    "source": "C:\\Program Files\\Python314\\Lib\\struct.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "shutil",
+    "source": "C:\\Program Files\\Python314\\Lib\\shutil.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tarfile",
+    "source": "C:\\Program Files\\Python314\\Lib\\tarfile.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "gzip",
+    "source": "C:\\Program Files\\Python314\\Lib\\gzip.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "compression._common._streams",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\_common\\_streams.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "compression._common",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\_common\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "fnmatch",
+    "source": "C:\\Program Files\\Python314\\Lib\\fnmatch.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "importlib.util",
+    "source": "C:\\Program Files\\Python314\\Lib\\importlib\\util.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "inspect",
+    "source": "C:\\Program Files\\Python314\\Lib\\inspect.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "dis",
+    "source": "C:\\Program Files\\Python314\\Lib\\dis.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "opcode",
+    "source": "C:\\Program Files\\Python314\\Lib\\opcode.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_opcode_metadata",
+    "source": "C:\\Program Files\\Python314\\Lib\\_opcode_metadata.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "stringprep",
+    "source": "C:\\Program Files\\Python314\\Lib\\stringprep.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_py_warnings",
+    "source": "C:\\Program Files\\Python314\\Lib\\_py_warnings.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tracemalloc",
+    "source": "C:\\Program Files\\Python314\\Lib\\tracemalloc.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "pickle",
+    "source": "C:\\Program Files\\Python314\\Lib\\pickle.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "pprint",
+    "source": "C:\\Program Files\\Python314\\Lib\\pprint.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_compat_pickle",
+    "source": "C:\\Program Files\\Python314\\Lib\\_compat_pickle.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_py_abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\_py_abc.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.fonts",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\fonts.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tkinter.font",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\font.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tkinter",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tkinter.ttk",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\ttk.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tkinter.filedialog",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\filedialog.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tkinter.simpledialog",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\simpledialog.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tkinter.dialog",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\dialog.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tkinter.messagebox",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\messagebox.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tkinter.commondialog",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\commondialog.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "tkinter.constants",
+    "source": "C:\\Program Files\\Python314\\Lib\\tkinter\\constants.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.gui",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\gui.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core.ingest",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\ingest.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.storage.job_store",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\storage\\job_store.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.storage",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\storage\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.storage.memory_job_store",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\storage\\memory_job_store.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "uuid",
+    "source": "C:\\Program Files\\Python314\\Lib\\uuid.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "subprocess",
+    "source": "C:\\Program Files\\Python314\\Lib\\subprocess.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "signal",
+    "source": "C:\\Program Files\\Python314\\Lib\\signal.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "platform",
+    "source": "C:\\Program Files\\Python314\\Lib\\platform.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core.jobs",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\jobs.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core.verify_audio",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\verify_audio.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core.models",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\models.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core.tools",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\tools.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core.cookie_guidance",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\cookie_guidance.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core.metadata",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\metadata.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core.verification_schema",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\verification_schema.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.gui_controls",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\gui_controls.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "queue",
+    "source": "C:\\Program Files\\Python314\\Lib\\queue.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "audioscribe.core.config",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\core\\config.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "ctypes._layout",
+    "source": "C:\\Program Files\\Python314\\Lib\\ctypes\\_layout.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "compression.zstd",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\zstd\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "compression.zstd._zstdfile",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\zstd\\_zstdfile.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "compression",
+    "source": "C:\\Program Files\\Python314\\Lib\\compression\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "ssl",
+    "source": "C:\\Program Files\\Python314\\Lib\\ssl.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "lzma",
+    "source": "C:\\Program Files\\Python314\\Lib\\lzma.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "decimal",
+    "source": "C:\\Program Files\\Python314\\Lib\\decimal.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_pydecimal",
+    "source": "C:\\Program Files\\Python314\\Lib\\_pydecimal.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "contextvars",
+    "source": "C:\\Program Files\\Python314\\Lib\\contextvars.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "bz2",
+    "source": "C:\\Program Files\\Python314\\Lib\\bz2.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "codeop",
+    "source": "C:\\Program Files\\Python314\\Lib\\codeop.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "pathlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\pathlib\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "urllib.error",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\error.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "urllib.response",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\response.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "urllib.request",
+    "source": "C:\\Program Files\\Python314\\Lib\\urllib\\request.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "ftplib",
+    "source": "C:\\Program Files\\Python314\\Lib\\ftplib.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "netrc",
+    "source": "C:\\Program Files\\Python314\\Lib\\netrc.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "mimetypes",
+    "source": "C:\\Program Files\\Python314\\Lib\\mimetypes.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "http.cookiejar",
+    "source": "C:\\Program Files\\Python314\\Lib\\http\\cookiejar.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "http",
+    "source": "C:\\Program Files\\Python314\\Lib\\http\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "logging",
+    "source": "C:\\Program Files\\Python314\\Lib\\logging\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "http.client",
+    "source": "C:\\Program Files\\Python314\\Lib\\http\\client.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "pathlib._os",
+    "source": "C:\\Program Files\\Python314\\Lib\\pathlib\\_os.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "glob",
+    "source": "C:\\Program Files\\Python314\\Lib\\glob.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "json",
+    "source": "C:\\Program Files\\Python314\\Lib\\json\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "json.encoder",
+    "source": "C:\\Program Files\\Python314\\Lib\\json\\encoder.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "json.decoder",
+    "source": "C:\\Program Files\\Python314\\Lib\\json\\decoder.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "json.scanner",
+    "source": "C:\\Program Files\\Python314\\Lib\\json\\scanner.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "hashlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\hashlib.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "ctypes.wintypes",
+    "source": "C:\\Program Files\\Python314\\Lib\\ctypes\\wintypes.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "ctypes",
+    "source": "C:\\Program Files\\Python314\\Lib\\ctypes\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "ctypes._endian",
+    "source": "C:\\Program Files\\Python314\\Lib\\ctypes\\_endian.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "sysconfig",
+    "source": "C:\\Program Files\\Python314\\Lib\\sysconfig\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_aix_support",
+    "source": "C:\\Program Files\\Python314\\Lib\\_aix_support.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "python314.dll",
+    "source": "C:\\Program Files\\Python314\\python314.dll",
+    "type": "BINARY"
+  },
+  {
+    "name": "select.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\select.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_zstd.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_zstd.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_wmi.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_wmi.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_uuid.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_uuid.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_tkinter.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_tkinter.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_ssl.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_ssl.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_socket.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_socket.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_queue.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_queue.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_lzma.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_lzma.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_hashlib.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_hashlib.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_decimal.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_decimal.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_ctypes.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_ctypes.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "_bz2.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\_bz2.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "unicodedata.pyd",
+    "source": "C:\\Program Files\\Python314\\DLLs\\unicodedata.pyd",
+    "type": "EXTENSION"
+  },
+  {
+    "name": "VCRUNTIME140.dll",
+    "source": "C:\\Program Files\\Python314\\VCRUNTIME140.dll",
+    "type": "BINARY"
+  },
+  {
+    "name": "VCRUNTIME140_1.dll",
+    "source": "C:\\Program Files\\Python314\\VCRUNTIME140_1.dll",
+    "type": "BINARY"
+  },
+  {
+    "name": "tk86t.dll",
+    "source": "C:\\Program Files\\Python314\\DLLs\\tk86t.dll",
+    "type": "BINARY"
+  },
+  {
+    "name": "tcl86t.dll",
+    "source": "C:\\Program Files\\Python314\\DLLs\\tcl86t.dll",
+    "type": "BINARY"
+  },
+  {
+    "name": "libssl-3.dll",
+    "source": "C:\\Program Files\\Python314\\DLLs\\libssl-3.dll",
+    "type": "BINARY"
+  },
+  {
+    "name": "libcrypto-3.dll",
+    "source": "C:\\Program Files\\Python314\\DLLs\\libcrypto-3.dll",
+    "type": "BINARY"
+  },
+  {
+    "name": "libffi-8.dll",
+    "source": "C:\\Program Files\\Python314\\DLLs\\libffi-8.dll",
+    "type": "BINARY"
+  },
+  {
+    "name": "zlib1.dll",
+    "source": "C:\\Program Files\\Python314\\DLLs\\zlib1.dll",
+    "type": "BINARY"
+  },
+  {
+    "name": "audioscribe\\resources\\fonts\\Inter-Bold.ttf",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\resources\\fonts\\Inter-Bold.ttf",
+    "type": "DATA"
+  },
+  {
+    "name": "audioscribe\\resources\\fonts\\Inter-Regular.ttf",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\audioscribe\\resources\\fonts\\Inter-Regular.ttf",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Conakry",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Conakry",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-1",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-1",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Jujuy",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\Jujuy",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\bn.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\bn.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-2",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-2",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Santa_Isabel",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Santa_Isabel",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Comoro",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Comoro",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo.eps",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\pwrdLogo.eps",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\NZ",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\NZ",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ujung_Pandang",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Ujung_Pandang",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Eucla",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Eucla",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_be.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_be.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\hi.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\hi.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Seoul",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Seoul",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1250.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp1250.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Montreal",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Montreal",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Noronha",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Noronha",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Kyiv",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Kyiv",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Bermuda",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Bermuda",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Malta",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Malta",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\Greenwich",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\Greenwich",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_za.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_za.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Andorra",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Andorra",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_bo.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_bo.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-1.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-1.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1258.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp1258.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Nome",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Nome",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\UCT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\UCT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\eu_es.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\eu_es.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Fakaofo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Fakaofo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_au.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_au.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\nl.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\nl.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Oslo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Oslo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1256.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp1256.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Lome",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Lome",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\eo.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\eo.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\tr.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\tr.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Libya",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Libya",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Malabo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Malabo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Mogadishu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Mogadishu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Muscat",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Muscat",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Palau",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Palau",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Grenada",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Grenada",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Thunder_Bay",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Thunder_Bay",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\el.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\el.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Kentucky\\Louisville",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Kentucky\\Louisville",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-15.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-15.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Fort_Wayne",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Fort_Wayne",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\tk.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\tk.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-5.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-5.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Mendoza",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Mendoza",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Makassar",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Makassar",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Aruba",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Aruba",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\North_Dakota\\New_Salem",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\North_Dakota\\New_Salem",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Petersburg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Indiana\\Petersburg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp866.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp866.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Lucia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\St_Lucia",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\af.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\af.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\gv.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\gv.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Lagos",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Lagos",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\EET",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\EET",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\logoMed.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\logoMed.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Mexico\\BajaSur",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Mexico\\BajaSur",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\kok_in.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\kok_in.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\AST4",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\AST4",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Fort_Nelson",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Fort_Nelson",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Aqtau",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Aqtau",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Johnston",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Johnston",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\choosedir.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\choosedir.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "tcl8\\8.4\\platform-1.0.19.tm",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8\\8.4\\platform-1.0.19.tm",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Atikokan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Atikokan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Mazatlan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Mazatlan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\EST5",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\EST5",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\parray.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\parray.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "tcl8\\8.5\\tcltest-2.5.8.tm",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8\\8.5\\tcltest-2.5.8.tm",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Katmandu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Katmandu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GMT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\GMT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Shiprock",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Shiprock",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_pa.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_pa.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\koi8-u.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\koi8-u.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\de_be.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\de_be.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Truk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Truk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Vancouver",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Vancouver",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fr_ch.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fr_ch.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Resolute",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Resolute",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Canberra",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Canberra",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_gt.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_gt.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp775.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp775.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\fonts.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\fonts.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp932.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp932.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Omsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Omsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dushanbe",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Dushanbe",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Kitts",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\St_Kitts",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Nairobi",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Nairobi",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Anguilla",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Anguilla",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Vevay",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Indiana\\Vevay",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Vilnius",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Vilnius",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Israel",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Israel",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Vostok",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\Vostok",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Blanc-Sablon",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Blanc-Sablon",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\bg.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\bg.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\sq.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\sq.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\scrollbar.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\scrollbar.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Guayaquil",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Guayaquil",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Sydney",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Sydney",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Rio_Branco",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Rio_Branco",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Chungking",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Chungking",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\id.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\id.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Adak",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Adak",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\et.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\et.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Warsaw",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Warsaw",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Accra",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Accra",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dacca",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Dacca",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fa.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fa.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Qostanay",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Qostanay",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Cuba",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Cuba",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Prague",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Prague",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Halifax",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Halifax",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\tis-620.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\tis-620.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Majuro",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Majuro",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Yangon",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Yangon",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Ceuta",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Ceuta",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Jan_Mayen",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Jan_Mayen",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kuwait",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Kuwait",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GMT-0",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\GMT-0",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Urumqi",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Urumqi",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fr.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fr.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ta.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ta.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Singapore",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Singapore",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kamchatka",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Kamchatka",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\lt.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\lt.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp860.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp860.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\ttk.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\ttk.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fo.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fo.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Volgograd",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Volgograd",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Niamey",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Niamey",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Cape_Verde",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Cape_Verde",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp864.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp864.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-9",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-9",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Baghdad",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Baghdad",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar_jo.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ar_jo.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\jis0212.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\jis0212.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\tkfbox.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\tkfbox.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\London",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\London",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Costa_Rica",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Costa_Rica",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Midway",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Midway",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Edmonton",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Edmonton",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Lima",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Lima",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Porto_Velho",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Porto_Velho",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Bougainville",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Bougainville",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Montserrat",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Montserrat",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Kiev",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Kiev",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Whitehorse",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Whitehorse",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\sk.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\sk.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp852.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp852.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Pontianak",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Pontianak",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Tortola",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Tortola",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Grand_Turk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Grand_Turk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Manila",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Manila",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indianapolis",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Indianapolis",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macDingbats.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macDingbats.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macThai.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macThai.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\clamTheme.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\clamTheme.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Macau",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Macau",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\Universal",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\Universal",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dili",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Dili",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Belize",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Belize",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Managua",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Managua",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\da.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\da.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_ni.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_ni.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\mr_in.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\mr_in.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\cs.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\cs.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\entry.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\entry.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Sofia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Sofia",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Brisbane",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Brisbane",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kabul",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Kabul",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\gv_gb.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\gv_gb.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tomsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Tomsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ja.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ja.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\init.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\init.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1257.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp1257.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macTurkish.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macTurkish.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\scale.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\scale.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\tclIndex",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\tclIndex",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Reunion",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Reunion",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Rio_Gallegos",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\Rio_Gallegos",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo75.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\pwrdLogo75.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\hr.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\hr.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\palette.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\palette.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\AST4ADT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\AST4ADT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Bahrain",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Bahrain",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fo_fo.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fo_fo.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Eirunepe",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Eirunepe",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Mountain",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Canada\\Mountain",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Khandyga",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Khandyga",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\opt0.4\\optparse.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\opt0.4\\optparse.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Swift_Current",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Swift_Current",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\auto.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\auto.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\EST5EDT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\EST5EDT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Hebron",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Hebron",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\mr.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\mr.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\listbox.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\listbox.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Aleutian",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Aleutian",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Syowa",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\Syowa",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\sv.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\sv.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Addis_Ababa",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Addis_Ababa",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Mountain",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Mountain",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Pohnpei",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Pohnpei",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Kralendijk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Kralendijk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\spinbox.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\spinbox.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Karachi",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Karachi",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+3",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+3",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fr_be.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fr_be.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tashkent",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Tashkent",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Auckland",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Auckland",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1255.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp1255.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\fi.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\fi.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ashkhabad",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Ashkhabad",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Chicago",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Chicago",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Tahiti",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Tahiti",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ko_kr.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ko_kr.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_gb.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_gb.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Algiers",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Algiers",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Poland",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Poland",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Hobart",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Hobart",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\sv.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\sv.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\clrpick.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\clrpick.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macIceland.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macIceland.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Mbabane",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Mbabane",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Guadeloupe",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Guadeloupe",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ko.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ko.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Bratislava",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Bratislava",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-13.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-13.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Guam",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Guam",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kathmandu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Kathmandu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-3.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-3.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo200.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\pwrdLogo200.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_sv.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_sv.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Moncton",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Moncton",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Santiago",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Santiago",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Central",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Central",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Santarem",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Santarem",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Chihuahua",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Chihuahua",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Dawson_Creek",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Dawson_Creek",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macRomania.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macRomania.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Regina",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Regina",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macCroatian.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macCroatian.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Lisbon",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Lisbon",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\license.terms",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\license.terms",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-10.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-10.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Pyongyang",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Pyongyang",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\te.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\te.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Dakar",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Dakar",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Tirane",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Tirane",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Chagos",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Chagos",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Tegucigalpa",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Tegucigalpa",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Gambier",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Gambier",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\safe.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\safe.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Vladivostok",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Vladivostok",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Queensland",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Queensland",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Marengo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Indiana\\Marengo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Los_Angeles",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Los_Angeles",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ro.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ro.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Stockholm",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Stockholm",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macCentEuro.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macCentEuro.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Tijuana",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Tijuana",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+2",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+2",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_zw.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_zw.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Cairo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Cairo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\aquaTheme.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\aquaTheme.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Virgin",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Virgin",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Efate",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Efate",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fa_ir.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fa_ir.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Saipan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Saipan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\South_Pole",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\South_Pole",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Campo_Grande",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Campo_Grande",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Casablanca",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Casablanca",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\W-SU",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\W-SU",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Gaborone",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Gaborone",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Barthelemy",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\St_Barthelemy",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\eu.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\eu.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\spinbox.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\spinbox.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Catamarca",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Catamarca",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\EST",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\EST",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\MST7",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\MST7",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Sarajevo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Sarajevo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Paris",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Paris",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\vistaTheme.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\vistaTheme.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\opt0.4\\pkgIndex.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\opt0.4\\pkgIndex.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Tripoli",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Tripoli",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\sr.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\sr.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Ciudad_Juarez",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Ciudad_Juarez",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Faroe",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Faroe",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Eastern",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Eastern",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Vaduz",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Vaduz",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Zulu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Zulu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Navajo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Navajo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Troll",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\Troll",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Louisville",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Louisville",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\koi8-ru.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\koi8-ru.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\safetk.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\safetk.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dhaka",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Dhaka",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Kaliningrad",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Kaliningrad",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Jayapura",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Jayapura",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\cs.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\cs.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\scrlbar.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\scrlbar.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\North_Dakota\\Beulah",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\North_Dakota\\Beulah",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Copenhagen",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Copenhagen",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Creston",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Creston",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-2.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-2.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\comdlg.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\comdlg.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Arctic\\Longyearbyen",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Arctic\\Longyearbyen",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\treeview.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\treeview.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Maputo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Maputo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\button.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\button.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Wallis",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Wallis",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Iran",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Iran",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\is.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\is.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cayenne",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Cayenne",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Winnipeg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Winnipeg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_hk.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_hk.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Mawson",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\Mawson",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Asmara",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Asmara",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Greenwich",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Greenwich",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fr_ca.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fr_ca.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ust-Nera",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Ust-Nera",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\YST9YDT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\YST9YDT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ga.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ga.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ar.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\id_id.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\id_id.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Nicosia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Nicosia",
+    "type": "DATA"
+  },
+  {
+    "name": "tcl8\\8.6\\http-2.9.8.tm",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8\\8.6\\http-2.9.8.tm",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\package.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\package.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Galapagos",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Galapagos",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Irkutsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Irkutsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Araguaina",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Araguaina",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Windhoek",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Windhoek",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\panedwindow.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\panedwindow.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Rankin_Inlet",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Rankin_Inlet",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\HST10",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\HST10",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\nl_be.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\nl_be.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Yancowinna",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Yancowinna",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_ec.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_ec.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\http1.0\\pkgIndex.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\http1.0\\pkgIndex.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp936.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp936.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Miquelon",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Miquelon",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\CST6CDT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\CST6CDT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\kw_gb.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\kw_gb.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Pacific",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Pacific",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_pr.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_pr.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Helsinki",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Helsinki",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Indianapolis",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Indiana\\Indianapolis",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\MST",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\MST",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Belem",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Belem",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_bw.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_bw.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Bahia_Banderas",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Bahia_Banderas",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Dubai",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Dubai",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\entry.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\entry.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\WET",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\WET",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kuala_Lumpur",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Kuala_Lumpur",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\New_York",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\New_York",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Stanley",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Stanley",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Famagusta",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Famagusta",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Enderbury",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Enderbury",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tokyo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Tokyo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\README",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\README",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Rome",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Rome",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Ulyanovsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Ulyanovsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Ouagadougou",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Ouagadougou",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Broken_Hill",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Broken_Hill",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Havana",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Havana",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Tongatapu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Tongatapu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Tunis",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Tunis",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+10",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+10",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-5",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-5",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Buenos_Aires",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\Buenos_Aires",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\ru.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\ru.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Ojinaga",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Ojinaga",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-9.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-9.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\MST7MDT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\MST7MDT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Alaska",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Alaska",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Saskatchewan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Canada\\Saskatchewan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Brazil\\East",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Brazil\\East",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Vienna",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Vienna",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\North",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\North",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-14.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-14.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\koi8-r.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\koi8-r.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\pt_br.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\pt_br.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Athens",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Athens",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Knox_IN",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Knox_IN",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\kl_gl.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\kl_gl.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\menubutton.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\menubutton.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Ensenada",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Ensenada",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Mendoza",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\Mendoza",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Glace_Bay",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Glace_Bay",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_do.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_do.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\jis0201.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\jis0201.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\shiftjis.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\shiftjis.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Detroit",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Detroit",
+    "type": "DATA"
+  },
+  {
+    "name": "tcl8\\8.5\\msgcat-1.6.1.tm",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8\\8.5\\msgcat-1.6.1.tm",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Kanton",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Kanton",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-16.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-16.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ms_my.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ms_my.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\PRC",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\PRC",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso2022-jp.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso2022-jp.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh_sg.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\zh_sg.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\zh_cn.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\zh_cn.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\UTC",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\UTC",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kuching",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Kuching",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Calcutta",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Calcutta",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp869.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp869.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Danmarkshavn",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Danmarkshavn",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Palmer",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\Palmer",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Bogota",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Bogota",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Jersey",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Jersey",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\scale.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\scale.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Moscow",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Moscow",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\koi8-t.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\koi8-t.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\logo100.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\logo100.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Asmera",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Asmera",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Bishkek",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Bishkek",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Egypt",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Egypt",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_ve.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_ve.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgbox.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgbox.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\nn.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\nn.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\history.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\history.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\NSW",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\NSW",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cordoba",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Cordoba",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Faeroe",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Faeroe",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Rangoon",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Rangoon",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ms.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ms.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\NZ-CHAT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\NZ-CHAT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_in.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_in.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Port-au-Prince",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Port-au-Prince",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\DumontDUrville",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\DumontDUrville",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ho_Chi_Minh",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Ho_Chi_Minh",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\kw.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\kw.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\San_Luis",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\San_Luis",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macJapan.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macJapan.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Magadan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Magadan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-7",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-7",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Melbourne",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Melbourne",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Maldives",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Maldives",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Samarkand",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Samarkand",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Lower_Princes",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Lower_Princes",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Catamarca",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\Catamarca",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Porto-Novo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Porto-Novo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\it.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\it.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Qyzylorda",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Qyzylorda",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\progress.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\progress.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Mexico\\General",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Mexico\\General",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Anadyr",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Anadyr",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Port_of_Spain",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Port_of_Spain",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Nipigon",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Nipigon",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Scoresbysund",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Scoresbysund",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Vincent",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\St_Vincent",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-12",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-12",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\YST9",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\YST9",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\ROK",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\ROK",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\West",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\West",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Gaza",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Gaza",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Abidjan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Abidjan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cayman",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Cayman",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\kok.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\kok.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Japan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Japan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\fontchooser.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\fontchooser.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GB-Eire",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\GB-Eire",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp949.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp949.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Azores",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Azores",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Godthab",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Godthab",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macCyrillic.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macCyrillic.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp863.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp863.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ru_ua.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ru_ua.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-13",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-13",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Shanghai",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Shanghai",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso2022.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso2022.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\vi.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\vi.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Porto_Acre",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Porto_Acre",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+11",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+11",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Samoa",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Samoa",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Newfoundland",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Canada\\Newfoundland",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\da.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\da.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Oral",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Oral",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ashgabat",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Ashgabat",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Dublin",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Dublin",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Atyrau",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Atyrau",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Colombo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Colombo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\http1.0\\http.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\http1.0\\http.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar_lb.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ar_lb.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\el.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\el.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_sg.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_sg.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\combobox.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\combobox.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Choibalsan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Choibalsan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\bgerror.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\bgerror.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\PST8PDT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\PST8PDT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\ROC",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\ROC",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Currie",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Currie",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\St_Helena",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\St_Helena",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Victoria",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Victoria",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Qatar",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Qatar",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Rothera",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\Rothera",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\South",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\South",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Macao",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Macao",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Nicosia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Nicosia",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Matamoros",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Matamoros",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Santo_Domingo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Santo_Domingo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Nuuk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Nuuk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Brussels",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Brussels",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Punta_Arenas",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Punta_Arenas",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Sitka",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Sitka",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\euc-cn.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\euc-cn.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Chile\\EasterIsland",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Chile\\EasterIsland",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Inuvik",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Inuvik",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+7",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+7",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\El_Aaiun",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\El_Aaiun",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Sao_Tome",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Sao_Tome",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Rarotonga",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Rarotonga",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Harbin",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Harbin",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Istanbul",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Istanbul",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Damascus",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Damascus",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Mexico\\BajaNorte",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Mexico\\BajaNorte",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Madeira",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Madeira",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Manaus",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Manaus",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Antigua",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Antigua",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_py.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_py.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\eo.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\eo.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Funafuti",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Funafuti",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\dingbats.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\dingbats.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macRoman.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macRoman.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\he.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\he.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Marigot",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Marigot",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Simferopol",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Simferopol",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\hu.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\hu.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\menu.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\menu.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Tarawa",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Tarawa",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Thomas",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\St_Thomas",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\af_za.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\af_za.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Beirut",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Beirut",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Michigan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Michigan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Phoenix",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Phoenix",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tel_Aviv",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Tel_Aviv",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\classicTheme.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\classicTheme.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GMT0",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\GMT0",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\altTheme.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\altTheme.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_uy.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_uy.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Ljubljana",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Ljubljana",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Aqtobe",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Aqtobe",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Timbuktu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Timbuktu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-3",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-3",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Yap",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Yap",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Apia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Apia",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Menominee",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Menominee",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\word.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\word.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Sakhalin",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Sakhalin",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1252.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp1252.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp437.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp437.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\de_at.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\de_at.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\mk.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\mk.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\kl.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\kl.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tehran",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Tehran",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Maseru",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Maseru",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-11",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-11",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+1",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+1",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_ca.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_ca.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Samara",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Samara",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ga_ie.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ga_ie.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Gibraltar",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Gibraltar",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Thule",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Thule",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\sw.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\sw.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Monterrey",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Monterrey",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ulan_Bator",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Ulan_Bator",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-4",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-4",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Hovd",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Hovd",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Easter",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Easter",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\gl.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\gl.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Srednekolymsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Srednekolymsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Bangui",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Bangui",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp865.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp865.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\en.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\en.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Honolulu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Honolulu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Samoa",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Samoa",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar_sy.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ar_sy.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Darwin",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Darwin",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\winTheme.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\winTheme.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo150.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\pwrdLogo150.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\logoLarge.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\logoLarge.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\UCT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\UCT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Caracas",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Caracas",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Marquesas",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Marquesas",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\uk.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\uk.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\tearoff.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\tearoff.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Yukon",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Canada\\Yukon",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Bangkok",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Bangkok",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\gb2312.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\gb2312.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Pangnirtung",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Pangnirtung",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\pl.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\pl.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\St_Johns",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\St_Johns",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Cocos",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Cocos",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\gb2312-raw.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\gb2312-raw.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Chisinau",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Chisinau",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+8",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+8",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Bujumbura",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Bujumbura",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\obsolete.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\obsolete.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\big5.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\big5.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Chatham",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Chatham",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Asuncion",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Asuncion",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kashgar",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Kashgar",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Jamaica",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Jamaica",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_ie.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_ie.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_cr.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_cr.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fi.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fi.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Central",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Canada\\Central",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Luxembourg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Luxembourg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Pago_Pago",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Pago_Pago",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Novosibirsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Novosibirsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\UTC",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\UTC",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Paramaribo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Paramaribo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Amman",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Amman",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Jerusalem",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Jerusalem",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Jamaica",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Jamaica",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\hu.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\hu.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Tiraspol",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Tiraspol",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Vientiane",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Vientiane",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\ACT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\ACT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ru.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ru.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\euc-jp.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\euc-jp.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\optMenu.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\optMenu.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Ulaanbaatar",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Ulaanbaatar",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GMT+0",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\GMT+0",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\logo.eps",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\logo.eps",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Astrakhan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Astrakhan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Madrid",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Madrid",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Lord_Howe",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Lord_Howe",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Aden",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Aden",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\xmfbox.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\xmfbox.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\clock.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\clock.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Kosrae",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Kosrae",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Tell_City",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Indiana\\Tell_City",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Saigon",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Saigon",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Belgrade",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Belgrade",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp862.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp862.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Tbilisi",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Tbilisi",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp737.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp737.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Amsterdam",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Amsterdam",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+5",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+5",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\pt.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\pt.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Zaporozhye",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Zaporozhye",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Hong_Kong",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Hong_Kong",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Douala",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Douala",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Isle_of_Man",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Isle_of_Man",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Khartoum",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Khartoum",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\hi_in.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\hi_in.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tm.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tm.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Riyadh",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Riyadh",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Kirov",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Kirov",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\CET",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\CET",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\mkpsenc.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\mkpsenc.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\La_Rioja",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\La_Rioja",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Guernsey",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Guernsey",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Banjul",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Banjul",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh_hk.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\zh_hk.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\text.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\text.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\unsupported.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\unsupported.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_ar.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_ar.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Kwajalein",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Kwajalein",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Lubumbashi",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Lubumbashi",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\button.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\button.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\panedwindow.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\panedwindow.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Atka",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Atka",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo100.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\pwrdLogo100.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\de.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\de.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Taipei",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Taipei",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Arizona",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Arizona",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Yekaterinburg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Yekaterinburg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\gb1988.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\gb1988.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Boa_Vista",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Boa_Vista",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\East-Indiana",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\East-Indiana",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Fortaleza",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Fortaleza",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\HST",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\HST",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Vincennes",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Indiana\\Vincennes",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\bn_in.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\bn_in.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Hermosillo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Hermosillo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Singapore",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Singapore",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Kentucky\\Monticello",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Kentucky\\Monticello",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\La_Paz",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\La_Paz",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\logo64.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\logo64.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Port_Moresby",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Port_Moresby",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Thimphu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Thimphu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-10",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-10",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Harare",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Harare",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\nl.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\nl.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Kolkata",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Kolkata",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_cl.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_cl.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\en_gb.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\en_gb.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\fr.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\fr.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_hn.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_hn.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Hawaii",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Hawaii",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Brazil\\Acre",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Brazil\\Acre",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Brazil\\West",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Brazil\\West",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_mx.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_mx.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Juneau",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Juneau",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Wake",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Wake",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\tai-ku.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\tai-ku.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Montevideo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Montevideo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\utils.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\utils.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Winamac",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Indiana\\Winamac",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Baku",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Baku",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\LHI",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\LHI",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Krasnoyarsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Krasnoyarsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso2022-kr.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso2022-kr.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\San_Juan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\San_Juan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Buenos_Aires",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Buenos_Aires",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Chuuk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Chuuk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Nassau",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Nassau",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\euc-kr.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\euc-kr.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\dialog.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\dialog.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Nauru",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Nauru",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Minsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Minsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Ponape",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Ponape",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Recife",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Recife",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Johannesburg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Johannesburg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Casey",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\Casey",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Dawson",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Dawson",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\El_Salvador",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\El_Salvador",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Bamako",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Bamako",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-6.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-6.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Jujuy",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Jujuy",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Kerguelen",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Kerguelen",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Antananarivo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Antananarivo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Norfolk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Norfolk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Sao_Paulo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Sao_Paulo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tclIndex",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tclIndex",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Monaco",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Monaco",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Adelaide",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Adelaide",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+12",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+12",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Kinshasa",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Kinshasa",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macGreek.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macGreek.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Rainy_River",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Rainy_River",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Blantyre",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Blantyre",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Budapest",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Budapest",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+9",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+9",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Lusaka",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Lusaka",
+    "type": "DATA"
+  },
+  {
+    "name": "tcl8\\8.4\\platform\\shell-1.1.4.tm",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8\\8.4\\platform\\shell-1.1.4.tm",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Pacific",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Canada\\Pacific",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-0",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-0",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Djibouti",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Djibouti",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Noumea",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Noumea",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_ph.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_ph.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Juba",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Juba",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\images\\pwrdLogo175.gif",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\pwrdLogo175.gif",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Atlantic",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Canada\\Atlantic",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Pitcairn",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Pitcairn",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Kigali",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Kigali",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Brazil\\DeNoronha",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Brazil\\DeNoronha",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\GB",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\GB",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1253.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp1253.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Brunei",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Brunei",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\notebook.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\notebook.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\sizegrip.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\sizegrip.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Berlin",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Berlin",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Curacao",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Curacao",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\be.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\be.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Mayotte",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Mayotte",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Freetown",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Freetown",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\es.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\es.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ta_in.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ta_in.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Niue",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Niue",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Eire",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Eire",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Canada\\Eastern",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Canada\\Eastern",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\zh.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Indiana\\Knox",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Indiana\\Knox",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Tasmania",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Tasmania",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\sl.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\sl.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\ascii.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\ascii.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Yakutsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Yakutsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Chita",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Chita",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Phnom_Penh",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Phnom_Penh",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Coral_Harbour",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Coral_Harbour",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Istanbul",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Istanbul",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Macquarie",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\Macquarie",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp861.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp861.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Belfast",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Belfast",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\sh.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\sh.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Merida",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Merida",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\defaults.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\defaults.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\megawidget.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\megawidget.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\North_Dakota\\Center",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\North_Dakota\\Center",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Yakutat",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Yakutat",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\ComodRivadavia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\ComodRivadavia",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ar_in.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ar_in.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Dominica",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Dominica",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\console.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\console.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\xpTheme.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\xpTheme.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+0",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+0",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp850.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp850.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\gl_es.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\gl_es.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Universal",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Universal",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\US\\Indiana-Starke",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\US\\Indiana-Starke",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\Zulu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\Zulu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Toronto",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Toronto",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Goose_Bay",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Goose_Bay",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Kwajalein",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Kwajalein",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-4.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-4.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Panama",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Panama",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Monrovia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Monrovia",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\MST7MDT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\MST7MDT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\pkgIndex.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\pkgIndex.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Guatemala",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Guatemala",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cns11643.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cns11643.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\symbol.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\symbol.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Canary",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Canary",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\fa_in.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\fa_in.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\it.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\it.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp874.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp874.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-7.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-7.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Yerevan",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Yerevan",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\Reykjavik",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\Reykjavik",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-6",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-6",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\gb12345.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\gb12345.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Maceio",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Maceio",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Rosario",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Rosario",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Metlakatla",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Metlakatla",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Kampala",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Kampala",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-14",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-14",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp855.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp855.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_pe.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_pe.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\lv.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\lv.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Fiji",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Fiji",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\th.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\th.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\iconlist.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\iconlist.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Skopje",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Skopje",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Puerto_Rico",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Puerto_Rico",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\en_nz.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\en_nz.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Zagreb",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Zagreb",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\it_ch.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\it_ch.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Novokuznetsk",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Novokuznetsk",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+6",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+6",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Busingen",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Busingen",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Chile\\Continental",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Chile\\Continental",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Barbados",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Barbados",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Bucharest",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Bucharest",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Almaty",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Almaty",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Hongkong",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Hongkong",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Libreville",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Libreville",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Barnaul",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Barnaul",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Thimbu",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Thimbu",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cambridge_Bay",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Cambridge_Bay",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT0",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT0",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\ebcdic.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\ebcdic.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Guadalcanal",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Guadalcanal",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Bissau",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Bissau",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Turkey",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Turkey",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\ca.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\ca.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp857.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp857.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\focus.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\focus.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\MET",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\MET",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Mahe",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Mahe",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Christmas",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Christmas",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Luanda",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Luanda",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\PST8",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\PST8",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-11.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-11.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cancun",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Cancun",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\macUkraine.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\macUkraine.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\te_in.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\te_in.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1251.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp1251.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Martinique",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Martinique",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\CST6",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\CST6",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT-8",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT-8",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh_cn.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\zh_cn.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Riga",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Riga",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Tallinn",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Tallinn",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Salta",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\Salta",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Ushuaia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\Ushuaia",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Vatican",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Vatican",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\de.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\de.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Indian\\Mauritius",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Indian\\Mauritius",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Denver",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Denver",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Yellowknife",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Yellowknife",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Zurich",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Zurich",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Saratov",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Saratov",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Boise",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Boise",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\CST6CDT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\CST6CDT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\SystemV\\EST5EDT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\SystemV\\EST5EDT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Podgorica",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Podgorica",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\Davis",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\Davis",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Bahia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Bahia",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp1254.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp1254.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\iso8859-8.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\iso8859-8.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Ndjamena",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Ndjamena",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Cordoba",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\Cordoba",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\ksc5601.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\ksc5601.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Perth",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Perth",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Jakarta",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Jakarta",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Anchorage",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Anchorage",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\PST8PDT",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\PST8PDT",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\pl.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\pl.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\msgs\\pt.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\msgs\\pt.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Etc\\GMT+4",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Etc\\GMT+4",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Guyana",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Guyana",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Dar_es_Salaam",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Dar_es_Salaam",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Antarctica\\McMurdo",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Antarctica\\McMurdo",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Australia\\Lindeman",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Australia\\Lindeman",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\zh_tw.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\zh_tw.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\jis0208.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\jis0208.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Brazzaville",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Brazzaville",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Pacific\\Kiritimati",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Pacific\\Kiritimati",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\icons.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\icons.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Mexico_City",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Mexico_City",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\es_co.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\es_co.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Africa\\Nouakchott",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Africa\\Nouakchott",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\San_Marino",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\San_Marino",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Asia\\Chongqing",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Asia\\Chongqing",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Uzhgorod",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Uzhgorod",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Iceland",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Iceland",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Portugal",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Portugal",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\encoding\\cp950.enc",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\encoding\\cp950.enc",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Iqaluit",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Iqaluit",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\nb.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\nb.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Europe\\Mariehamn",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Europe\\Mariehamn",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\Atlantic\\South_Georgia",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\Atlantic\\South_Georgia",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Argentina\\Tucuman",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Argentina\\Tucuman",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\msgs\\mt.msg",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\msgs\\mt.msg",
+    "type": "DATA"
+  },
+  {
+    "name": "_tk_data\\ttk\\cursors.tcl",
+    "source": "C:\\Program Files\\Python314\\tcl\\tk8.6\\ttk\\cursors.tcl",
+    "type": "DATA"
+  },
+  {
+    "name": "_tcl_data\\tzdata\\America\\Cuiaba",
+    "source": "C:\\Program Files\\Python314\\tcl\\tcl8.6\\tzdata\\America\\Cuiaba",
+    "type": "DATA"
+  },
+  {
+    "name": "base_library.zip",
+    "source": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\gui-ucrt-experiment-20261126\\build-reviewed\\AudioScribe-UCRT\\base_library.zip",
+    "type": "DATA"
+  },
+  {
+    "name": "ntpath",
+    "source": "C:\\Program Files\\Python314\\Lib\\ntpath.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_weakrefset",
+    "source": "C:\\Program Files\\Python314\\Lib\\_weakrefset.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.zlib_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\zlib_codec.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.uu_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\uu_codec.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.utf_8_sig",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_8_sig.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.utf_8",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_8.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.utf_7",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_7.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.utf_32_le",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_32_le.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.utf_32_be",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_32_be.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.utf_32",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_32.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.utf_16_le",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_16_le.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.utf_16_be",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_16_be.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.utf_16",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\utf_16.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.unicode_escape",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\unicode_escape.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.undefined",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\undefined.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.tis_620",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\tis_620.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.shift_jisx0213",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\shift_jisx0213.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.shift_jis_2004",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\shift_jis_2004.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.shift_jis",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\shift_jis.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.rot_13",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\rot_13.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.raw_unicode_escape",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\raw_unicode_escape.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.quopri_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\quopri_codec.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.punycode",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\punycode.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.ptcp154",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\ptcp154.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.palmos",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\palmos.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.oem",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\oem.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mbcs",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mbcs.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_turkish",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_turkish.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_romanian",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_romanian.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_roman",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_roman.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_latin2",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_latin2.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_iceland",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_iceland.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_greek",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_greek.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_farsi",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_farsi.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_cyrillic",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_cyrillic.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_croatian",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_croatian.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.mac_arabic",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\mac_arabic.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.latin_1",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\latin_1.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.kz1048",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\kz1048.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.koi8_u",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\koi8_u.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.koi8_t",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\koi8_t.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.koi8_r",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\koi8_r.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.johab",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\johab.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_9",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_9.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_8",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_8.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_7",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_7.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_6",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_6.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_5",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_5.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_4",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_4.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_3",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_3.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_2",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_2.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_16",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_16.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_15",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_15.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_14",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_14.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_13",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_13.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_11",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_11.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_10",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_10.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso8859_1",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso8859_1.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso2022_kr",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_kr.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso2022_jp_ext",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_ext.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso2022_jp_3",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_3.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso2022_jp_2004",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_2004.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso2022_jp_2",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_2.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso2022_jp_1",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp_1.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.iso2022_jp",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\iso2022_jp.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.idna",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\idna.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.hz",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\hz.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.hp_roman8",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\hp_roman8.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.hex_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\hex_codec.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.gbk",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\gbk.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.gb2312",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\gb2312.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.gb18030",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\gb18030.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.euc_kr",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\euc_kr.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.euc_jp",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\euc_jp.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.euc_jisx0213",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\euc_jisx0213.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.euc_jis_2004",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\euc_jis_2004.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp950",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp950.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp949",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp949.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp932",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp932.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp875",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp875.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp874",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp874.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp869",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp869.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp866",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp866.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp865",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp865.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp864",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp864.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp863",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp863.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp862",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp862.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp861",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp861.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp860",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp860.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp858",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp858.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp857",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp857.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp856",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp856.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp855",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp855.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp852",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp852.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp850",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp850.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp775",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp775.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp737",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp737.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp720",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp720.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp500",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp500.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp437",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp437.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp424",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp424.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp273",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp273.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1258",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1258.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1257",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1257.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1256",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1256.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1255",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1255.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1254",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1254.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1253",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1253.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1252",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1252.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1251",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1251.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1250",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1250.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1140",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1140.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1125",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1125.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1026",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1026.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp1006",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp1006.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.cp037",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\cp037.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.charmap",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\charmap.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.bz2_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\bz2_codec.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.big5hkscs",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\big5hkscs.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.big5",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\big5.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.base64_codec",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\base64_codec.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.ascii",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\ascii.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings.aliases",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\aliases.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings._win_cp_codecs",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\_win_cp_codecs.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "encodings",
+    "source": "C:\\Program Files\\Python314\\Lib\\encodings\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "copyreg",
+    "source": "C:\\Program Files\\Python314\\Lib\\copyreg.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "posixpath",
+    "source": "C:\\Program Files\\Python314\\Lib\\posixpath.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "weakref",
+    "source": "C:\\Program Files\\Python314\\Lib\\weakref.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "warnings",
+    "source": "C:\\Program Files\\Python314\\Lib\\warnings.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "sre_constants",
+    "source": "C:\\Program Files\\Python314\\Lib\\sre_constants.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "heapq",
+    "source": "C:\\Program Files\\Python314\\Lib\\heapq.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "operator",
+    "source": "C:\\Program Files\\Python314\\Lib\\operator.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "stat",
+    "source": "C:\\Program Files\\Python314\\Lib\\stat.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "genericpath",
+    "source": "C:\\Program Files\\Python314\\Lib\\genericpath.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "reprlib",
+    "source": "C:\\Program Files\\Python314\\Lib\\reprlib.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "io",
+    "source": "C:\\Program Files\\Python314\\Lib\\io.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\abc.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "codecs",
+    "source": "C:\\Program Files\\Python314\\Lib\\codecs.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "collections",
+    "source": "C:\\Program Files\\Python314\\Lib\\collections\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "sre_parse",
+    "source": "C:\\Program Files\\Python314\\Lib\\sre_parse.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "re._parser",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\_parser.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "re._constants",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\_constants.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "re._compiler",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\_compiler.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "re._casefix",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\_casefix.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "re",
+    "source": "C:\\Program Files\\Python314\\Lib\\re\\__init__.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "_collections_abc",
+    "source": "C:\\Program Files\\Python314\\Lib\\_collections_abc.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "types",
+    "source": "C:\\Program Files\\Python314\\Lib\\types.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "locale",
+    "source": "C:\\Program Files\\Python314\\Lib\\locale.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "keyword",
+    "source": "C:\\Program Files\\Python314\\Lib\\keyword.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "enum",
+    "source": "C:\\Program Files\\Python314\\Lib\\enum.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "functools",
+    "source": "C:\\Program Files\\Python314\\Lib\\functools.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "linecache",
+    "source": "C:\\Program Files\\Python314\\Lib\\linecache.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "sre_compile",
+    "source": "C:\\Program Files\\Python314\\Lib\\sre_compile.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "traceback",
+    "source": "C:\\Program Files\\Python314\\Lib\\traceback.py",
+    "type": "PYMODULE"
+  },
+  {
+    "name": "os",
+    "source": "C:\\Program Files\\Python314\\Lib\\os.py",
+    "type": "PYMODULE"
+  }
+]

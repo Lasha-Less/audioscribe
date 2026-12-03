@@ -1,0 +1,18 @@
+[
+  {
+    "image": "::tk::icons::warning",
+    "metadata": []
+  },
+  {
+    "image": "::tk::icons::error",
+    "metadata": []
+  },
+  {
+    "image": "::tk::icons::information",
+    "metadata": []
+  },
+  {
+    "image": "::tk::icons::question",
+    "metadata": []
+  }
+]

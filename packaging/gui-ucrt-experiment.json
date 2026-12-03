@@ -1,0 +1,205 @@
+{
+  "date": "2026-11-26",
+  "scope": "Disposable GUI-only UCRT experiment; production packaging unchanged",
+  "local_functional_pass": true,
+  "clean_Windows_verification": false,
+  "release_flags_advanced": false,
+  "candidate": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/output-reviewed/AudioScribe/AudioScribe.exe",
+    "bytes": 2424047,
+    "sha256": "093cfde14311f1a6e0c7d1e47be67a2365be564db0d4a8e6541b4260668b2523"
+  },
+  "candidate_kind": "Temporary instrumented entry calls unmodified application GUI startup; not a release replacement",
+  "build_interpreter": "Existing CPython 3.14.5 AMD64 .venv-build",
+  "pyinstaller": "6.22.3",
+  "exclusion_policy": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/excluded-43.json",
+    "bytes": 1760,
+    "sha256": "f32a1fa5b50a6fce77e1406918d2696a58aa567f5581456f539592c8ed65427d"
+  },
+  "actual_filter_removed_entries": {
+    "binaries": [],
+    "datas": []
+  },
+  "interpretation": "Restricted build PATH already prevented collection of the 43. Exact-name assembly policy separately fixture-tested; absence is not attributed solely to filtering.",
+  "static_inspection": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/static-reviewed.json",
+    "bytes": 812,
+    "sha256": "1515cf29733058eac554d6275654203494c7d29b627784b70f164ff397283d25"
+  },
+  "runtime_review": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/runtime-review.json",
+    "bytes": 11312,
+    "sha256": "28b105fda72c3cbc726422db5567d0514e3e7e47611d8213b7ba5e9032113818"
+  },
+  "restart": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/runtime-restart.json",
+    "bytes": 10803,
+    "sha256": "f5cf1ba51ac3daa330ef8654ffc7dc1fb02a0d7d48ce5a4094e2e9155ee09419"
+  },
+  "initial_probe_failure": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/runtime-first.json",
+    "bytes": 10955,
+    "sha256": "a98c5d101e16f0248cb8198524f30fd81a710ff6d014a8804bcabc3e927c4702"
+  },
+  "initial_probe_source": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/probe_entry-initial.py",
+    "bytes": 12219,
+    "sha256": "f5ad6f48347d40d507a596663b9bc2e2176100b19ba09ef75a74e7307ad00c6d"
+  },
+  "failure_correction": "Overbroad all-outside-DLL rejection changed to the requested Java/development path check; signed Nahimic-path module remains explicitly disclosed",
+  "extra_loaded_module": {
+    "path": "C:\\ProgramData\\A-Volute\\A-Volute.Nahimic\\Modules\\Scheduled\\x64\\AudioDevProps2.dll",
+    "sha256": "510b8d1301b2ae4e8c2a76b12708bf569e46edc68b30448de8dbafd0a30f5b67",
+    "signature_status": "Valid",
+    "signer": "CN=SteelSeries France SASU, O=SteelSeries France SASU, L=Villeneuve-d'Ascq, C=FR, SERIALNUMBER=453 587 420, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Lille, OID.1.3.6.1.4.1.311.60.2.1.2=Hauts-de-France, OID.1.3.6.1.4.1.311.60.2.1.3=FR",
+    "included_in_candidate": false,
+    "load_mechanism": "Not established by this experiment"
+  },
+  "ucrtbase_loaded_path": "C:\\Windows\\System32\\ucrtbase.dll",
+  "private_font_loader_succeeded": true,
+  "resolved_fonts": {
+    "body": {
+      "family": "Inter",
+      "size": 12,
+      "weight": "normal",
+      "slant": "roman",
+      "underline": 0,
+      "overstrike": 0
+    },
+    "heading": {
+      "family": "Inter",
+      "size": 26,
+      "weight": "bold",
+      "slant": "roman",
+      "underline": 0,
+      "overstrike": 0
+    },
+    "settings_heading": {
+      "family": "Inter",
+      "size": 20,
+      "weight": "bold",
+      "slant": "roman",
+      "underline": 0,
+      "overstrike": 0
+    }
+  },
+  "native_versions": {
+    "openssl": "OpenSSL 3.0.20 7 Apr 2026",
+    "mpdecimal": "4.0.0",
+    "zlib_compile": "1.3.1.zlib-ng",
+    "zlib_runtime": "1.3.1.zlib-ng",
+    "zstd": "1.5.7"
+  },
+  "checks": {
+    "passed": true,
+    "accepted_files_rehashed": 1019,
+    "preexisting_project_files_rehashed": 104,
+    "original_spec_accepted_build_and_real_settings_unchanged": true,
+    "redistribution_inventory_and_review_flags_unchanged": true,
+    "main_runtime_assertions": 31,
+    "restart_assertions": 19,
+    "exact_43_assembly_policy_fixture": true,
+    "manual_visual_verification": false,
+    "manual_visual_limitation": "Computer-use window identified; state capture application approval timed out",
+    "clean_Windows_or_font_without_installed_Inter_verification": false,
+    "VC_runtime_permission_resolved": false,
+    "external_tools_present": false,
+    "all_candidate_processes_exited": true,
+    "no_production_test_suite_rerun": true
+  },
+  "limitations": [
+    "Local Windows host already has Inter and development software",
+    "No manual visual review: computer-use capture approval timed out",
+    "Review process ended through safety timer; restart ended automatically after checks",
+    "No media download, external tool workflow or network TLS exchange tested",
+    "No VC redistribution permission conclusion or native-notice completeness claim",
+    "Extra signed audio-path module load mechanism not established; not included in output"
+  ],
+  "disk_usage": {
+    "scope": "packaging/vendor/gui-ucrt-experiment-20261126",
+    "files": 1978,
+    "logical_bytes": 73669917,
+    "allocated_file_bytes": 76077456,
+    "candidate_bytes": 28021398,
+    "includes_initial_candidate_and_both_build_workspaces": true,
+    "directory_metadata_excluded": true,
+    "additional_downloaded_bytes": 0,
+    "cleanup_performed": false
+  },
+  "disk_usage_record": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/disk-usage.json",
+    "bytes": 356,
+    "sha256": "61c2effb80e6da73f80b09622e7c6b01f55d207c4daf7c23177a772ef667c0ea"
+  },
+  "baseline": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/baseline.json",
+    "bytes": 146755,
+    "sha256": "895555e9a63f6ad008f4107371e60cce94d081472d0593543bb9b117bc51e29b"
+  },
+  "findings": {
+    "path": "packaging/GUI-UCRT-EXPERIMENT.md",
+    "bytes": 9089,
+    "sha256": "f2dc8f804cd44188ae8082aa2b3d860ad76d8bf26eadd958c512ec6b8de83bd2"
+  },
+  "scripts": [
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/prepare.py",
+      "bytes": 4310,
+      "sha256": "a9d9a47720b48c9ca4e1968125efa3521cbd7a62c94ee9c479ab04981941e2c8"
+    },
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/run.py",
+      "bytes": 3180,
+      "sha256": "c31286f2f923df3c972ba0a7794416a4ac38e7737468bda1aab249117a94b4fc"
+    },
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/probe_entry.py",
+      "bytes": 12729,
+      "sha256": "3c27278252161df539968e9ce7ddbd9211cf0570a942819731bb94e2d5a53ad6"
+    },
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/inspect_candidate.py",
+      "bytes": 4158,
+      "sha256": "3c0ad1461ec20d808218a3bfd2715a49f56d6569fca2ef1c9b7f46b9e8d79269"
+    },
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/verify_experiment.py",
+      "bytes": 9713,
+      "sha256": "aaa59caef2307b96bcdb10c4f019e4a9addb5c964c5128af561be5183452e17d"
+    }
+  ],
+  "spec": {
+    "path": "packaging/vendor/gui-ucrt-experiment-20261126/AudioScribe-UCRT.spec",
+    "bytes": 2007,
+    "sha256": "aab4b6ef2b4cfbba187decb45e61014323d57d886f2ed9e999f05feb8a16679d"
+  },
+  "command_records": [
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/command-build-reviewed.json",
+      "bytes": 1275,
+      "sha256": "bae0310cc8d621a7c4783f6591ba13fa7f351889b50c03386b998b57a3ae02ac"
+    },
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/command-build.json",
+      "bytes": 1248,
+      "sha256": "5498b07e690913f485baedde661364f6029943078f1f10cfc8060a21b8103d32"
+    },
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/command-first.json",
+      "bytes": 872,
+      "sha256": "d9493179fbb4c3ec8e9fada010fec8f555dc7bdd64a79871cf96c425f96c51f6"
+    },
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/command-restart.json",
+      "bytes": 890,
+      "sha256": "d2bfb20fe513288ea0793e9e1929c324196d1f149b18dd00a57128a2db1ad245"
+    },
+    {
+      "path": "packaging/vendor/gui-ucrt-experiment-20261126/command-review.json",
+      "bytes": 890,
+      "sha256": "d2bfb20fe513288ea0793e9e1929c324196d1f149b18dd00a57128a2db1ad245"
+    }
+  ],
+  "next_step": "Bounded app-owned native/Tcl/Tk/PyInstaller notice coverage review; keep VC downstream terms explicit and independent Windows 11 verification pending"
+}

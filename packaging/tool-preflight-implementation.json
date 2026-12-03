@@ -1,0 +1,103 @@
+{
+  "scope": "App-only external-tool guidance/preflight; no build or release-gate integration",
+  "tests": {
+    "run": 188,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "new_preflight_cases": 9,
+    "log": {
+      "path": "packaging/vendor/tool-setup-preflight-20261127/full-suite.log",
+      "bytes": 85822,
+      "sha256": "3414f26a68995e20ed21cb47b2a8c018883ec3f80e077bc7cdc47f40a86e83d6"
+    }
+  },
+  "manual_agreement_UI": {
+    "user_reported_passed": [
+      "wording",
+      "appearance",
+      "window behavior",
+      "scrolling",
+      "buttons",
+      "licence selector",
+      "full-document reading"
+    ],
+    "follow_up_pending": [],
+    "clean_Windows_Inter": "pending"
+  },
+  "user_facing_missing_example": "Missing: yt-dlp.exe, ffmpeg.exe, ffprobe.exe, deno.exe.\n\nSee Results for setup steps.",
+  "resolution": "Packaged: executable sibling tools only, no PATH. Source: unchanged active interpreter/Scripts/PATH, no new mandatory startup checks.",
+  "startup": "Four local version checks, three seconds per child; no URLs, external yt-dlp config or cookies. Output discarded; safe aggregate failures only.",
+  "job_boundary": "GUI worker checks before calling ingest; failure restores controls and shows complete Results plus themed summary.",
+  "preserved_candidate_files": {
+    "agreement-candidate-20261127": 988,
+    "agreement-refinement-20261127": 989
+  },
+  "canonical_agreement_unchanged": "ce091c10493bef78040bc8e46e69ffee0856e6e80ab5e2b33f9f0806265b2959",
+  "original_notices_verified": 31,
+  "rebuild": false,
+  "production_gate_integrated": false,
+  "overall_release_ready": false,
+  "source_files": [
+    {
+      "path": "audioscribe/core/tools.py",
+      "bytes": 6711,
+      "sha256": "f4cb11429fa1bac8756691a9bccb98e36085c128c5bd07d927a49bdd7e79f662"
+    },
+    {
+      "path": "audioscribe/gui.py",
+      "bytes": 45679,
+      "sha256": "94762fe74c622adbad116f58c41d4560c41d35045d5dde874fb764b7403d7450"
+    },
+    {
+      "path": "tests/test_tools.py",
+      "bytes": 11964,
+      "sha256": "dd1be428835ff3d55b47aa0f401f646fc400b76ecf67a134e23b27d2b233e532"
+    },
+    {
+      "path": "tests/test_tool_preflight.py",
+      "bytes": 9661,
+      "sha256": "2dcba7a8e772e6600269cba4846c6505598bdf790b21050511d4cc7ee6605c1e"
+    },
+    {
+      "path": "scripts/build_app_only_candidate.py",
+      "bytes": 3635,
+      "sha256": "105f27fbe22c83a12d26af3827bf949dd6b8969ed050e5e8bd4890c9cf74b030"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 476,
+      "sha256": "53a227e1760d930221b92a41191012def0a03135008199b1b24cf0067353acad"
+    },
+    {
+      "path": "README.md",
+      "bytes": 15233,
+      "sha256": "1647ebbe653db32c51d65a1b1687ee151ec6f48a5efe9e8d2eeefb99bc9a6b88"
+    },
+    {
+      "path": "TOOL-SETUP.md",
+      "bytes": 7300,
+      "sha256": "d48fb6a804e5aee36e830ba4f7b70308821ace7566b9ee820ca7b62e4ea7515b"
+    },
+    {
+      "path": "tools/README.txt",
+      "bytes": 2032,
+      "sha256": "6d305ae08622011e6ca07606db7849125ed2a66390f6ef5a176530029f618e56"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 6227,
+      "sha256": "45f7123516064afa96d1a3df6410988c536f4c3646e6dfbda145249f04699adf"
+    },
+    {
+      "path": "packaging/PACKAGING.md",
+      "bytes": 17372,
+      "sha256": "ecf2bbc46cc27aa51611d6080ea9b3e8a89fe042c2df3147f24905b6650ce672"
+    },
+    {
+      "path": "packaging/APP-ONLY-COMPLETION.md",
+      "bytes": 16306,
+      "sha256": "7f32c0c9851c0aff6ceb6a8f5336b042f423d8c957a82e209b9f540c499da7f9"
+    }
+  ]
+}

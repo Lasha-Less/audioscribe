@@ -108,6 +108,8 @@ class PackagingTests(unittest.TestCase):
         self.assertEqual(constructors["Analysis"].call_args.kwargs["datas"], [
             (str(builder.ROOT / "audioscribe/resources/fonts/Inter-Regular.ttf"), "audioscribe/resources/fonts"),
             (str(builder.ROOT / "audioscribe/resources/fonts/Inter-Bold.ttf"), "audioscribe/resources/fonts"),
+            (str(builder.ROOT / "audioscribe/resources/component-terms"), "audioscribe/resources/component-terms"),
+            (str(builder.ROOT / "audioscribe/resources/notices"), "audioscribe/resources/notices"),
         ])
         self.assertEqual(constructors["COLLECT"].call_args.kwargs["name"], "AudioScribe")
 
@@ -216,6 +218,8 @@ class PackagingTests(unittest.TestCase):
         (materials / "personal.txt").write_text("never copied", encoding="utf-8")
         destination = self.folder / "licenses"
         self.assertEqual(builder.stage_licenses(materials.parent, destination), records)
+        for role in builder.SOURCE_ROLES:
+            self.assertFalse((destination / records[role]["path"]).exists())
         self.assertFalse((destination / "personal.txt").exists())
         self.assertTrue((destination / "upstream/Python-LICENSE.txt").is_file())
         self.assertTrue((destination / "THIRD-PARTY-NOTICES.txt").is_file())
@@ -330,8 +334,160 @@ class PackagingTests(unittest.TestCase):
         with patch.object(builder, "stage_licenses", side_effect=ValueError("Incomplete redistribution inventory")), \
                 patch.object(builder, "assemble_zip", side_effect=AssertionError("Unexpected ZIP")):
             with self.assertRaisesRegex(ValueError, "Incomplete redistribution"):
-                builder.release_zip({}, root=self.folder)
+                builder.release_zip({}, root=self.folder, release_id="test-1", repository_url="https://github.com/test/audioscribe")
         self.assertFalse((self.folder / "dist/AudioScribe-windows-x64.zip").exists())
+
+    def release_fixture(self):
+        """Prepare tiny reviewed inputs and an inert local build, never real release assets."""
+        program = self.package_fixture()
+        (self.folder / "dist").mkdir()
+        program.rename(self.folder / "dist/AudioScribe")
+        program = self.folder / "dist/AudioScribe"
+        manifest = builder.check_configuration()
+        self.font_fixtures(manifest, program, packaged=True)
+        (self.folder / "README.md").write_text("CURRENT README fixture", encoding="utf-8")
+        (program / "README.md").write_text("STALE README fixture", encoding="utf-8")
+        notices = self.folder / "packaging/notices"
+        shutil.copytree(builder.ROOT / "packaging/notices", notices)
+        materials = self.folder / "packaging/vendor/redistribution"
+        materials.mkdir(parents=True)
+        records = {}
+        for role in builder.LICENSE_ROLES:
+            if role in builder.SOURCE_ROLES:
+                relative = f"sources/{role}.tar.xz"
+            elif role == "ffmpeg":
+                relative = "ffmpeg/NOTICES.html"
+            else:
+                relative = role + ".txt"
+            target = materials / relative
+            target.parent.mkdir(exist_ok=True)
+            payload = ("SYNTHETIC reviewed fixture " + role).encode()
+            if role == "ffmpeg":
+                payload = b'<section id="our-explanation"><p><strong>source access:</strong>OLD EMBEDDED LOCATION</p></section><p>UNCHANGED UPSTREAM</p><a href="data:application/octet-stream;base64,TUlU">fixture</a>'
+            target.write_bytes(payload)
+            records[role] = {"path": relative, "sha256": builder.sha256(target), "reviewed": True}
+        (materials / "manifest.json").write_text(json.dumps(records), encoding="utf-8")
+        return manifest, program, materials, records
+
+    def run_release_fixture(self, manifest):
+        """Exercise actual release assembly with version execution mocked for inert binaries."""
+        with patch.object(builder, "tool_versions", return_value={"ffmpeg": "synthetic version"}), redirect_stdout(StringIO()):
+            return builder.release_zip(manifest, root=self.folder, release_id="test-1", repository_url="https://github.com/test/audioscribe")
+
+    def test_release_set_separates_sources_and_refreshes_stale_dist_data(self):
+        """Rebuild licences/README, preserve source bytes and bind all companions to the ZIP."""
+        manifest, program, materials, records = self.release_fixture()
+        stale = program / "licenses/sources/stale-source.tar.xz"
+        stale.parent.mkdir(parents=True)
+        stale.write_bytes(b"stale source must not enter ZIP")
+        (program / "licenses/old-notice.txt").write_text("STALE", encoding="utf-8")
+        original_notice = (materials / records["ffmpeg"]["path"]).read_bytes()
+        output = self.run_release_fixture(manifest)
+        assets = json.loads((output / "RELEASE-ASSETS.json").read_text())
+        self.assertEqual(len(assets["companions"]), len(builder.SOURCE_ROLES))
+        builder.validate_companions(records, output, assets["companions"])
+        self.assertTrue(stale.exists())  # Existing local build was not edited.
+        with zipfile.ZipFile(output / assets["program"]["filename"]) as archive:
+            names = archive.namelist()
+            self.assertFalse(any("/licenses/sources/" in n or n.endswith(".tar.xz") for n in names))
+            self.assertNotIn("AudioScribe/licenses/old-notice.txt", names)
+            self.assertEqual(archive.read("AudioScribe/README.md"), b"CURRENT README fixture")
+            data = json.loads(archive.read("AudioScribe/licenses/source-access.json"))
+            self.assertEqual(data["release_id"], "test-1")
+            self.assertEqual(data["observed_tool_versions"], {"ffmpeg": "synthetic version"})
+            self.assertEqual(data["companions"], assets["companions"])
+            directions = archive.read("AudioScribe/licenses/SOURCE-ACCESS.txt").decode()
+            self.assertIn("ALL matching companions", directions)
+            for asset in assets["companions"]:
+                self.assertIn(asset["filename"], directions)
+                self.assertIn(asset["sha256"], directions)
+                self.assertEqual(builder.sha256(output / asset["filename"]), asset["sha256"])
+            rendered = archive.read("AudioScribe/licenses/ffmpeg/NOTICES.html")
+            self.assertNotIn(b"OLD EMBEDDED LOCATION", rendered)
+            self.assertEqual(rendered.split(b"</section>", 1)[1], original_notice.split(b"</section>", 1)[1])
+        self.assertEqual((materials / records["ffmpeg"]["path"]).read_bytes(), original_notice)
+
+    def test_every_unreviewed_source_or_notice_role_still_blocks_release(self):
+        """Routing sources externally never waives another tool's or runtime's review."""
+        manifest, _, materials, records = self.release_fixture()
+        for role in builder.LICENSE_ROLES:
+            with self.subTest(role=role):
+                records[role]["reviewed"] = False
+                (materials / "manifest.json").write_text(json.dumps(records), encoding="utf-8")
+                with patch.object(builder, "assemble_zip", side_effect=AssertionError("Unexpected ZIP")):
+                    with self.assertRaisesRegex(ValueError, "not been reviewed"):
+                        self.run_release_fixture(manifest)
+                self.assertFalse((self.folder / "dist/releases/test-1").exists())
+                records[role]["reviewed"] = True
+
+    def test_missing_or_changed_companion_prevents_final_release_completion(self):
+        """A companion lost or tampered after ZIP creation prevents atomic promotion."""
+        manifest, _, _, _ = self.release_fixture()
+        original_zip = builder.assemble_zip
+        for missing in [True, False]:
+            def tamper(directory, output):
+                """Alter only a freshly staged tiny fixture companion."""
+                original_zip(directory, output)
+                companion = next(p for p in output.parent.iterdir() if p.name.endswith("ffmpeg-sources.tar.xz"))
+                if missing:
+                    companion.unlink()
+                else:
+                    companion.write_bytes(b"tampered fixture")
+            with self.subTest(missing=missing), patch.object(builder, "assemble_zip", side_effect=tamper):
+                with self.assertRaisesRegex(ValueError, "SHA256 mismatch"):
+                    self.run_release_fixture(manifest)
+            self.assertFalse((self.folder / "dist/releases/test-1").exists())
+
+    def test_missing_or_changed_source_input_blocks_before_any_zip(self):
+        """Missing/corrupted reviewed source inputs cannot produce a completed set."""
+        manifest, _, materials, records = self.release_fixture()
+        path = materials / records["ffmpeg_corresponding_source"]["path"]
+        original = path.read_bytes()
+        for missing in [False, True]:
+            if missing:
+                path.unlink()
+            else:
+                path.write_bytes(b"changed fixture")
+            with self.subTest(missing=missing), patch.object(builder, "assemble_zip", side_effect=AssertionError("Unexpected ZIP")):
+                with self.assertRaisesRegex(ValueError, "SHA256 mismatch"):
+                    self.run_release_fixture(manifest)
+            self.assertFalse((self.folder / "dist/releases/test-1").exists())
+            path.write_bytes(original)
+
+    def test_individually_oversized_source_is_named_and_blocks_release(self):
+        """At-limit assets fail explicitly; no splitting or other asset is substituted."""
+        manifest, _, materials, records = self.release_fixture()
+        role = "ffmpeg_corresponding_source"
+        path = materials / records[role]["path"]
+        path.write_bytes(b"x" * 256)
+        records[role]["sha256"] = builder.sha256(path)
+        (materials / "manifest.json").write_text(json.dumps(records), encoding="utf-8")
+        with patch.object(builder, "GITHUB_ASSET_LIMIT", 256):
+            with self.assertRaisesRegex(ValueError, "ffmpeg-sources.tar.xz.*256 bytes"):
+                self.run_release_fixture(manifest)
+        self.assertFalse((self.folder / "dist/releases/test-1").exists())
+
+    def test_oversized_program_zip_blocks_entire_set(self):
+        """The same per-asset gate covers the program, not only the companions."""
+        manifest, _, _, _ = self.release_fixture()
+        with patch.object(builder, "GITHUB_ASSET_LIMIT", 1024):
+            with self.assertRaisesRegex(ValueError, "windows-x64.zip"):
+                self.run_release_fixture(manifest)
+        self.assertFalse((self.folder / "dist/releases/test-1").exists())
+
+    def test_program_zip_rejects_sources_even_if_added_after_fresh_staging(self):
+        """The final ZIP validator independently rejects an unexpected source archive."""
+        package = self.package_fixture()
+        (package / "licenses/sneaky.tar.xz").write_bytes(b"fixture")
+        with self.assertRaisesRegex(ValueError, "companion assets"):
+            builder.assemble_zip(package, self.folder / "unexpected.zip")
+
+    def test_release_reference_rejects_unsafe_or_unspecified_destinations(self):
+        """No fabricated or traversal-based release references enter source directions."""
+        for release_id, url in [(None, "https://github.com/test/app"), ("../test", "https://github.com/test/app"),
+                                ("test-1", None), ("test-1", "https://user:secret@github.com/test/app")]:
+            with self.subTest(release_id=release_id), self.assertRaises(ValueError):
+                builder.release_reference(release_id, url)
 
 
 if __name__ == "__main__":

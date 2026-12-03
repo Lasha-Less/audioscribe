@@ -68,14 +68,14 @@ class ToolResolutionTests(unittest.TestCase):
                     self.assertEqual(tools.resolve_tool(name), str(path))
 
     def test_missing_bundled_tools_never_use_path_even_when_optional(self):
-        """Missing helpers always identify the missing bundled file and fresh-ZIP recovery."""
+        """Missing helpers identify the user-supplied file and local tools-folder guidance."""
         with self.bundled_context():
             for name in tools.TOOL_NAMES:
                 with self.subTest(name=name):
                     with self.assertRaises(tools.ToolNotFoundError) as failure:
                         tools.resolve_tool(name, required=False)
                     self.assertIn(f"{name}.exe", str(failure.exception))
-                    self.assertIn("fresh release ZIP", str(failure.exception))
+                    self.assertIn("tools folder", str(failure.exception))
                     self.assertIn(str(self.tool_dir), str(failure.exception))
 
     def test_source_environment_takes_priority_over_path(self):
@@ -196,7 +196,7 @@ class ToolResolutionTests(unittest.TestCase):
                     self.assertFalse(result["ok"])
                     displayed = result["errors"] if not result["items"] else result["items"][0]["error"]["message"]
                     self.assertIn("deno.exe", str(displayed))
-                    self.assertIn("fresh release ZIP", str(displayed))
+                    self.assertIn("tools folder", str(displayed))
                     if result["items"]:
                         self.assertEqual(result["items"][0]["error"]["code"], "INGEST_FAILED")
             run.assert_not_called()
@@ -209,7 +209,7 @@ class ToolResolutionTests(unittest.TestCase):
             result = verify_media(media)
         self.assertEqual(result.status, VerificationStatus.FAILED)
         self.assertIn("ffprobe.exe", result.errors[0])
-        self.assertIn("fresh release ZIP", result.errors[0])
+        self.assertIn("tools folder", result.errors[0])
         run.assert_not_called()
 
 

@@ -1,0 +1,330 @@
+{
+  "review_date": "2026-11-26",
+  "scope": "Y4 only; supplied raw log and two exact package metadata requests",
+  "Y4_complete": false,
+  "original_log": {
+    "path": "packaging/vendor/redistribution/yt-ms-provenance-20261126/yt-dlp-2026.10.26-windows-x64-job-121877791023.txt",
+    "bytes": 71658,
+    "sha256": "c542adb97b950fa208c587e7252577f919eaaf389b16c7a161130f3fdc8535d4"
+  },
+  "origin": "https://github.com/yt-dlp/yt-dlp/actions/runs/40409891306/job/121877791023",
+  "origin_attestation": "User saved View raw logs unchanged; local hash is not an upstream log checksum",
+  "line_count": 718,
+  "untimestamped_continuation_lines": [
+    {
+      "line": 664,
+      "text": "dist/yt-dlp_win.zip"
+    },
+    {
+      "line": 665,
+      "text": ""
+    }
+  ],
+  "first_timestamp": "2026-10-26T22:07:29.8129427Z",
+  "last_timestamp": "2026-10-26T22:09:53.3662150Z",
+  "job": {
+    "id": 121877791023,
+    "name": "Build / windows (x64)",
+    "run_id": 40409891306,
+    "source_head": "c91f8de0bfb3577894abad716eaaa01659e6bd14",
+    "started_at": "2026-10-26T22:07:28Z",
+    "completed_at": "2026-10-26T22:09:55Z"
+  },
+  "artifact": {
+    "id": 12692618283,
+    "name": "build-bin-windows-x64",
+    "size_in_bytes": 47461594,
+    "digest": "sha256:75497cad4bf55340a915dec7dd1f592c6e259a8badba062f31821e6e9a0003d3"
+  },
+  "artifact_digest_scope": "Uploaded build ZIP, not the executable hash; no artifact payload read",
+  "apparent_completeness": {
+    "group_open_count": 22,
+    "group_close_count": 22,
+    "timestamps_monotonic_and_within_job": true,
+    "final_cleanup_present": true,
+    "truncation_marker_found": false,
+    "assessment": "Apparently complete job view, not independently authenticated against server raw bytes"
+  },
+  "citations": [
+    {
+      "line": 1,
+      "text": "2026-10-26T22:07:29.8129427Z Current runner version: '2.338.0'"
+    },
+    {
+      "line": 11,
+      "text": "2026-10-26T22:07:29.8165110Z ##[group]Operating System"
+    },
+    {
+      "line": 12,
+      "text": "2026-10-26T22:07:29.8165801Z Microsoft Windows Server 2025"
+    },
+    {
+      "line": 13,
+      "text": "2026-10-26T22:07:29.8166421Z 10.0.26100"
+    },
+    {
+      "line": 15,
+      "text": "2026-10-26T22:07:29.8167385Z ##[endgroup]"
+    },
+    {
+      "line": 16,
+      "text": "2026-10-26T22:07:29.8167916Z ##[group]Runner Image"
+    },
+    {
+      "line": 17,
+      "text": "2026-10-26T22:07:29.8168504Z Image: windows-2025-vs2026"
+    },
+    {
+      "line": 18,
+      "text": "2026-10-26T22:07:29.8169078Z Version: 20261021.278.1"
+    },
+    {
+      "line": 34,
+      "text": "2026-10-26T22:07:30.9298438Z Uses: yt-dlp/yt-dlp/.github/workflows/build.yml@refs/heads/master (c91f8de0bfb3577894abad716eaaa01659e6bd14)"
+    },
+    {
+      "line": 47,
+      "text": "2026-10-26T22:07:30.9309197Z Complete job name: Build / windows (x64)"
+    },
+    {
+      "line": 173,
+      "text": "2026-10-26T22:07:40.1635695Z Resolved as '3.14.10'"
+    },
+    {
+      "line": 176,
+      "text": "2026-10-26T22:07:40.1663100Z Download from \"https://github.com/actions/python-versions/releases/download/3.14.10-40336797752/python-3.14.10-win32-x64.zip\""
+    },
+    {
+      "line": 177,
+      "text": "2026-10-26T22:07:40.6962283Z Extract downloaded archive"
+    },
+    {
+      "line": 178,
+      "text": "2026-10-26T22:07:40.8203459Z [command]\"C:\\Program Files\\PowerShell\\7\\pwsh.exe\" -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Unrestricted -Command \"$ErrorActionPreference = 'Stop' ; try { Add-Type -AssemblyName System.IO.Compression.ZipFile } catch { } ; try { [System.IO.Compression.ZipFile]::ExtractToDirectory('D:\\a\\_temp\\python-3.14.10-win32-x64.zip', 'D:\\a\\_temp\\6624a16d-ab89-4e8a-94d5-b0a1dca71c57', $true) } catch { if (($_.Exception.GetType().FullName -eq 'System.Management.Automation.MethodException') -or ($_.Exception.GetType().FullName -eq 'System.Management.Automation.RuntimeException') ){ Expand-Archive -LiteralPath 'D:\\a\\_temp\\python-3.14.10-win32-x64.zip' -DestinationPath 'D:\\a\\_temp\\6624a16d-ab89-4e8a-94d5-b0a1dca71c57' -Force } else { throw $_ } } ;\""
+    },
+    {
+      "line": 179,
+      "text": "2026-10-26T22:07:41.2925729Z Execute installation script"
+    },
+    {
+      "line": 276,
+      "text": "2026-10-26T22:07:49.1469835Z Create Python 3.14.10 folder in C:\\hostedtoolcache\\windows\\Python"
+    },
+    {
+      "line": 277,
+      "text": "2026-10-26T22:07:49.1470530Z "
+    },
+    {
+      "line": 278,
+      "text": "2026-10-26T22:07:49.1514592Z Copy Python binaries to C:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64"
+    },
+    {
+      "line": 279,
+      "text": "2026-10-26T22:07:49.1515235Z "
+    },
+    {
+      "line": 280,
+      "text": "2026-10-26T22:07:49.1653028Z Install Python 3.14.10 in C:\\hostedtoolcache\\windows\\Python..."
+    },
+    {
+      "line": 310,
+      "text": "2026-10-26T22:08:22.8625501Z Successfully set up CPython (3.14.10)"
+    },
+    {
+      "line": 340,
+      "text": "2026-10-26T22:08:29.3532857Z Collecting pyinstaller @ https://github.com/yt-dlp/Pyinstaller-Builds/releases/download/2026.08.19.215425/pyinstaller-6.22.0-py3-none-win_amd64.whl (from -r bundle/requirements/win-x64-pyinstaller.txt (line 21))"
+    },
+    {
+      "line": 409,
+      "text": "2026-10-26T22:08:38.1315837Z version=2026.10.26 (stable), head=c91f8de0bfb3577894abad716eaaa01659e6bd14"
+    },
+    {
+      "line": 433,
+      "text": "2026-10-26T22:08:42.2081676Z 194 INFO: Python environment: D:\\yt-dlp-build-venv"
+    },
+    {
+      "line": 449,
+      "text": "2026-10-26T22:08:42.4702713Z 456 INFO: Using Python shared library: C:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64\\python314.dll"
+    },
+    {
+      "line": 492,
+      "text": "2026-10-26T22:09:07.5477387Z 25534 INFO: Looking for dynamic libraries"
+    },
+    {
+      "line": 493,
+      "text": "2026-10-26T22:09:08.4897049Z 26476 INFO: Extra DLL search directories (AddDllDirectory): ['D:\\\\yt-dlp-build-venv\\\\Lib\\\\site-packages\\\\curl_cffi.libs']"
+    },
+    {
+      "line": 494,
+      "text": "2026-10-26T22:09:08.4897719Z 26476 INFO: Extra DLL search directories (PATH): []"
+    },
+    {
+      "line": 515,
+      "text": "2026-10-26T22:09:14.7436073Z 32729 INFO: Building EXE from EXE-00.toc completed successfully."
+    },
+    {
+      "line": 516,
+      "text": "2026-10-26T22:09:14.7493080Z 32735 INFO: Build complete! The results are available in: D:\\a\\yt-dlp\\yt-dlp\\dist"
+    },
+    {
+      "line": 526,
+      "text": "2026-10-26T22:09:15.1932404Z 151 INFO: Python environment: D:\\yt-dlp-build-venv"
+    },
+    {
+      "line": 542,
+      "text": "2026-10-26T22:09:15.4760954Z 434 INFO: Using Python shared library: C:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64\\python314.dll"
+    },
+    {
+      "line": 585,
+      "text": "2026-10-26T22:09:39.5796122Z 24537 INFO: Looking for dynamic libraries"
+    },
+    {
+      "line": 586,
+      "text": "2026-10-26T22:09:40.0836055Z 25041 INFO: Extra DLL search directories (AddDllDirectory): ['D:\\\\yt-dlp-build-venv\\\\Lib\\\\site-packages\\\\curl_cffi.libs']"
+    },
+    {
+      "line": 587,
+      "text": "2026-10-26T22:09:40.0836783Z 25041 INFO: Extra DLL search directories (PATH): []"
+    },
+    {
+      "line": 605,
+      "text": "2026-10-26T22:09:41.0372011Z 25995 INFO: Building EXE from EXE-00.toc completed successfully."
+    },
+    {
+      "line": 610,
+      "text": "2026-10-26T22:09:41.1407647Z 26098 INFO: Build complete! The results are available in: D:\\a\\yt-dlp\\yt-dlp\\dist"
+    },
+    {
+      "line": 643,
+      "text": "2026-10-26T22:09:45.8039067Z [debug] yt-dlp version stable@2026.10.26 from yt-dlp/yt-dlp [c91f8de0b] (win_exe)"
+    },
+    {
+      "line": 644,
+      "text": "2026-10-26T22:09:45.9031810Z [debug] Python 3.14.10 (CPython AMD64 64bit) - Windows-2025Server-10.0.26100-SP0 (OpenSSL 3.5.9 29 Sep 2026)"
+    },
+    {
+      "line": 697,
+      "text": "2026-10-26T22:09:50.4531683Z SHA256 digest of uploaded artifact is 75497cad4bf55340a915dec7dd1f592c6e259a8badba062f31821e6e9a0003d3"
+    },
+    {
+      "line": 699,
+      "text": "2026-10-26T22:09:50.9655699Z Artifact build-bin-windows-x64 successfully finalized. Artifact ID 12692618283"
+    },
+    {
+      "line": 700,
+      "text": "2026-10-26T22:09:50.9656730Z Artifact build-bin-windows-x64 has been successfully uploaded! Final size is 47461594 bytes. Artifact ID is 12692618283"
+    },
+    {
+      "line": 701,
+      "text": "2026-10-26T22:09:50.9665441Z Artifact download URL: https://github.com/yt-dlp/yt-dlp/actions/runs/40409891306/artifacts/12692618283"
+    },
+    {
+      "line": 718,
+      "text": "2026-10-26T22:09:53.3662150Z Cleaning up orphan processes"
+    }
+  ],
+  "python": {
+    "version": "3.14.10",
+    "architecture": "x64",
+    "release_url": "https://github.com/actions/python-versions/releases/tag/3.14.10-40336797752",
+    "asset": {
+      "name": "python-3.14.10-win32-x64.zip",
+      "size": 33210246,
+      "digest": "sha256:6cc56cec3d548538f418dfe2d8e18fdfcc6d2565616c82ebbde7a82ae1bb2692",
+      "browser_download_url": "https://github.com/actions/python-versions/releases/download/3.14.10-40336797752/python-3.14.10-win32-x64.zip"
+    },
+    "package_downloaded_in_this_review": false,
+    "digest_scope": "Published release metadata; not locally measured or verified package bytes",
+    "install_root": "C:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64",
+    "build_venv": "D:\\yt-dlp-build-venv",
+    "explicit_python_dll_source": "C:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64\\python314.dll"
+  },
+  "runner": {
+    "image": "windows-2025-vs2026",
+    "image_version": "20261021.278.1",
+    "os": "Windows Server 2025 Datacenter 10.0.26100",
+    "image_manifest_url": "https://github.com/actions/runner-images/blob/win25-vs2026/20261021.278/images/windows/Windows2025-VS2026-Readme.md"
+  },
+  "collection": {
+    "pyinstaller": "6.22.0",
+    "explicit_add_dll_directory": "D:\\yt-dlp-build-venv\\Lib\\site-packages\\curl_cffi.libs",
+    "extra_path_directories": [],
+    "microsoft_runtime_per_file_paths_logged": false,
+    "upx_exclusion_is_not_source_path": true
+  },
+  "permission_comparison": {
+    "acquisition_does_not_grant_redistribution": true,
+    "unchanged": [
+      "Conditional VC and SDK downstream routes",
+      "39/43 SDK names match published list",
+      "Four forwarder eligibility questions",
+      "Actual grant-chain and recipient-terms arrangement not established"
+    ],
+    "no_assertion_all_45_files_came_from_python_package": true
+  },
+  "metadata_responses": [
+    {
+      "url": "https://api.github.com/repos/actions/python-versions/releases/tags/3.14.10-40336797752",
+      "path": "packaging/vendor/redistribution/yt-ms-log-review-20261126/python-package-release.json",
+      "status": 200,
+      "bytes": 48427,
+      "sha256": "ef78151025aaae2093029f702d671fcb7f11ba51b4328b01b5bd86cacbdbe6c9"
+    },
+    {
+      "url": "https://api.github.com/repos/actions/python-versions/actions/runs/40336797752/jobs?per_page=100",
+      "path": "packaging/vendor/redistribution/yt-ms-log-review-20261126/python-package-jobs.json",
+      "status": 502,
+      "bytes": 32,
+      "sha256": "66f94f66a4663eb2a43d552b17609a828166862b7c5dba75b425301de772f858"
+    }
+  ],
+  "python_producer_jobs_probe": {
+    "status": 502,
+    "scope": "Candidate run number from release-tag suffix; producing job not independently established by this failed request"
+  },
+  "remaining_gap_ids": [
+    "Y4-V",
+    "Y4-U",
+    "Y4-T"
+  ],
+  "next_action": "Review only the selected 33,210,246-byte Python ZIP statically: original licence/redist materials and file names/hashes versus all 45 held Microsoft files. Do not install or assume unmatched files came from it. Package inspection remains a proposed next increment, not performed.",
+  "inventory_manifest_unchanged": {
+    "path": "packaging/vendor/redistribution/manifest.json",
+    "bytes": 3752,
+    "sha256": "fd524f524d9e543647babfa98b497d7d509d4fcd790ebccad7fdfd75797495f1"
+  },
+  "prior_records": [
+    {
+      "path": "packaging/vendor/redistribution/yt-ms-log-review-20261126/baseline/project-files.json",
+      "bytes": 19805,
+      "sha256": "fa366eff31da8f55ef70c845525a55777a09e4c30bf771b67f8dcd2a7712c83a"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-ms-log-review-20261126/baseline/redistribution-materials.json",
+      "bytes": 86787,
+      "sha256": "ee9f8cecd5e8dfd74522d845e70f6d82ad4918b45201a66446330105057b0b7a"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-ms-log-review-20261126/baseline/yt-dlp-materials.json",
+      "bytes": 52086,
+      "sha256": "11b2d23eaf5f8fea437f79633793e1a68f6ce3919fbc27e2b10a8ddc30063615"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-ms-log-review-20261126/baseline/yt-dlp-microsoft-provenance.json",
+      "bytes": 12786,
+      "sha256": "1577b8f1c688b5a01538292d5e2c0f2fc0ff10987a027d5e13822df22f35d71e"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-ms-log-review-20261126/baseline/yt-dlp-microsoft-runtimes.json",
+      "bytes": 42328,
+      "sha256": "9e27b3b463d4a2bacb50e7ae7cc93bbea2b8cdf1e305bb31011f64673863a411"
+    }
+  ],
+  "limitations": [
+    "No per-DLL VC/SDK/system acquisition paths",
+    "No exact-copy redistribution grant proven by the log",
+    "No SDK, installer, Python package or runtime payload downloaded",
+    "No application tests or GUI checks needed for this evidence-only review",
+    "No application, binary, FFmpeg, Deno or Y1-Y3 changes; no build or release assembly"
+  ]
+}

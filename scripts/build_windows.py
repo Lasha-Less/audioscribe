@@ -3,6 +3,7 @@
 import argparse
 import ast
 import hashlib
+import html
 from importlib import metadata
 import json
 from pathlib import Path, PurePosixPath, PureWindowsPath
@@ -13,6 +14,7 @@ import struct
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from urllib.parse import urlsplit
 import zipfile
 
 
@@ -22,6 +24,13 @@ LICENSE_ROLES = {
     "yt_dlp_corresponding_source", "ffmpeg", "ffmpeg_corresponding_source",
     "ffmpeg_build_recipe", "deno", "deno_third_party",
 }
+# Source inputs are copied unchanged; no collection or licence review happens here.
+SOURCE_ROLES = {
+    "ffmpeg_corresponding_source": ("ffmpeg", "sources"),
+    "ffmpeg_build_recipe": ("ffmpeg", "build-recipes"),
+    "yt_dlp_corresponding_source": ("yt-dlp", "sources"),
+}
+GITHUB_ASSET_LIMIT = 2 * 1024 ** 3  # GitHub requires each asset to be under 2 GiB.
 PACKAGE_ROOTS = {"AudioScribe.exe", "_internal", "tools", "README.md", "dependency-versions.txt", "licenses"}
 FONT_RESOURCES = {
     "audioscribe/resources/fonts/Inter-Regular.ttf": "_internal/audioscribe/resources/fonts/Inter-Regular.ttf",
@@ -183,28 +192,165 @@ def stage_tools(manifest, vendor, destination):
         check_pe64(tool)
 
 
-def stage_licenses(vendor, destination, root=ROOT):
-    """Require reviewed, hash-checked notices and corresponding sources before ZIP assembly.
-
-    Review completeness is a human responsibility; hash checks establish input
-    integrity, not automatic legal compliance. No source archive is substituted
-    for the exact FFmpeg build's complete dependency sources and build recipe.
-    """
+def validate_redistribution(vendor):
+    """Validate every role independently of its eventual program/companion placement."""
     materials = vendor / "redistribution"
     records = json.loads((materials / "manifest.json").read_text(encoding="utf-8"))
     if set(records) != LICENSE_ROLES:
         raise ValueError("Redistribution inventory must cover every required role")
+    unreviewed = [role for role, entry in records.items() if entry["reviewed"] is not True]
+    if unreviewed:
+        raise ValueError("Redistribution material has not been reviewed: " + ", ".join(sorted(unreviewed)))
     for role, entry in records.items():
-        if entry["reviewed"] is not True:
-            raise ValueError(f"Redistribution material has not been reviewed: {role}")
         verify_input(input_path(materials, entry["path"]), entry["sha256"])
+    return records
+
+
+def stage_licenses(vendor, destination, root=ROOT):
+    """Validate all roles, then stage program notices without source archives.
+
+    Review flags still require completeness review; file placement does not
+    waive any role or establish legal compliance from hashes alone.
+    """
+    records = validate_redistribution(vendor)
+    materials = vendor / "redistribution"
     stage_reference_notices(destination, root)
-    for entry in records.values():
+    for role, entry in records.items():
+        if role in SOURCE_ROLES:
+            continue
+        if PurePosixPath(entry["path"]).parts[0] == "sources":
+            raise ValueError(f"Source material cannot be staged as a program notice: {role}")
         source = input_path(materials, entry["path"])
         target = destination / entry["path"]
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, target)
     return records
+
+
+def check_asset_size(path):
+    """Reject an individually oversized GitHub asset without splitting or omitting it."""
+    size = path.stat().st_size
+    if size >= GITHUB_ASSET_LIMIT:
+        raise ValueError(f"Asset cannot fit GitHub's under-2-GiB limit: {path.name} ({size} bytes)")
+    return size
+
+
+def release_reference(release_id, repository_url):
+    """Require a safe release identifier and explicit canonical GitHub repository."""
+    if not isinstance(release_id, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,79}", release_id):
+        raise ValueError("Provide a release ID containing only letters, digits, dots, underscores and hyphens")
+    if not isinstance(repository_url, str):
+        raise ValueError("Provide --repository-url https://github.com/OWNER/REPOSITORY")
+    parsed = urlsplit(repository_url)
+    parts = parsed.path.strip("/").split("/")
+    if (parsed.scheme != "https" or parsed.netloc != "github.com" or parsed.query or parsed.fragment
+            or len(parts) != 2 or any(not re.fullmatch(r"[A-Za-z0-9_-][A-Za-z0-9._-]*", p) for p in parts)):
+        raise ValueError("Repository URL must be https://github.com/OWNER/REPOSITORY")
+    repository = "https://github.com/" + "/".join(parts)
+    return repository, f"{repository}/releases/tag/{release_id}"
+
+
+def stage_companions(vendor, records, destination, release_id):
+    """Copy each required source input to a tool-labelled, byte-identical companion."""
+    destination.mkdir()
+    companions = []
+    for role, (tool, label) in sorted(SOURCE_ROLES.items()):
+        entry = records[role]
+        source = input_path(vendor / "redistribution", entry["path"])
+        verify_input(source, entry["sha256"])
+        suffix = next((s for s in (".tar.xz", ".tar.gz", ".tar.bz2") if source.name.lower().endswith(s)), source.suffix)
+        if not re.fullmatch(r"(?:\.[A-Za-z0-9_-]+)+", suffix):
+            raise ValueError(f"Unsupported companion filename: {source.name}")
+        filename = f"AudioScribe-{release_id}-{tool}-{label}{suffix}"
+        size = source.stat().st_size
+        if size >= GITHUB_ASSET_LIMIT:
+            raise ValueError(f"Asset cannot fit GitHub's under-2-GiB limit: {filename} ({size} bytes)")
+        if PurePosixPath(filename).name != filename:
+            raise ValueError("Unsafe companion filename")
+        target = input_path(destination, filename)
+        if target.exists():
+            raise ValueError(f"Companion filename collision: {filename}")
+        shutil.copyfile(source, target)
+        verify_input(target, entry["sha256"])
+        check_asset_size(target)
+        companions.append({"tool": tool, "filename": filename, "bytes": size, "sha256": entry["sha256"],
+            "components": [{"role": role, "input_path": entry["path"], "bytes": size, "sha256": entry["sha256"]}]})
+    return companions
+
+
+def validate_companions(records, directory, companions):
+    """Require exact role coverage, recorded sizes/hashes and every matching companion."""
+    covered, filenames = set(), set()
+    for asset in companions:
+        filename = asset["filename"]
+        if PurePosixPath(filename).name != filename or filename.casefold() in filenames:
+            raise ValueError("Unsafe or duplicate companion filename")
+        filenames.add(filename.casefold())
+        path = input_path(directory, filename)
+        verify_input(path, asset["sha256"])
+        if check_asset_size(path) != asset["bytes"]:
+            raise ValueError(f"Companion size mismatch: {filename}")
+        for component in asset["components"]:
+            role = component["role"]
+            if role not in SOURCE_ROLES or role in covered:
+                raise ValueError("Unexpected or duplicate companion role")
+            entry = records[role]
+            if (component["input_path"] != entry["path"] or component["sha256"] != entry["sha256"]
+                    or asset["sha256"] != entry["sha256"] or component["bytes"] != asset["bytes"]
+                    or asset["tool"] != SOURCE_ROLES[role][0]):
+                raise ValueError(f"Companion component mapping mismatch: {role}")
+            covered.add(role)
+    if covered != set(SOURCE_ROLES):
+        raise ValueError("Missing required source companions")
+
+
+def write_source_access(program, records, companions, release_id, repository_url, observed=None):
+    """Generate matching-set directions and refresh only our FFmpeg source-location text."""
+    repository, release_page = release_reference(release_id, repository_url)
+    data = {"release_id": release_id, "repository": repository, "release_page": release_page,
+        "program_archive": f"AudioScribe-{release_id}-windows-x64.zip",
+        "publication_verification": "NOT PERFORMED; upload and publish the complete matching set together",
+        "companions": companions,
+        "observed_tool_versions": observed or {},
+        "tool_files": {p.name: sha256(p) for p in sorted((program / "tools").iterdir()) if p.is_file()},
+        "inventory": {role: {"input_path": e["path"], "input_sha256": e["sha256"],
+            "delivery": "companion" if role in SOURCE_ROLES else "program", "program_path": None if role in SOURCE_ROLES else "licenses/" + e["path"]}
+            for role, e in sorted(records.items())}}
+    lines = [f"AudioScribe release {release_id}: matching dependency source assets", "",
+        "Sources are not needed to run AudioScribe. The runnable ZIP excludes source archives.",
+        f"Release page: {release_page}", "Publication/access verification: NOT PERFORMED for this local candidate.",
+        "Publish all companions and the matching program ZIP together on that release page, at no additional source charge.",
+        "Keep matching sources accessible while distributing the corresponding program, including older releases.",
+        "GitHub's automatic repository snapshots are not substitutes for these reviewed dependency-source assets.", "",
+        "Companions (grouped by tool):"]
+    for asset in companions:
+        asset["download_url"] = f"{repository}/releases/download/{release_id}/{asset['filename']}"
+        lines.extend([f"{asset['tool']}: {asset['filename']}", f"  Bytes: {asset['bytes']}", f"  SHA256: {asset['sha256']}",
+            f"  Download: {asset['download_url']}", "  Inventory roles: " + ", ".join(c["role"] for c in asset["components"])])
+    lines.extend(["", "Extract the relevant source archive separately and follow its README, BUILDING instructions and source index.",
+        "Historical in-program source locations inside unchanged archived materials are superseded by this release-specific document.",
+        "For offline sharing, transfer the program ZIP and ALL matching companions together on the same USB drive or other medium.",
+        "Keep these filenames, hashes, notices and directions with the set. The recipient need not extract sources to run the app.",
+        "Source build, independent release verification and modified-library operation are not claimed by assembly.",
+        "No additional restriction is imposed on permitted library modification or debugging."])
+    notice = records["ffmpeg"]
+    path = program / "licenses" / notice["path"]
+    if path.suffix.lower() == ".html":
+        original = path.read_bytes().decode("utf-8")
+        marker = '<section id="our-explanation">'
+        if marker in original:
+            end = original.index("</section>", original.index(marker))
+            prefix, suffix = original[:end], original[end:]
+            paragraph = html.escape(f"For AudioScribe release {release_id}, obtain the matching FFmpeg source companions listed in licenses/SOURCE-ACCESS.txt from {release_page}. Source archives are separate assets, not inside the runnable ZIP. Filenames, byte sizes, SHA-256 hashes and component mappings are in source-access.json. Transfer the program and all companions together for offline sharing. Publication and source rebuild verification are not claimed by local assembly.")
+            prefix, count = re.subn(r"<p><strong>source access:</strong>.*?</p>", "<p><strong>source access:</strong> " + paragraph + "</p>", prefix, count=1, flags=re.S)
+            if count != 1:
+                raise ValueError("Expected our FFmpeg source-access paragraph before rendering")
+            path.write_bytes((prefix + suffix).encode("utf-8"))
+    data["program_notices"] = {role: {"input_sha256": e["sha256"], "program_sha256": sha256(program / "licenses" / e["path"])}
+        for role, e in records.items() if role not in SOURCE_ROLES}
+    (program / "licenses/SOURCE-ACCESS.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (program / "licenses/source-access.json").write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+    return data
 
 
 def stage_reference_notices(destination, root=ROOT):
@@ -238,8 +384,10 @@ def tool_versions(manifest, directory):
     return observed
 
 
-def write_versions(manifest, directory, observed, licenses):
+def write_versions(manifest, directory, observed, licenses, source_access=None):
     """Record tool/font pins and hashes without claiming independent release testing."""
+    if SOURCE_ROLES.keys() & licenses.keys() and source_access is None:
+        raise ValueError("Reviewed source roles require matching companion directions")
     lines = [
         "AudioScribe Windows x64 local build", "Release verification: NOT PERFORMED",
         "Redistribution materials: complete inventory supplied" if licenses else "Redistribution materials: INCOMPLETE; do not redistribute this local build",
@@ -278,18 +426,28 @@ def write_versions(manifest, directory, observed, licenses):
         lines.append(f"Font resource SHA256: {entry['package_path']} {entry['sha256']}")
     for path in sorted((directory / "tools").iterdir()):
         lines.append(f"File SHA256: tools/{path.name} {sha256(path)}")
+    if source_access:
+        lines.extend([f"Release ID: {source_access['release_id']}", "Source directions: licenses/SOURCE-ACCESS.txt"])
     for role, entry in sorted(licenses.items()):
-        lines.append(f"Redistribution: {role} licenses/{entry['path']} {entry['sha256']}")
+        if role in SOURCE_ROLES:
+            asset = next(a for a in source_access["companions"] if any(c["role"] == role for c in a["components"]))
+            lines.append(f"Redistribution source: {role} companion/{asset['filename']} {asset['sha256']}")
+        else:
+            lines.append(f"Redistribution input: {role} {entry['path']} {entry['sha256']}")
+            lines.append(f"Program notice: licenses/{entry['path']} {sha256(directory / 'licenses' / entry['path'])}")
     (directory / "dependency-versions.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def assemble_zip(directory, output):
+def assemble_zip(directory, output, *, package_roots=PACKAGE_ROOTS):
     """Package only the agreed folder layout, rejecting personal files and existing outputs."""
-    if {entry.name for entry in directory.iterdir()} != PACKAGE_ROOTS:
+    if {entry.name for entry in directory.iterdir()} != package_roots:
         raise ValueError("Unexpected program-folder layout")
     files = sorted(path for path in directory.rglob("*") if path.is_file())
     for path in directory.rglob("*"):
         relative = path.relative_to(directory)
+        if (path.name.lower().endswith((".tar", ".tar.xz", ".tar.gz", ".tar.bz2", ".7z", ".crate"))
+                or relative.parts[0] == "licenses" and ("sources" in relative.parts or path.suffix.lower() == ".zip")):
+            raise ValueError("Source archives belong in companion assets, not the program ZIP")
         if path.is_symlink() or any(part in {".git", ".venv", ".venv-build", "downloads", "outputs", "__pycache__"} for part in relative.parts):
             raise ValueError("Personal or development files cannot enter the ZIP")
         if path.name.lower() == "settings.json" or path.name.lower().startswith("cookies") and path.suffix.lower() in {".txt", ".json"}:
@@ -340,26 +498,51 @@ def build(manifest, root=ROOT):
     print(f"Local executable built: {output.parent / 'AudioScribe/AudioScribe.exe'}. No release ZIP created.")
 
 
-def release_zip(manifest, root=ROOT):
-    """Assemble an existing local build only after the redistribution inventory passes checks."""
+def release_zip(manifest, root=ROOT, *, release_id=None, repository_url=None):
+    """Stage a complete matching release set atomically after every inventory role passes."""
+    release_reference(release_id, repository_url)
     program = root / "dist/AudioScribe"
-    output = root / "dist/AudioScribe-windows-x64.zip"
+    output = root / "dist/releases" / release_id
     if not program.is_dir():
         raise ValueError("Build the local executable folder before assembling a release ZIP")
     if output.exists():
-        raise ValueError("Move the existing ZIP aside before assembling another candidate")
+        raise ValueError("Release output already exists; existing assets are never overwritten")
+    (root / "build").mkdir(exist_ok=True)
     with TemporaryDirectory(prefix="release-", dir=root / "build") as temporary:
         staging = Path(temporary)
         licenses = stage_licenses(root / "packaging/vendor", staging / "licenses", root)
+        assets = staging / "assets"
+        companions = stage_companions(root / "packaging/vendor", licenses, assets, release_id)
         candidate = staging / "AudioScribe"
-        shutil.copytree(program, candidate)
-        shutil.copytree(staging / "licenses", candidate / "licenses", dirs_exist_ok=True)
+        # Only skip the old top-level licence tree, not embedded runtime licences.
+        shutil.copytree(program, candidate, ignore=lambda directory, names: ["licenses"] if Path(directory) == program else [])
+        shutil.copytree(staging / "licenses", candidate / "licenses")
+        shutil.copyfile(root / "README.md", candidate / "README.md")
+        source_names = {PurePosixPath(licenses[r]["path"]).name.casefold() for r in SOURCE_ROLES}
+        source_names.update(a["filename"].casefold() for a in companions)
+        if any(p.name.casefold() in source_names for p in candidate.rglob("*") if p.is_file()):
+            raise ValueError("A stale source companion is present in the program tree")
         check_font_resources(manifest, candidate, packaged=True)
         observed = tool_versions(manifest, candidate / "tools")
-        write_versions(manifest, candidate, observed, licenses)
-        assemble_zip(candidate, output)
-        output.with_suffix(".zip.sha256").write_text(f"{sha256(output)}  {output.name}\n", encoding="ascii")
-    print(f"Candidate ZIP created: {output.name}; independent release verification remains pending.")
+        source_access = write_source_access(candidate, licenses, companions, release_id, repository_url, observed)
+        write_versions(manifest, candidate, observed, licenses, source_access)
+        program_zip = assets / source_access["program_archive"]
+        assemble_zip(candidate, program_zip)
+        program_record = {"filename": program_zip.name, "bytes": check_asset_size(program_zip), "sha256": sha256(program_zip)}
+        # Recheck the exact companions after ZIP creation and before exposing any outputs.
+        validate_companions(licenses, assets, companions)
+        release_record = {"release_id": release_id, "program": program_record, "companions": companions,
+            "release_page": source_access["release_page"], "publication_verification": "NOT PERFORMED",
+            "source_completeness": "All declared inventory inputs reviewed and hash-checked; no new completeness claim from assembly"}
+        (assets / "RELEASE-ASSETS.json").write_text(json.dumps(release_record, indent=2) + "\n", encoding="utf-8")
+        lines = [f"{a['sha256']}  {a['filename']}" for a in [program_record, *companions]]
+        (assets / "SHA256SUMS.txt").write_text("\n".join(lines) + "\n", encoding="ascii")
+        for path in assets.iterdir():
+            check_asset_size(path)
+        output.parent.mkdir(parents=True, exist_ok=True)
+        assets.rename(output)
+    print(f"Candidate release set created: {output}; publish the matching set together. Independent release verification remains pending.")
+    return output
 
 
 def main():
@@ -369,12 +552,45 @@ def main():
     mode.add_argument("--check", action="store_true", help="Validate configuration only; no binaries or build required")
     mode.add_argument("--build", action="store_true", help="Build a local executable folder only, using verified inputs")
     mode.add_argument("--release-zip", action="store_true", help="Assemble the local build only after redistribution review passes")
+    parser.add_argument("--release-id", help="Version/tag for the matching program and companion assets")
+    parser.add_argument("--repository-url", help="Canonical https://github.com/OWNER/REPOSITORY for source directions")
+    parser.add_argument("--profile", choices=("full-bundle", "app-only"), default="full-bundle")
+    parser.add_argument("--workspace", type=Path, help="Fresh app-only workspace under packaging/vendor")
     arguments = parser.parse_args()
+    if arguments.profile == "app-only":
+        import runpy
+        profile = runpy.run_path(str(ROOT / "scripts/app_only_packaging.py"))
+        # Tool artifact records/files are deliberately outside this profile's requirements.
+        manifest = json.loads((ROOT / "packaging/dependencies.json").read_bytes())
+        if manifest["python"]["version"] != "3.14.5" or manifest["target"] != "Windows 11 x64":
+            raise ValueError("Unexpected app-only Python or Windows target")
+        expected_lock = "".join(f"{e['name']}=={e['version']} --hash=sha256:{e['sha256']}\n"
+                                for e in manifest["build_packages"])
+        if (ROOT / "packaging/requirements-build.txt").read_text(encoding="utf-8") != expected_lock:
+            raise ValueError("App-only build requirements differ from the pinned records")
+        profile["inventory"]()
+        check_font_resources(manifest, ROOT)
+        if arguments.build:
+            if arguments.workspace is None:
+                parser.error("--profile app-only --build requires --workspace")
+            check_build_host(manifest)
+            profile["build"](arguments.workspace)
+        elif arguments.release_zip:
+            if arguments.workspace is None:
+                parser.error("App-only release requires --workspace")
+            release_reference(arguments.release_id, arguments.repository_url)
+            output = ROOT / "dist/releases" / arguments.release_id / "AudioScribe-windows-x64-app-only.zip"
+            # Approval gate runs before creating even an empty release output directory.
+            profile["public_gate"](profile["inventory"]())
+            profile["release"](arguments.workspace, output)
+        else:
+            print("App-only component inventory valid. Public release approvals remain separate; no tools required.")
+        return
     manifest = check_configuration()
     if arguments.build:
         build(manifest)
     elif arguments.release_zip:
-        release_zip(manifest)
+        release_zip(manifest, release_id=arguments.release_id, repository_url=arguments.repository_url)
     else:
         print("Packaging configuration valid. Tool binaries and redistribution inputs remain unverified until supplied and checked.")
 

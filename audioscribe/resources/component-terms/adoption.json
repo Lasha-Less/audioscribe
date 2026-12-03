@@ -1,0 +1,17 @@
+{
+  "agreement_sha256": "ce091c10493bef78040bc8e46e69ffee0856e6e80ab5e2b33f9f0806265b2959",
+  "bytes": 2341,
+  "label": "AudioScribe-authored wording adopted by explicit project decision; not Microsoft-issued terms or a guarantee of legal sufficiency",
+  "basis": {
+    "Visual Studio Community 2022": [
+      "4: functionality, redistribution, recipients, restrictions",
+      "7: ownership/reserved rights, notices, technical limits, reverse engineering",
+      "10: export",
+      "13: warranty",
+      "14: damages; subject to nonwaivable applicable-law rights"
+    ],
+    "Python Windows notice": "https://github.com/python/cpython/blob/v3.14.5/PC/crtlicense.txt"
+  },
+  "source": "user-adopted agreement, unchanged wording",
+  "overall_release_ready": false
+}

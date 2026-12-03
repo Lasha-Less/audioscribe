@@ -1,0 +1,21 @@
+{
+  "core.autocrlf": true,
+  "tree": "dcd270f4530fe85d466271380e280d7f2d4a1afc",
+  "snapshot_files": 219,
+  "pending_untracked_files_included": 152,
+  "pinned_inputs_byte_identical": 44,
+  "original_working_files_unchanged": 219,
+  "original_index_unchanged": true,
+  "commits_created": 0,
+  "checkout": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\review-fixes-20261203\\checkout-verified",
+  "checkout_inventory_and_resource_hashes": "passed",
+  "existing_rc1_reviewed_manifest_binding": "passed",
+  "rc1_files_verified": 1027,
+  "existing_artifact_hashes_unchanged": {
+    "dist/release-candidates/20261203-rc1/AudioScribe-windows-x64-app-only-20261203-rc1.zip": "84c4723bdb60f70e658d5df31606c27a32cfd4d2d909f59707fd61cbf5ee3a2a",
+    "dist/release-candidates/20261203-rc1/program-files.json": "d372c65384f062337c93bd0c300efab7cb5f25046a9581105aecf6de7ecd8054",
+    "dist/private-tests/20261127/AudioScribe-windows-x64-private-test-20261127.zip": "6c63f9775c861a9e6b506b349e58e2d531d005a638a63d8de509f962e3bd3247"
+  },
+  "release_approval": "still pending; not granted",
+  "functional_manual_download_or_font_checks": "not performed"
+}

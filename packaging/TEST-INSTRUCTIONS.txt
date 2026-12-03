@@ -1,0 +1,37 @@
+AudioScribe - PRIVATE WINDOWS 11 TEST (not a public release)
+
+Please keep this first test limited to startup, appearance and missing-tool checks.
+Do not install Python, programming tools, Inter fonts or downloader tools for this
+test. Do not install prerequisites to try to fix a failure; report what happens.
+No actual media download is expected. External tools are deliberately absent.
+The separate TOOL-SETUP.md guide describes later tool setup; do not do that yet.
+
+1. Save the ZIP to your PC. Right-click it and use Extract All. Keep the complete
+   extracted AudioScribe folder together; do not run the program inside the ZIP.
+2. Open AudioScribe.exe from that extracted folder.
+3. Report or screenshot any Windows warning/error exactly as shown. Do not disable
+   security settings or bypass a warning to continue. If blocked, stop and report.
+4. Review the Microsoft component conditions. Open Third-party licences and use
+   its selector to read full documents. Reading licences must not accept the
+   conditions. Agree only if you choose to, then inspect the main window and
+   Settings. Check text, fonts, spacing, scrolling and right-click text menus.
+   Cancel any Settings edits. AudioScribe's own MIT licence is in LICENSE;
+   third-party licences and Microsoft-specific conditions remain separate.
+5. Enter a public YouTube video URL and click Download without adding any tools.
+   Expect yt-dlp.exe, ffmpeg.exe, ffprobe.exe and deno.exe all reported missing,
+   with the tools folder beside your extracted executable and setup instructions.
+   No download should start. Check that Results text can be selected and copied.
+6. Close and reopen the same extracted program. If you agreed in step 4 and saving
+   succeeded, the agreement should be remembered. If you declined/closed it, the
+   main window should not have opened and the agreement should appear next time.
+7. Send screenshots and a short description of what passed or failed. Note your
+   Windows version and whether Python, programming tools or Inter were ALREADY
+   installed before this test. "Not sure" is a valid answer. Avoid including
+   private information in screenshots; no cookies/passwords are needed.
+
+Acceptance is saved on your own PC at:
+  %LOCALAPPDATA%\AudioScribe\component-terms.json
+Download preferences, if explicitly saved with Apply, use settings.json in that
+same folder. No preaccepted consent or personal settings are supplied in this ZIP.
+Keep the program folder intact. This is a private test, not release approval or
+a claim that independent Windows/font verification has already passed.

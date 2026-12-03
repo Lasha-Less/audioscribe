@@ -1,0 +1,50 @@
+Microsoft components
+
+AudioScribe’s Windows package includes Microsoft runtime code. The
+following conditions apply only to that code, not to AudioScribe,
+Python or other separately licensed components.
+
+Microsoft retains ownership of its code and reserves rights not
+expressly granted. You must:
+
+- Preserve Microsoft’s and its suppliers’ notices.
+- Respect technical limitations in the Microsoft code.
+- Not reverse engineer, decompile, disassemble or attempt to derive
+  its source, except where applicable law or applicable third-party
+  licensing terms permit or require otherwise.
+- Not use Microsoft’s code unlawfully or include it in malicious or
+  deceptive programs.
+- Not use Microsoft trademarks to suggest Microsoft created or
+  endorses your application.
+- Distribute the components only for Microsoft operating systems,
+  runtime technologies or application platforms.
+- Comply with applicable export laws, including restrictions on
+  destinations, end users and end use.
+
+If you redistribute these components, do so as part of an application
+with substantial functionality, preserve the accompanying notices
+and conditions, and require subsequent recipients to agree to the
+applicable protections. Do not redistribute preview, prerelease or
+beta Microsoft runtimes. Do not modify or distribute Microsoft source
+code under conditions requiring its disclosure or granting others
+modification rights.
+
+Warranty and liability
+
+Microsoft’s components are provided “as-is.” Microsoft gives no express
+warranties, guarantees or conditions. To the extent permitted by
+applicable law, Microsoft excludes implied warranties of
+merchantability, fitness for a particular purpose and non-infringement.
+
+To the extent permitted by applicable law, recovery from Microsoft
+and its suppliers is limited to direct damages up to US $5. Other
+damages, including consequential damages, lost profits, special,
+indirect or incidental damages, are excluded. These limitations apply
+regardless of the legal basis of the claim and even if Microsoft knew
+of the possibility of damages.
+
+These exclusions and limitations do not override rights or liabilities
+that applicable law does not allow to be excluded or limited.
+
+Other components remain governed by their own licences. Nothing here
+restricts rights granted over those components.

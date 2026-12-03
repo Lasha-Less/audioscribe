@@ -1,0 +1,276 @@
+{
+  "version": "review-v1",
+  "date": "2026-11-26",
+  "status": "proposal only; not consumed by builder",
+  "overall_release_ready": false,
+  "VC_TERMS_closed": false,
+  "method": "one explicit first-launch agree/exit choice; original full local notice; independent notice access; offline-capable; no implementation",
+  "source_of_terms": "CPython v3.14.5 PC/crtlicense.txt, unchanged",
+  "new_authored_restrictions": false,
+  "notices": [
+    {
+      "path": "packaging/notices/app-only/python/LICENSE-installed.txt",
+      "bytes": 35407,
+      "sha256": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68",
+      "proposed_package_path": "licenses/third-party/python/LICENSE-installed.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/INCORPORATED-SOFTWARE-3.14.5.rst",
+      "bytes": 57595,
+      "sha256": "c695d550b135e53e38807e76496d1db17d22c40e461d1f3f354c86188d3305dd",
+      "proposed_package_path": "licenses/third-party/python/INCORPORATED-SOFTWARE-3.14.5.rst",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/OpenSSL-3.0.20-LICENSE.txt",
+      "bytes": 10175,
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+      "proposed_package_path": "licenses/third-party/python/OpenSSL-3.0.20-LICENSE.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/zlib-ng-2.2.4-LICENSE.md",
+      "bytes": 867,
+      "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee",
+      "proposed_package_path": "licenses/third-party/python/zlib-ng-2.2.4-LICENSE.md",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/HACL-project-APACHE.txt",
+      "bytes": 11356,
+      "sha256": "c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851",
+      "proposed_package_path": "licenses/third-party/python/HACL-project-APACHE.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/libffi-3.4.4-LICENSE.txt",
+      "bytes": 1132,
+      "sha256": "2c9c2acb9743e6b007b91350475308aee44691d96aa20eacef8e199988c8c388",
+      "proposed_package_path": "licenses/third-party/python/libffi-3.4.4-LICENSE.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/XZ-5.2.5-COPYING.txt",
+      "bytes": 2775,
+      "sha256": "bcb02973ef6e87ea73d331b3a80df7748407f17efdb784b61b47e0e610d3bb5c",
+      "proposed_package_path": "licenses/third-party/python/XZ-5.2.5-COPYING.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/mpdecimal-4.0.0-COPYRIGHT.txt",
+      "bytes": 1285,
+      "sha256": "2713324211652ce4a60e6e21e54f9dc3004299e591b0933a352f1a89c5fb53c2",
+      "proposed_package_path": "licenses/third-party/python/mpdecimal-4.0.0-COPYRIGHT.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/HACL-generated-MIT-header.txt",
+      "bytes": 1206,
+      "sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993",
+      "proposed_package_path": "licenses/third-party/python/HACL-generated-MIT-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/KaRaMeL-header.txt",
+      "bytes": 124,
+      "sha256": "22934ce5b6c29f9309702605b886ad3c8b5c04a6a4b9d6510a4de21084de641b",
+      "proposed_package_path": "licenses/third-party/python/KaRaMeL-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/zlib-1.3.1-header.txt",
+      "bytes": 1106,
+      "sha256": "9f28c023523b6d94d0d0e35e0660a783362089ef22d55aae9c5a4b4eac01cc02",
+      "proposed_package_path": "licenses/third-party/python/zlib-1.3.1-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/stdlib/tarfile-notice.txt",
+      "bytes": 1395,
+      "sha256": "48dfd06d6107f2893d92df38c8b7fd58ad530c9f8785e75e36406e43b89fbc5b",
+      "proposed_package_path": "licenses/third-party/python/stdlib/tarfile-notice.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/stdlib/logging-notice.txt",
+      "bytes": 1001,
+      "sha256": "abc412858619646a3039fa479cfa6971f4cd46116d248809d6edc9a0c7d7c787",
+      "proposed_package_path": "licenses/third-party/python/stdlib/logging-notice.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/stdlib/simpledialog-notice.txt",
+      "bytes": 210,
+      "sha256": "6b54fe58201377767ea4b3f24d9cb483ab50ac1889e621c9c40aa6e70a932527",
+      "proposed_package_path": "licenses/third-party/python/stdlib/simpledialog-notice.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/stdlib/Secret-Labs-SRE-notice.txt",
+      "bytes": 514,
+      "sha256": "cd97a0c65f2b7e663844fe97ad33838b82ce06f2574c63c1b9269696f0820173",
+      "proposed_package_path": "licenses/third-party/python/stdlib/Secret-Labs-SRE-notice.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/python/stdlib/platform-notice.txt",
+      "bytes": 1072,
+      "sha256": "19acf13932b025d7ed14f7205ad074d2bf0134a321eb2969e3799ac97368fa9d",
+      "proposed_package_path": "licenses/third-party/python/stdlib/platform-notice.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/tcl-tk/TCL-TK-8.6.15-NOTICES.txt",
+      "bytes": 4584,
+      "sha256": "d1321683ff3dc362d8c5c9876d5c7482c595782e224e37b97c243f842f4fadd3",
+      "proposed_package_path": "licenses/third-party/tcl-tk/TCL-TK-8.6.15-NOTICES.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/tcl-tk/LibTomMath-LICENSE.txt",
+      "bytes": 1257,
+      "sha256": "2fa64b163659f41965c9815882a8296d3d03ff546b76153e11445f9bdecf955a",
+      "proposed_package_path": "licenses/third-party/tcl-tk/LibTomMath-LICENSE.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/tcl-tk/Tango-CC-BY-SA-3.0.txt",
+      "bytes": 22240,
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+      "proposed_package_path": "licenses/third-party/tcl-tk/Tango-CC-BY-SA-3.0.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/tcl-tk/Tango-original-header.txt",
+      "bytes": 443,
+      "sha256": "f79ead5544e5b22b9cfecbe8d2f1585c23f1967f330f8ee7176b7ae06d1b7077",
+      "proposed_package_path": "licenses/third-party/tcl-tk/Tango-original-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/tcl-tk/Tcl-logo-upstream-README.txt",
+      "bytes": 322,
+      "sha256": "2695adff8e900c31b4d86414d22b8a49d6dd865ca3dd99678fa355cdc46093a8",
+      "proposed_package_path": "licenses/third-party/tcl-tk/Tcl-logo-upstream-README.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/pyinstaller/COPYING-6.22.3.txt",
+      "bytes": 32604,
+      "sha256": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+      "proposed_package_path": "licenses/third-party/pyinstaller/COPYING-6.22.3.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/pyinstaller/pyiboot01_bootstrap-header.txt",
+      "bytes": 507,
+      "sha256": "0877a8f7ef61a3fbea88c0e3ae97150f2115d481024b52e0cb90bab7e7b94995",
+      "proposed_package_path": "licenses/third-party/pyinstaller/pyiboot01_bootstrap-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/pyinstaller/pyimod01_archive-header.txt",
+      "bytes": 507,
+      "sha256": "0877a8f7ef61a3fbea88c0e3ae97150f2115d481024b52e0cb90bab7e7b94995",
+      "proposed_package_path": "licenses/third-party/pyinstaller/pyimod01_archive-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/pyinstaller/pyimod02_importers-header.txt",
+      "bytes": 507,
+      "sha256": "0877a8f7ef61a3fbea88c0e3ae97150f2115d481024b52e0cb90bab7e7b94995",
+      "proposed_package_path": "licenses/third-party/pyinstaller/pyimod02_importers-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/pyinstaller/pyimod03_ctypes-header.txt",
+      "bytes": 480,
+      "sha256": "23ac3438affd4e41c9f9fe9f932ddc1b2e7ae8f3f85689b5deaddbf80f75258c",
+      "proposed_package_path": "licenses/third-party/pyinstaller/pyimod03_ctypes-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/pyinstaller/pyimod04_pywin32-header.txt",
+      "bytes": 526,
+      "sha256": "c133e96774591c3911b640668749a26664076a5f9dd6ea4fe2ece97c7f565702",
+      "proposed_package_path": "licenses/third-party/pyinstaller/pyimod04_pywin32-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/pyinstaller/pyi_rth_inspect-header.txt",
+      "bytes": 471,
+      "sha256": "414a1ce7d2526b33df4a6651fbed21b0666431612101d5048a26b1cd1f7f2de5",
+      "proposed_package_path": "licenses/third-party/pyinstaller/pyi_rth_inspect-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/pyinstaller/pyi_rth__tkinter-header.txt",
+      "bytes": 471,
+      "sha256": "d4bbeb556799e743c51dc7ff059aa25dc0f2648c2bf0da994b6d952e04442561",
+      "proposed_package_path": "licenses/third-party/pyinstaller/pyi_rth__tkinter-header.txt",
+      "original_upstream_text_unchanged": true
+    },
+    {
+      "path": "packaging/notices/app-only/fonts/Inter-OFL.txt",
+      "bytes": 4380,
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "proposed_package_path": "licenses/third-party/fonts/Inter-OFL.txt",
+      "original_upstream_text_unchanged": true
+    }
+  ],
+  "additional_original_Microsoft_conditions": {
+    "path": "packaging/drafts/upstream/Python-3.14.5-Windows-CRT-NOTICE.txt",
+    "bytes": 1738,
+    "sha256": "3c71b3ae243121f6f227374cd1ef7c59ed07b1969b330d0e947f91a3a1b3fd73",
+    "origin": "https://github.com/python/cpython/blob/v3.14.5/PC/crtlicense.txt",
+    "held_original": "packaging/vendor/app-vc-terms-review-20261126/python-3.14.5-crtlicense.txt",
+    "proposed_package_path": "licenses/microsoft/Python-3.14.5-Windows-CRT-NOTICE.txt"
+  },
+  "authored_review_documents": [
+    {
+      "path": "packaging/drafts/MICROSOFT-COMPONENT-TERMS.proposed.md",
+      "bytes": 2555,
+      "sha256": "31f4d05c2cb1948dd129a50189068cf28c95c966ed70eda1e590f7509f3e9ca4"
+    },
+    {
+      "path": "packaging/drafts/NOTICE-PRESENTATION.proposed.md",
+      "bytes": 10042,
+      "sha256": "0e573dbc67632063b724914f27dbc41e7207033ca362c1eb786a6e5e1c1a4b9b"
+    },
+    {
+      "path": "packaging/drafts/THIRD-PARTY-NOTICES.proposed.md",
+      "bytes": 3502,
+      "sha256": "c5f0d21403a9430481f48d1c96032a7e75c9c7546f1200ca41cbda24accf7fc7"
+    }
+  ],
+  "archived_previous_draft": {
+    "path": "packaging/vendor/notice-presentation-review-20261126/MICROSOFT-COMPONENT-TERMS.previous.md",
+    "bytes": 4247,
+    "sha256": "7becabac94abf7d3507c81883f2c10618a33c6f93ae2f5e27b8588fabf6bddf4"
+  },
+  "primary_presentation_guidance": [
+    "https://learn.microsoft.com/en-us/windows/win32/msi/licenseagreement-dialog",
+    "https://learn.microsoft.com/en-us/windows/win32/uxguide/exper-setup"
+  ],
+  "provenance_limit": "Microsoft installation-UX pattern adapted for first-launch ZIP; not a legally approved AudioScribe contract. Existing runtime EULA not transplanted.",
+  "specific_unmet_conditions": [
+    "Approve content as satisfying applicable Microsoft protective-terms/grant conditions; current sources do not establish original notice alone is sufficient for all included Microsoft code.",
+    "Approve and later implement/test presentation and fresh notice inclusion; no requirement completes merely from documents."
+  ],
+  "verification": {
+    "all_original_notice_bytes_unchanged": true,
+    "full_Python_license_still_supplied": true,
+    "local_review_links_checked": 14,
+    "preservation": {
+      "dist/AudioScribe": 1019,
+      "packaging/vendor/gui-ucrt-experiment-20261126": 1978,
+      "packaging/vendor/gui-eps-ucrt-candidate-20261126": 1022,
+      "packaging/notices/app-only": 32
+    },
+    "original_spec_and_release_manifest_unchanged": true,
+    "no_UI_or_acceptance_state_implemented": true,
+    "no_tests_or_builds_run": true,
+    "new_binary_source_downloads": 0
+  }
+}

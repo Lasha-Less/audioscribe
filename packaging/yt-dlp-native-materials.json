@@ -1,0 +1,2713 @@
+{
+  "review_date": "2026-11-25",
+  "scope": "Y3 only: CPython 3.14.10 and curl-impersonate 2.3.1 Windows x64 native inputs",
+  "Y3_complete": true,
+  "status": "Bounded native source/build-instruction mapping with explicitly labelled, statically checked OpenSSL reconstruction",
+  "components": [
+    {
+      "consumer": "python",
+      "component": "bzip2",
+      "version": "1.0.8",
+      "archive": {
+        "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/bzip2-1.0.8",
+        "path": "yt-dlp-sources/cpython-bzip2-1.0.8.tar.gz",
+        "bytes": 818771,
+        "sha256": "ab8d1b0cc087c20d4c32c0e4fcf7d0c733a95da12cedc6d63b3f0a9af07427e2",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-bzip2-1.0.8.tar.gz"
+      },
+      "recipe": "_bz2.vcxproj",
+      "destination": "bzip2-1.0.8",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "python",
+      "component": "libffi",
+      "version": "3.4.4",
+      "archive": {
+        "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/libffi-3.4.4",
+        "path": "yt-dlp-sources/cpython-libffi-3.4.4.tar.gz",
+        "bytes": 1375889,
+        "sha256": "9d802681adfea27d84cae0487a785fb9caa925bdad44c401b364c59ab2b8edda",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-libffi-3.4.4.tar.gz"
+      },
+      "recipe": "prepare_libffi.bat + libffi.props",
+      "destination": "libffi-3.4.4",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "python",
+      "component": "OpenSSL",
+      "version": "3.5.9",
+      "archive": {
+        "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/openssl-3.5.9",
+        "path": "yt-dlp-sources/cpython-openssl-3.5.9.tar.gz",
+        "bytes": 53469014,
+        "sha256": "d6cf0d9a651f25fe506f6b3dc133a80b9b79a0bc565f570dcf8fdbd597551485",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-openssl-3.5.9.tar.gz"
+      },
+      "recipe": "Historical x64 project plus explicit LICENSE.txt copy correction; packaging/openssl-reconstruction/",
+      "destination": "openssl-3.5.9",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "Source/build-instruction mapping complete using labelled reconstruction; unexecuted"
+    },
+    {
+      "consumer": "python",
+      "component": "SQLite",
+      "version": "3.50.4.0",
+      "archive": {
+        "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/sqlite-3.50.4.0",
+        "path": "yt-dlp-sources/cpython-sqlite-3.50.4.0.tar.gz",
+        "bytes": 2845090,
+        "sha256": "fb5ab81f27612b0a7b4861ba655906c76dc85ee969e7a4905d2075aff931e8d0",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-sqlite-3.50.4.0.tar.gz"
+      },
+      "recipe": "sqlite3.vcxproj + _sqlite3.vcxproj",
+      "destination": "sqlite-3.50.4.0",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "python",
+      "component": "XZ/liblzma",
+      "version": "5.2.5",
+      "archive": {
+        "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/xz-5.2.5",
+        "path": "yt-dlp-sources/cpython-xz-5.2.5.tar.gz",
+        "bytes": 1744796,
+        "sha256": "a15c168e39e87d750c3dc766edc7f19bdda57dacf01e509678467eace91ad282",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-xz-5.2.5.tar.gz"
+      },
+      "recipe": "liblzma.vcxproj + _lzma.vcxproj",
+      "destination": "xz-5.2.5",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "python",
+      "component": "zlib-ng",
+      "version": "2.2.4",
+      "archive": {
+        "source": "https://codeload.github.com/python/cpython-source-deps/tar.gz/refs/tags/zlib-ng-2.2.4",
+        "path": "yt-dlp-sources/cpython-zlib-ng-2.2.4.tar.gz",
+        "bytes": 2415819,
+        "sha256": "00bbd88709bc416cb96160ab61d3e1c8f76e106799af7328d0fe434dc7dd5004",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/cpython-zlib-ng-2.2.4.tar.gz"
+      },
+      "recipe": "zlib-ng.vcxproj + pythoncore.vcxproj",
+      "destination": "zlib-ng-2.2.4",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "python",
+      "component": "zstd",
+      "version": "1.5.7",
+      "archive": {
+        "source": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz",
+        "path": "yt-dlp-sources/curl-zstd-1.5.7.tar.gz",
+        "bytes": 2434947,
+        "sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-zstd-1.5.7.tar.gz"
+      },
+      "recipe": "_zstd.vcxproj",
+      "destination": "zstd-1.5.7",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "python",
+      "component": "mpdecimal",
+      "version": "4.0.0",
+      "archive": {
+        "path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/cpython-mpdecimal-4.0.0.zip",
+        "origin": "https://github.com/python/cpython-source-deps/archive/mpdecimal-4.0.0.zip",
+        "bytes": 406042,
+        "sha256": "270f5fbee4cc02f6ebe28d5be9c4e1268696bff9ead14d1e7f674e2eef759a07",
+        "source": "https://github.com/python/cpython-source-deps/archive/mpdecimal-4.0.0.zip",
+        "local_path": "packaging/vendor/redistribution/yt-mpdecimal-source-20261125/cpython-mpdecimal-4.0.0.zip"
+      },
+      "recipe": "_decimal.vcxproj; completed Y2",
+      "destination": "mpdecimal-4.0.0",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "python",
+      "component": "Expat",
+      "version": "2.9.0",
+      "archive": {
+        "source": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+        "path": "Python-3.14.10.tar.xz",
+        "bytes": 24240392,
+        "sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz"
+      },
+      "recipe": "pyexpat.vcxproj",
+      "destination": "Modules/expat (inside Python source)",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "curl",
+      "component": "curl",
+      "version": "curl-8_23_0",
+      "archive": {
+        "source": "https://codeload.github.com/curl/curl/tar.gz/refs/tags/curl-8_23_0",
+        "path": "yt-dlp-sources/curl-curl-8_23_0.tar.gz",
+        "bytes": 3750602,
+        "sha256": "d0605d5883124ef5ae64c6d2b307e1417c482b362583b57491fdf37d9a99a792",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-curl-8_23_0.tar.gz"
+      },
+      "recipe": "CMake curl project + curl.patch",
+      "destination": "curl",
+      "patch": {
+        "component": "curl",
+        "archive": "curl-curl-8_23_0.tar.gz",
+        "patch_path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/curl.patch",
+        "patch_sha256": "2cc4d85163ab1c5d910f97b9c6d3d6488b1707e456855177cf0b9a84017753c3",
+        "command": [
+          "C:\\Program Files\\Git\\cmd\\git.EXE",
+          "-c",
+          "core.autocrlf=false",
+          "apply",
+          "--check",
+          "--no-index",
+          "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\redistribution\\yt-native-map-20261125\\recipes\\curl-impersonate-2.3.1\\patches\\curl.patch"
+        ],
+        "cwd": "packaging/vendor/redistribution/yt-native-map-20261125/patch-check/curl",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "existing_target_files": [
+          "CMakeLists.txt",
+          "Makefile.am",
+          "configure.ac",
+          "curl-config.in",
+          "docs/CMakeLists.txt",
+          "docs/Makefile.am",
+          "docs/SSLCERTS.md",
+          "docs/cmdline-opts/ca-native.md",
+          "docs/libcurl/curl_easy_getinfo.md",
+          "docs/libcurl/opts/CURLOPT_SSL_OPTIONS.md",
+          "docs/libcurl/opts/Makefile.inc",
+          "docs/libcurl/symbols-in-versions",
+          "docs/wcurl.md",
+          "include/curl/curl.h",
+          "include/curl/curlver.h",
+          "include/curl/easy.h",
+          "include/curl/typecheck-gcc.h",
+          "include/curl/websockets.h",
+          "lib/CMakeLists.txt",
+          "lib/Makefile.am",
+          "lib/Makefile.inc",
+          "lib/cf-ip-happy.c",
+          "lib/cf-setup.c",
+          "lib/cf-socket.c",
+          "lib/cookie.c",
+          "lib/cookie.h",
+          "lib/dynhds.c",
+          "lib/dynhds.h",
+          "lib/easy.c",
+          "lib/easyoptions.c",
+          "lib/getinfo.c",
+          "lib/getinfo.h",
+          "lib/http.c",
+          "lib/http2.c",
+          "lib/http2.h",
+          "lib/libcurl.def",
+          "lib/mime.c",
+          "lib/mime.h",
+          "lib/multi.c",
+          "lib/protocol.c",
+          "lib/setopt.c",
+          "lib/socks.c",
+          "lib/socks.h",
+          "lib/transfer.c",
+          "lib/transfer.h",
+          "lib/url.c",
+          "lib/urldata.h",
+          "lib/vdns/cf-dns.c",
+          "lib/version.c",
+          "lib/vquic/cf-ngtcp2-cmn.c",
+          "lib/vquic/cf-ngtcp2-cmn.h",
+          "lib/vquic/cf-ngtcp2-proxy.c",
+          "lib/vquic/cf-ngtcp2.c",
+          "lib/vquic/cf-quiche.c",
+          "lib/vquic/vquic-tls.c",
+          "lib/vquic/vquic-tls.h",
+          "lib/vquic/vquic.c",
+          "lib/vtls/openssl.c",
+          "lib/vtls/vtls.c",
+          "lib/vtls/vtls.h",
+          "lib/vtls/vtls_config.c",
+          "lib/vtls/vtls_config.h",
+          "lib/vtls/vtls_int.h",
+          "lib/vtls/vtls_scache.c",
+          "lib/vtls/vtls_scache.h",
+          "lib/vtls/wolfssl.c",
+          "lib/ws.c",
+          "lib/ws.h",
+          "libcurl.pc.in",
+          "m4/curl-compilers.m4",
+          "scripts/Makefile.am",
+          "scripts/singleuse.pl",
+          "scripts/wcurl",
+          "src/CMakeLists.txt",
+          "src/Makefile.am",
+          "src/config2setopts.c",
+          "src/tool_cfgable.c",
+          "src/tool_cfgable.h",
+          "src/tool_getparam.c",
+          "src/tool_getparam.h",
+          "src/tool_help.c",
+          "src/tool_listhelp.c",
+          "src/tool_paramhlp.c",
+          "src/tool_setopt.c"
+        ]
+      },
+      "changes": "Original indexed patch applied by CMake -p1",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "curl",
+      "component": "BoringSSL",
+      "version": "156c7b75ae9b8c3b3f847acf264f17594c3859fb",
+      "archive": {
+        "source": "https://codeload.github.com/google/boringssl/tar.gz/156c7b75ae9b8c3b3f847acf264f17594c3859fb",
+        "path": "yt-dlp-sources/curl-boringssl-156c7b7.tar.gz",
+        "bytes": 74515087,
+        "sha256": "4cbd70611e6400616fd5a58f42e19e7bafd568c674ecb3a6418c43ae1e3ac93b",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-boringssl-156c7b7.tar.gz"
+      },
+      "recipe": "CMake boringssl project + boringssl.patch",
+      "destination": "boringssl",
+      "patch": {
+        "component": "boringssl",
+        "archive": "curl-boringssl-156c7b7.tar.gz",
+        "patch_path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/boringssl.patch",
+        "patch_sha256": "c8852fe2814b8f75d150af9c5c2edc6e2fc42b53b6329e2c01699377fe44c795",
+        "command": [
+          "C:\\Program Files\\Git\\cmd\\git.EXE",
+          "-c",
+          "core.autocrlf=false",
+          "apply",
+          "--check",
+          "--no-index",
+          "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\redistribution\\yt-native-map-20261125\\recipes\\curl-impersonate-2.3.1\\patches\\boringssl.patch"
+        ],
+        "cwd": "packaging/vendor/redistribution/yt-native-map-20261125/patch-check/boringssl",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "existing_target_files": [
+          "CMakeLists.txt",
+          "crypto/cipher/e_tls.cc",
+          "crypto/fipsmodule/ec/p256_test.cc",
+          "crypto/rand/windows.cc",
+          "include/openssl/aead.h",
+          "include/openssl/nid.h",
+          "include/openssl/ssl.h",
+          "include/openssl/target.h",
+          "include/openssl/tls1.h",
+          "ssl/extensions.cc",
+          "ssl/handshake_client.cc",
+          "ssl/internal.h",
+          "ssl/ssl_cipher.cc",
+          "ssl/ssl_key_share.cc",
+          "ssl/ssl_lib.cc",
+          "ssl/ssl_privkey.cc",
+          "ssl/ssl_test.cc"
+        ]
+      },
+      "changes": "Original indexed patch applied by CMake -p1",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "curl",
+      "component": "Brotli",
+      "version": "1.2.1",
+      "archive": {
+        "source": "https://codeload.github.com/google/brotli/tar.gz/refs/tags/v1.2.1",
+        "path": "yt-dlp-sources/curl-brotli-1.2.1.tar.gz",
+        "bytes": 646598,
+        "sha256": "98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-brotli-1.2.1.tar.gz"
+      },
+      "recipe": "CMake brotli project + brotli.patch",
+      "destination": "brotli",
+      "patch": {
+        "component": "brotli",
+        "archive": "curl-brotli-1.2.1.tar.gz",
+        "patch_path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/brotli.patch",
+        "patch_sha256": "d59ec1994ae6285222f65dd7192c2cbcbc0d0ae6c85eb5fce1cae735010f4d4f",
+        "command": [
+          "C:\\Program Files\\Git\\cmd\\git.EXE",
+          "-c",
+          "core.autocrlf=false",
+          "apply",
+          "--check",
+          "--no-index",
+          "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\redistribution\\yt-native-map-20261125\\recipes\\curl-impersonate-2.3.1\\patches\\brotli.patch"
+        ],
+        "cwd": "packaging/vendor/redistribution/yt-native-map-20261125/patch-check/brotli",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "existing_target_files": [
+          "c/common/platform.h"
+        ]
+      },
+      "changes": "Original indexed patch applied by CMake -p1",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "curl",
+      "component": "c-ares",
+      "version": "1.34.9",
+      "archive": {
+        "source": "https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz",
+        "path": "yt-dlp-sources/curl-cares-1.34.9.tar.gz",
+        "bytes": 1083895,
+        "sha256": "9364b70a12eb59a06830fb488d9357f90100dff0d98b23ea3593a183d43e6f2f",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-cares-1.34.9.tar.gz"
+      },
+      "recipe": "CMake cares project",
+      "destination": "cares",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "curl",
+      "component": "nghttp2",
+      "version": "1.63.0",
+      "archive": {
+        "source": "https://github.com/nghttp2/nghttp2/releases/download/v1.63.0/nghttp2-1.63.0.tar.bz2",
+        "path": "yt-dlp-sources/curl-nghttp2-1.63.0.tar.bz2",
+        "bytes": 2012107,
+        "sha256": "607b174554d22a828bc532d1d734fe0f729b5d5ed207f2f12e96a62e83f29c55",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-nghttp2-1.63.0.tar.bz2"
+      },
+      "recipe": "CMake nghttp2 project",
+      "destination": "nghttp2",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "curl",
+      "component": "nghttp3",
+      "version": "1.15.0",
+      "archive": {
+        "source": "https://github.com/ngtcp2/nghttp3/releases/download/v1.15.0/nghttp3-1.15.0.tar.bz2",
+        "path": "yt-dlp-sources/curl-nghttp3-1.15.0.tar.bz2",
+        "bytes": 519681,
+        "sha256": "c6c491a52804814098e446630e6efc459afc0d3da7952ffe6cbdc0b3f99b2b62",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-nghttp3-1.15.0.tar.bz2"
+      },
+      "recipe": "CMake nghttp3 project + nghttp3.patch",
+      "destination": "nghttp3",
+      "patch": {
+        "component": "nghttp3",
+        "archive": "curl-nghttp3-1.15.0.tar.bz2",
+        "patch_path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/nghttp3.patch",
+        "patch_sha256": "f23395f2896a150910d7620044a0913b6179440326ce8c7f9e5ab93a30a615ac",
+        "command": [
+          "C:\\Program Files\\Git\\cmd\\git.EXE",
+          "-c",
+          "core.autocrlf=false",
+          "apply",
+          "--check",
+          "--no-index",
+          "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\redistribution\\yt-native-map-20261125\\recipes\\curl-impersonate-2.3.1\\patches\\nghttp3.patch"
+        ],
+        "cwd": "packaging/vendor/redistribution/yt-native-map-20261125/patch-check/nghttp3",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "existing_target_files": [
+          "lib/includes/nghttp3/nghttp3.h",
+          "lib/nghttp3_conn.c",
+          "lib/nghttp3_conn.h",
+          "lib/nghttp3_frame.h",
+          "lib/nghttp3_stream.c",
+          "tests/nghttp3_conn_test.c",
+          "tests/nghttp3_conn_test.h"
+        ]
+      },
+      "changes": "Original indexed patch applied by CMake -p1",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "curl",
+      "component": "ngtcp2",
+      "version": "1.20.0",
+      "archive": {
+        "source": "https://github.com/ngtcp2/ngtcp2/releases/download/v1.20.0/ngtcp2-1.20.0.tar.bz2",
+        "path": "yt-dlp-sources/curl-ngtcp2-1.20.0.tar.bz2",
+        "bytes": 898205,
+        "sha256": "871ec97ad86803cf312901b0c393b0ee70163e25a87c9b2894d1234341ce4e97",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-ngtcp2-1.20.0.tar.bz2"
+      },
+      "recipe": "CMake ngtcp2 project + ngtcp2.patch",
+      "destination": "ngtcp2",
+      "patch": {
+        "component": "ngtcp2",
+        "archive": "curl-ngtcp2-1.20.0.tar.bz2",
+        "patch_path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/ngtcp2.patch",
+        "patch_sha256": "4974a62ab1810086b59265211ac8598ff1169a2cd2aa10ddc47120d247ce1168",
+        "command": [
+          "C:\\Program Files\\Git\\cmd\\git.EXE",
+          "-c",
+          "core.autocrlf=false",
+          "apply",
+          "--check",
+          "--no-index",
+          "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\redistribution\\yt-native-map-20261125\\recipes\\curl-impersonate-2.3.1\\patches\\ngtcp2.patch"
+        ],
+        "cwd": "packaging/vendor/redistribution/yt-native-map-20261125/patch-check/ngtcp2",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "existing_target_files": [
+          "crypto/boringssl/libngtcp2_crypto_boringssl.pc.in",
+          "lib/includes/ngtcp2/ngtcp2.h",
+          "lib/ngtcp2_conn.c",
+          "lib/ngtcp2_conn.h",
+          "lib/ngtcp2_dcidtr.h",
+          "tests/ngtcp2_conn_test.c",
+          "tests/ngtcp2_conn_test.h",
+          "tests/ngtcp2_dcidtr_test.c"
+        ]
+      },
+      "changes": "Original indexed patch applied by CMake -p1",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "curl",
+      "component": "zlib",
+      "version": "1.3.1",
+      "archive": {
+        "source": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz",
+        "path": "yt-dlp-sources/curl-zlib-1.3.1.tar.gz",
+        "bytes": 1512791,
+        "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-zlib-1.3.1.tar.gz"
+      },
+      "recipe": "CMake zlib project",
+      "destination": "zlib",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    },
+    {
+      "consumer": "curl",
+      "component": "zstd",
+      "version": "1.5.7",
+      "archive": {
+        "source": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz",
+        "path": "yt-dlp-sources/curl-zstd-1.5.7.tar.gz",
+        "bytes": 2434947,
+        "sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+        "publisher_hash_checked": false,
+        "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-zstd-1.5.7.tar.gz"
+      },
+      "recipe": "CMake zstd project",
+      "destination": "zstd",
+      "patch": null,
+      "changes": "No extra patch in the mapped consumer recipe; preserve the complete held source snapshot",
+      "status": "source/recipe mapping recorded; build unexecuted"
+    }
+  ],
+  "parent_source_archives": [
+    {
+      "source": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+      "path": "Python-3.14.10.tar.xz",
+      "bytes": 24240392,
+      "sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+      "publisher_hash_checked": false,
+      "local_path": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz"
+    },
+    {
+      "source": "https://codeload.github.com/lexiforest/curl-impersonate/tar.gz/refs/tags/v2.3.1",
+      "path": "yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "bytes": 268217,
+      "sha256": "7ba6eb87aefa6fb5c0974945e84783bf55faed0d08c70972e3f2807125264451",
+      "publisher_hash_checked": false,
+      "local_path": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz"
+    }
+  ],
+  "inspection": {
+    "path": "packaging/vendor/redistribution/yt-native-map-20261125/inspection.json",
+    "bytes": 2373475,
+    "sha256": "b0d1a977b9f0f7ca035493f3ac7d4cae5af597f841aab39af700e9fc494e59d6"
+  },
+  "checks": {
+    "path": "packaging/vendor/redistribution/yt-native-map-20261125/mapping-checks.json",
+    "bytes": 74096,
+    "sha256": "c94dff63a8734668fb5a9f0c86ef0d8da8d21f1ae27ea0a6627855c21c8b5da8"
+  },
+  "original_recipes": [
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/python.props",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/python.props",
+      "sha256": "5dd7777e5db0b696c3305ca01ea48f952792fd185eb843aa295fe2a43bd0c658"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/pyproject.props",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/pyproject.props",
+      "sha256": "0dbecd596d649b42c16dcd4003900ed06148487c720eccd8dd93666457248aa4"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/pythoncore.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/pythoncore.vcxproj",
+      "sha256": "396cbed1a6e1d6a91f7ffc79412808554e99ecb33b42cdc916203d658cb29be7"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/build.bat",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/build.bat",
+      "sha256": "cc306d68c0be041dd0d45d87eb583532f84fd6aaf6f68e9676cfe06afff7a1db"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/get_externals.bat",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/get_externals.bat",
+      "sha256": "afb1932898d14e67f99dbc7cb7ee609e042504e8f272fdb9b8fe06e1616caa88"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/get_external.py",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/get_external.py",
+      "sha256": "4387f99e1e3de7b183f2c893ba0a2c7ea406da028c6a7a4b5284f47cd1f0c26d"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/prepare_libffi.bat",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/prepare_libffi.bat",
+      "sha256": "617b434a4f79bef8934a0d5613c88ff859a2f95dba13b4521d3ba317cbdbeb19"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/prepare_ssl.bat",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/prepare_ssl.bat",
+      "sha256": "bc033317ee210d8e9c4fe60fcbf41fe20dbe601c229a68eb431af545edfbce32"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/prepare_ssl.py",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/prepare_ssl.py",
+      "sha256": "559789f4e722a25b00cc4d2239806da8a7f17a0788a5de6a36533cad56dfde33"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/openssl.props",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/openssl.props",
+      "sha256": "02c2037ca9a4e89fa2ccfb557f51b4a71672bbbacd2bbd3851026f2e7f8dea0e"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/openssl.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/openssl.vcxproj",
+      "sha256": "704e76f4b00900ab40123a00d3f329c5bbdaaf20bd27817324cd0d10d7eef9de"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/libffi.props",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/libffi.props",
+      "sha256": "9f455f82acc22e0026f54d8af20213d880009b3e6206f699753eaa483d398fea"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/zlib-ng.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/zlib-ng.vcxproj",
+      "sha256": "7b6d8a7d543dcf815ef7165e01c072e6363a96e94c20095ada12f2ac60e039af"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/_bz2.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/_bz2.vcxproj",
+      "sha256": "1b094190bf482fcb706a5541839ba549d7d3b72cfd27dfd17e38d1e46dd6a695"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/_ctypes.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/_ctypes.vcxproj",
+      "sha256": "2a987758adf42ba13202cfdcb7f05d14f50e73f83ef3e3fdb8e3e231933f79c1"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/_lzma.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/_lzma.vcxproj",
+      "sha256": "64461af3ea0d9005ab580138dd6183b8a78af6b732f5fd5447645f0209ba7649"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/_sqlite3.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/_sqlite3.vcxproj",
+      "sha256": "1e88f4e7a26d06f044ae10828868cd782122539f61af81b2b114a09fdd6bfe10"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/_ssl.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/_ssl.vcxproj",
+      "sha256": "433f7056f9d49cd4ad3b10f6f6b434c4938bedcb6d8cb306148a37d8a6141dec"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/_hashlib.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/_hashlib.vcxproj",
+      "sha256": "e20d7596c982823580ba4b6e2bac81a359f8638982d91eb49fc03ae53bc5261e"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/_zstd.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/_zstd.vcxproj",
+      "sha256": "8309a2a2072bab353002d9c205567265de95f01327566f5bd2b82ac5bc9399de"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/pyexpat.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/pyexpat.vcxproj",
+      "sha256": "cbc713596636ae39d4fd89319cdf0b7ba2d9592e9fbaa1f1475aa54c209718f4"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/_decimal.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/_decimal.vcxproj",
+      "sha256": "98a96e657aa0b8b28d57cf241ab8f99e8c347b60fbb86bee32aee7d4a0488a8b"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/readme.txt",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/readme.txt",
+      "sha256": "1aef023304a420a847c448274765606d7c42727a3c4667de679ab19dca5adc08"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/liblzma.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/liblzma.vcxproj",
+      "sha256": "7a90d869fe3c8a7c41a30be1cf34f2cfa7e48ccc00b3406b947caf22e18d1db8"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/Python-3.14.10/PCbuild/sqlite3.vcxproj",
+      "archive": "packaging/vendor/redistribution/audit-20261120/Python-3.14.10.tar.xz",
+      "member": "Python-3.14.10/PCbuild/sqlite3.vcxproj",
+      "sha256": "a28279cc631178dd575d96f9c4f02c5a123721990d9b18af7109647b7fe426fe"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/CMakeLists.txt",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/CMakeLists.txt",
+      "sha256": "dc1992ff7577938225e1a5719a095a069bc23f0c43467a6a6da0532570c11be7"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/win/build.bat",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/win/build.bat",
+      "sha256": "19f5fa23474e93fce66d9f92c478bee5053185d9b067429eb3e43e53201f7fb5"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/win/mingw-build.bat",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/win/mingw-build.bat",
+      "sha256": "bf0954e1bcc2fcc3908c714945126e62f2abaadefd0ea0b05e4c2adbdf928b3b"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/INSTALL.md",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/INSTALL.md",
+      "sha256": "a5fd1949ec617fdd3b2c2dea21ab0b8163e638531b13cffcb4eedd9d6d61560a"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/docs/building.rst",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/docs/building.rst",
+      "sha256": "2df59e04968bb188d010d6e1e8b8e122473e4ca31450c00219cfa49281231664"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/.github/workflows/build.yml",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/.github/workflows/build.yml",
+      "sha256": "c35a4b245140ac3751dd09ca8d9d3b6a8ed44101a5e12e0d50b852c6e9e00c0e"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/.github/workflows/build-win.yaml",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/.github/workflows/build-win.yaml",
+      "sha256": "827769321ea8f7795486ce50d5af91a618b38a8e7291660fdf6c9e70ab2224b7"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/scripts/mingw.sh",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/scripts/mingw.sh",
+      "sha256": "dfa892da254210493ec383e9cb9477cf23523b44d44aa589ff948c444297248b"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/boringssl.patch",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/patches/boringssl.patch",
+      "sha256": "c8852fe2814b8f75d150af9c5c2edc6e2fc42b53b6329e2c01699377fe44c795"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/brotli.patch",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/patches/brotli.patch",
+      "sha256": "d59ec1994ae6285222f65dd7192c2cbcbc0d0ae6c85eb5fce1cae735010f4d4f"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/curl.patch",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/patches/curl.patch",
+      "sha256": "2cc4d85163ab1c5d910f97b9c6d3d6488b1707e456855177cf0b9a84017753c3"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/nghttp3.patch",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/patches/nghttp3.patch",
+      "sha256": "f23395f2896a150910d7620044a0913b6179440326ce8c7f9e5ab93a30a615ac"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/patches/ngtcp2.patch",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/patches/ngtcp2.patch",
+      "sha256": "4974a62ab1810086b59265211ac8598ff1169a2cd2aa10ddc47120d247ce1168"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl-impersonate-2.3.1/cmake/CollectLicenses.cmake.in",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl-impersonate-2.3.1.tar.gz",
+      "member": "curl-impersonate-2.3.1/cmake/CollectLicenses.cmake.in",
+      "sha256": "5f0cfeae3e10ba47b238e007dd45785903ffd2d9929f0d64e1039cb564f24dae"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl_cffi-0.17.0/scripts/build.py",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl_cffi-0.17.0.tar.gz",
+      "member": "curl_cffi-0.17.0/scripts/build.py",
+      "sha256": "698516e0582b4ccd98304f191ac1e5c414db976c849fc24e1cb12b19611f7b0b"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/curl_cffi-0.17.0/libs.json",
+      "archive": "packaging/vendor/redistribution/audit-20261120/yt-dlp-sources/curl_cffi-0.17.0.tar.gz",
+      "member": "curl_cffi-0.17.0/libs.json",
+      "sha256": "4dcf4f2b90f9574972028cb7ca02eef3d718e6e249696ae5c99a65f6a4345bc5"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/cpython-source-deps-openssl-3.5.9/NOTES-WINDOWS.md",
+      "bytes": 10951,
+      "sha256": "6a18b9e5d6a1d29a1078cf19765a99e88e204a2dda82b71044a5cd89d3a7b96a",
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\cpython-openssl-3.5.9.tar.gz",
+      "member": "cpython-source-deps-openssl-3.5.9/NOTES-WINDOWS.md"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/cpython-source-deps-openssl-3.5.9/INSTALL.md",
+      "bytes": 71231,
+      "sha256": "a31767954ee48575d2b762290efa9f1d03ce1bda0900b8271c6e751986827753",
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\cpython-openssl-3.5.9.tar.gz",
+      "member": "cpython-source-deps-openssl-3.5.9/INSTALL.md"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/cpython-source-deps-openssl-3.5.9/Configurations/10-main.conf",
+      "bytes": 93322,
+      "sha256": "25d1cb4bfe4f4f7354f35df3640eeebd5d72df35600485a4428e5f8de5f43d36",
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\cpython-openssl-3.5.9.tar.gz",
+      "member": "cpython-source-deps-openssl-3.5.9/Configurations/10-main.conf"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/cpython-source-deps-sqlite-3.50.4.0/README.md",
+      "bytes": 866,
+      "sha256": "bba173dcf1741a016eca13e2a43393c8a35fcdd331eb8f29b6a49c3ba3e6139f",
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\cpython-sqlite-3.50.4.0.tar.gz",
+      "member": "cpython-source-deps-sqlite-3.50.4.0/README.md"
+    },
+    {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/recipes/zstd-1.5.7/lib/zstd.h",
+      "bytes": 181748,
+      "sha256": "9b4bc8245565c98ccfc61c07749928b57e7c0f6fddb0530c4f6aa1971893d88b",
+      "archive": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\curl-zstd-1.5.7.tar.gz",
+      "member": "zstd-1.5.7/lib/zstd.h"
+    }
+  ],
+  "check_counts": {
+    "rehash_native_parent_archives": 17,
+    "component_roles_mapped": 18,
+    "direct_project_file_references": 281,
+    "patch_applicability_passed": 5
+  },
+  "project_reference_checks": [
+    {
+      "variable": "bz2Dir",
+      "archive": "cpython-bzip2-1.0.8.tar.gz",
+      "project": "_bz2.vcxproj",
+      "references": [
+        {
+          "item_type": "ClCompile",
+          "source_path": "blocksort.c",
+          "present": true,
+          "sha256": "4e48cd2ccff44699e67a7c949b0e9576c05b8dcbe20f863475c4fcc8db11a409"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "bzlib.c",
+          "present": true,
+          "sha256": "d06cf1bd991df1f2dc8ef4f7713d186eb636767111cbd4807ef5fc4a54ca6838"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "compress.c",
+          "present": true,
+          "sha256": "75995bd6e8c5f1e1dad05178f3cf53137df99ce860a1984324f78591f28deed3"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "crctable.c",
+          "present": true,
+          "sha256": "2fb7a564629386456e731f431a5cf4f5026747bace4cd10be8f5ecf082066a92"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "decompress.c",
+          "present": true,
+          "sha256": "31a89f8bf408ef0e4acae83e8be60a8eb4edece6c866d6e32b8f7e557ca54bc6"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "huffman.c",
+          "present": true,
+          "sha256": "bdeb45f3f535546a672811b68aa87cc58fd395b28ecebc34fa3566a656a4d1d1"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "randtable.c",
+          "present": true,
+          "sha256": "407054ca6f54cd737dbc26ceb6b7874b55a0fcff86c2eb23cbec2fbdbb884815"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "bzlib.h",
+          "present": true,
+          "sha256": "6ac62e811669598ee30c9e1c379b9e627f6ff17a5a3dc1e0b4fa8b8ea75e580d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "bzlib_private.h",
+          "present": true,
+          "sha256": "c0cda4f35ee1f2d54c9beacd524f8d28e0dbf8494aca30d854af3f143af4341b"
+        }
+      ]
+    },
+    {
+      "variable": "lzmaDir",
+      "archive": "cpython-xz-5.2.5.tar.gz",
+      "project": "liblzma.vcxproj",
+      "references": [
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/common/tuklib_cpucores.c",
+          "present": true,
+          "sha256": "71e8ede828cd93ef7f49b03bb33b52acd3206732e5d2af9274a4914ff501f90e"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/common/tuklib_physmem.c",
+          "present": true,
+          "sha256": "2da27bdaf9703705d749dc4a2b79f58b49ceccb1b7e34f388a1afb69cd722d4a"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/check/check.c",
+          "present": true,
+          "sha256": "bea09bd4b782dcf36b674fb5e2583e4fb11023ff3fec4d2824e5a912e5c96ce6"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/check/crc32_fast.c",
+          "present": true,
+          "sha256": "d3b5b982d327a91a0afe25aba7762c23309cc08a26d21093536b406c1b7f2f06"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/check/crc32_table.c",
+          "present": true,
+          "sha256": "2fb2e88b6e7a2959fc403bad7995468799611f6b294c220338473feed9d226ab"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/check/crc64_fast.c",
+          "present": true,
+          "sha256": "fa6090b7079256d61d99bfcbc8e6515b375c824ed485704694225fcbf0ac99d6"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/check/crc64_table.c",
+          "present": true,
+          "sha256": "f43dfa10d6cd99b7e9a186e3fa9d3d7cd78ff2965c81b0e86ea51021638e4d08"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/check/sha256.c",
+          "present": true,
+          "sha256": "c143c38c74222bd1f0ea0e5abd67dbd49c47b1828d59b82bf43786dc56393ec9"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/alone_decoder.c",
+          "present": true,
+          "sha256": "e5e6e3b4f0c05bccfa25c184e4ed4bf3892bff5bf7a2712bf45c7d03730a05cf"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/alone_encoder.c",
+          "present": true,
+          "sha256": "f4ffc048f65333e9419d0fdd1820d50dcdb8b75f1cde34bc494fd41c3495342e"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/auto_decoder.c",
+          "present": true,
+          "sha256": "ac1f3d719058b4a469ed6d49dda717b26c7ad7d15d74475f8d2cd16d15d8c4ab"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/block_buffer_decoder.c",
+          "present": true,
+          "sha256": "13b954917929088d5205ebef3bf14d0823ef6233deda0ff26f8c0d8e7371f637"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/block_buffer_encoder.c",
+          "present": true,
+          "sha256": "4d4a0fe031353e53baab66056cbfb9d7c5bd323a0546e4a368252e14195d9b2e"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/block_decoder.c",
+          "present": true,
+          "sha256": "e82ef1b890c9ab629f7d4387fda44b0261a9db875405f362c266cf502bb90ba3"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/block_encoder.c",
+          "present": true,
+          "sha256": "b05ca89a7923d9cc61aee04027e47700302cf81c3b9d983e4c6075efec959510"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/block_header_decoder.c",
+          "present": true,
+          "sha256": "d2117fbed46de9ac1dbf579f7c80bd1121c810634f9911cfd1b0d4d8c33b01fa"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/block_header_encoder.c",
+          "present": true,
+          "sha256": "5db3b290d428d0f4540a0e1f8c6462f32d23fb1f6a920cf791e1e5de698fd6e7"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/block_util.c",
+          "present": true,
+          "sha256": "5dbd19c805b24db3d8ed17b778ae9ff4c1d30a69730c1f742a67f8e5d43db9de"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/common.c",
+          "present": true,
+          "sha256": "d56f91b658dac88a731ae78bfe825519ddf7d20dbd8fa02e3b97c5353307aa1f"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/easy_buffer_encoder.c",
+          "present": true,
+          "sha256": "3d66fc8b3788e815a2167460f312fe45725d1bba6a3c23e5977a1727eaa33964"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/easy_decoder_memusage.c",
+          "present": true,
+          "sha256": "f2daa4675f914f503f28df798ba5c2c5fbbc0a94b08cc305e9c6645569cb8c7d"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/easy_encoder.c",
+          "present": true,
+          "sha256": "331416f038afe091a920e629db9f3f3b594fae05705354e0ba1e8ae5fc4a6ca6"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/easy_encoder_memusage.c",
+          "present": true,
+          "sha256": "ac313566ecc7062a84014457be28bf046b29be2bf9a036c8b6fb49c57b3182d1"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/easy_preset.c",
+          "present": true,
+          "sha256": "65ea57b839e0ec864fb26f38ba66a8a0d2070dec63a821b1a1665273ed0b2738"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/filter_buffer_decoder.c",
+          "present": true,
+          "sha256": "5fe3edd0cc5641463840775aba4ced9027da9e91ae50edd8eadf14a3bc1fb94e"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/filter_buffer_encoder.c",
+          "present": true,
+          "sha256": "eddc23cd0e0fcb0e4cd5b66c2878d580adf9bc1b6dfa1818e77c4488b9853203"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/filter_common.c",
+          "present": true,
+          "sha256": "39e17b0e805300649115a22123ac6cf40b21132726c9591b5deac5d6c1a3a2e4"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/filter_decoder.c",
+          "present": true,
+          "sha256": "23e163711327e49d82f0e3677ea3579233a050acc1dd835b06c8da496e2c3709"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/filter_encoder.c",
+          "present": true,
+          "sha256": "384b83831d1f1fa75fef39281dd7a1f5325a7c4c23f06d24f149e8b4dd75f3e0"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/filter_flags_decoder.c",
+          "present": true,
+          "sha256": "fe9cd544195e038010a31ba5f5b3f9f5e1d412f1ee315d231f87948df6df2124"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/filter_flags_encoder.c",
+          "present": true,
+          "sha256": "4004439569af02d39327582bd06240baf2a2b76b43a5cda32eb502e602313cee"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/hardware_cputhreads.c",
+          "present": true,
+          "sha256": "f017cc4bec6f5e922e58c58d240b5432a0375874c221e09d95a3af0be30c224f"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/hardware_physmem.c",
+          "present": true,
+          "sha256": "5c5f03da99f54119271f11fd352f9abc6915ae0e84d9c677a09960184691ae2e"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/index.c",
+          "present": true,
+          "sha256": "c6e05bad497341838304ac552bc59c34a7c5c946499d7ab737a93d7930bd30a4"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/index_decoder.c",
+          "present": true,
+          "sha256": "927b50f2e8fbd06bd30fa4badca235791706dedb02903a5f6d7d727e3bacb6c2"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/index_encoder.c",
+          "present": true,
+          "sha256": "07bb53b6d65e0fa43b683def95623f2330000461f32552dfc55fdb7cf0bcf070"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/index_hash.c",
+          "present": true,
+          "sha256": "154f56d958ed4d2a1ed335103b141ae0adedbbdffad11751a2d000fdf95a51d8"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/outqueue.c",
+          "present": true,
+          "sha256": "78b30911bd1b7cfde10f3c59e8827850539f5411cfbdeaf3f830c0a34863ed73"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/stream_buffer_decoder.c",
+          "present": true,
+          "sha256": "ac2e5511d2833f9a00c3199e2eab458d560800c34ebc6ec9cc78a2cf7da5df4a"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/stream_buffer_encoder.c",
+          "present": true,
+          "sha256": "1908b3c0078e9624cdfe72df4935c638a01064a4992d8c18ee96b1cf86edc75b"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/stream_decoder.c",
+          "present": true,
+          "sha256": "44be602e82f26ebc9e4be1cd35b3b302f9403be39f403d01283d14bcab95ac7b"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/stream_encoder.c",
+          "present": true,
+          "sha256": "724f757f11b55c7a5a8e53973340b7af02a8f7adf0753e80759b90c36b15ad14"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/stream_encoder_mt.c",
+          "present": true,
+          "sha256": "8263b11155fb40ddf488115f441c3b088344e4ac600a8504c70e2d415b083317"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/stream_flags_common.c",
+          "present": true,
+          "sha256": "c23cc834a730ca0141f6569ed8717c2285a0b6c4dc63930f4d8ae2cdcbd853db"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/stream_flags_decoder.c",
+          "present": true,
+          "sha256": "b68b73934483ace759d0742b54393d81f09580850627969d15116ec055b00780"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/stream_flags_encoder.c",
+          "present": true,
+          "sha256": "a24795cbbeb30cd9559bac7422d1f6852ed952cf652d44c902fcc2e2dd4682c6"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/vli_decoder.c",
+          "present": true,
+          "sha256": "544fcdcc765d6ba5366b5cc6b0d1874a21c9de41fbf75aa10e9de75f07fade23"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/vli_encoder.c",
+          "present": true,
+          "sha256": "a29a42274cb4e997b20e7ff4ad17d8f464cfc402ff7ea23a020279059e86e971"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/common/vli_size.c",
+          "present": true,
+          "sha256": "84970cb87f840b317f1218fba9068d30013f8dd2f42e4bfac163d894229e9259"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/delta/delta_common.c",
+          "present": true,
+          "sha256": "d1de035aa8485f85c8b288eec876b743357fd5fbed0c14267443307ae9e6337f"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/delta/delta_decoder.c",
+          "present": true,
+          "sha256": "63e17891320b3593233502d4b3874e0645b3941e3541ba46f4b9d5bbe7649c13"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/delta/delta_encoder.c",
+          "present": true,
+          "sha256": "eace1e85192db49ebe7ec89d633a99a65e416920f863e401e62697401335544d"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lzma/fastpos_table.c",
+          "present": true,
+          "sha256": "d2fba7f634dd93ba6d1a12e26a8292e96a9c71090c94364e47b43e4d8ee642ab"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lzma/lzma2_decoder.c",
+          "present": true,
+          "sha256": "050f697c891dbc20e1a8b46e29d1b2d8cd5c52e9f39e927e474cfd85c574ce64"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lzma/lzma2_encoder.c",
+          "present": true,
+          "sha256": "65c815a5f2ae106a04fadbd301d8bd1dedc52aef6815fac84a97933866640c4a"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lzma/lzma_decoder.c",
+          "present": true,
+          "sha256": "74fe03a17315028200101a559d33fb3ae1bc93c15bf7bbb96cab3c0b7af27cf6"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lzma/lzma_encoder.c",
+          "present": true,
+          "sha256": "631260dccf7eefcfeca035f1c7d3132c08da708773456d7fbc273ab1b01b92de"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lzma/lzma_encoder_optimum_fast.c",
+          "present": true,
+          "sha256": "985b0b9ba50af0605cfe4028e177315dc156a64653dc0318344552ddcb9e3087"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lzma/lzma_encoder_optimum_normal.c",
+          "present": true,
+          "sha256": "931f4bb069addbf91d6f70ef932bc72e73bd3f81159dfbe0783f382b5de4f9f2"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lzma/lzma_encoder_presets.c",
+          "present": true,
+          "sha256": "d3ad6260bafdc8d12319f6548231a332f6509f61ce35222e83bd8ed33065242f"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lz/lz_decoder.c",
+          "present": true,
+          "sha256": "9dcc1265c825d5c35597057bce0f7458afd59680bd96bb8ed63f225d605ad95d"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lz/lz_encoder.c",
+          "present": true,
+          "sha256": "7eff05d3d25136db679cb72b3c90fe2e3090cd6d791e6c24d6bb57782a71d3e0"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/lz/lz_encoder_mf.c",
+          "present": true,
+          "sha256": "7d5d4eb0197b3ac31cd875f8bbe14b1a3f5c5ff97757ee28f455d494665578b7"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/rangecoder/price_table.c",
+          "present": true,
+          "sha256": "916cf099a79c5c68505c090fbf8a2e76a61c2cea83c6f158271eae0e657fe9ca"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/simple/arm.c",
+          "present": true,
+          "sha256": "a7b84c941457447430232b8eb9c01585087586a43abc35e3ab073d2ab322e104"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/simple/armthumb.c",
+          "present": true,
+          "sha256": "888400874c918fd8b2da09fb852c872cf23d158addf02a823b7cdbee6ee7a83c"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/simple/ia64.c",
+          "present": true,
+          "sha256": "101678169e4127a327f50fe0ea155373b17a66a24e41d78ebc0d8a8e47e8f195"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/simple/powerpc.c",
+          "present": true,
+          "sha256": "ee987a4014b7bf9c1651c88072eb47b488cf0852e86eeffc7620893396ff6ab6"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/simple/simple_coder.c",
+          "present": true,
+          "sha256": "c85b18db85a5eec394478b7b7fe34dc5c613ff450e54d79b69c2abfcb31c9379"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/simple/simple_decoder.c",
+          "present": true,
+          "sha256": "cd081315a4506b691fbc89f6988cdc128b7521f2103944b3bc462c1c994df15c"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/simple/simple_encoder.c",
+          "present": true,
+          "sha256": "20927a94da74d6070978e34c319d38f4385e640e290513aa745b1971fe9281af"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/simple/sparc.c",
+          "present": true,
+          "sha256": "8bd89686c31c4700541f236239612e4bc91bb1346c2efd7074e032e98da6845d"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "src/liblzma/simple/x86.c",
+          "present": true,
+          "sha256": "626b1f1ed6c87aff949adfc3961832080a991f35a2818b81602e08993a49aa72"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/common/mythread.h",
+          "present": true,
+          "sha256": "8d0c6391f2b758c3a6f87f16b5f875a0bfeea52131250574b7d57c1903d96b61"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/common/sysdefs.h",
+          "present": true,
+          "sha256": "a1ef310001fa7c63c8590df17577450da3355f8ee09eebb0f09c8e9700bbea55"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/common/tuklib_common.h",
+          "present": true,
+          "sha256": "1f07791b997b9feb81d4b1b56b537114e84030fef7db3cd904215c60fd0cc285"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/common/tuklib_config.h",
+          "present": true,
+          "sha256": "9a60f2a72efab8a1b3dc44d428b8058c3e5cce9f100a6c1a08c7621dec268273"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/common/tuklib_cpucores.h",
+          "present": true,
+          "sha256": "e2e7a1ad1304be23b2c068608d5c353e0e20b3f5b1d15ef4c080b0bdaa02d136"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/common/tuklib_integer.h",
+          "present": true,
+          "sha256": "6e21379be10d125568bf9d3604a2a2f4d7ec8facb768a80d55620fe7e9bd7ad3"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/common/tuklib_physmem.h",
+          "present": true,
+          "sha256": "dda058f02fcbf14d326acdbddd704c9b1823b3bbd3028fef120b70c5a20a1c02"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma.h",
+          "present": true,
+          "sha256": "322a2137797ba67d4381dd2ebc045bf0280ac052b504e83c20464ce3f33ff355"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/base.h",
+          "present": true,
+          "sha256": "b49a0688b71b84bce13e80af2a505bbc98f24f04302ceb6a6c5b8d6840a5a971"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/bcj.h",
+          "present": true,
+          "sha256": "485ee1ac185747b6e5324094aa462af194ba3a22a0206314e25f70423045e43d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/block.h",
+          "present": true,
+          "sha256": "6f6935c23c5e34bd0ff9e31998b130f48e54f4794858c0a79cd3dfb8197e660c"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/check.h",
+          "present": true,
+          "sha256": "79ef75b06fe389ccbc47ebeea1bb704157a58fe9710ddfbac8a62035359f9ae1"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/container.h",
+          "present": true,
+          "sha256": "13fbba65515bed9d108e97cba3227604291545290fec3f11d9f5babcc6811404"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/delta.h",
+          "present": true,
+          "sha256": "db9db049ab07363921bf19320174afbab16a1b4d401f797a5b2232dcb89b9d64"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/filter.h",
+          "present": true,
+          "sha256": "0c30f1e1271e4bd06e07934b31b76edddbb7d8616e2b8043b36771ade8eb294b"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/hardware.h",
+          "present": true,
+          "sha256": "7c9c7fdd29650a730e59281ea38e3826d94b518fa7e23573b9303ac8f3421083"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/index.h",
+          "present": true,
+          "sha256": "9eb7451f4d8de7d51a17585b7a86c3b4eb02d00d7e7fc1c390255e34231f3516"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/index_hash.h",
+          "present": true,
+          "sha256": "0840c2ae8dedc05a7ffe1597ead131532a8dc03521728d1d38e55da0fa769831"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/lzma12.h",
+          "present": true,
+          "sha256": "caf8948b9306d508026cc3bbadea579eb8e75a24c444fdbe9986a4cc01a7b362"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/stream_flags.h",
+          "present": true,
+          "sha256": "beba70fa9d83dc6a7fcfae9b1f8d07b3b5acbbdc789f008e63da4206e2434acc"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/version.h",
+          "present": true,
+          "sha256": "a334c2e4d0f31e023f78e8582823166e342dfe3f661e28e0c549277aa2843592"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/api/lzma/vli.h",
+          "present": true,
+          "sha256": "501ba06a4c33a45d83d830975643bdb646936e9e47fd07124c843453cf9a8776"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/check/check.h",
+          "present": true,
+          "sha256": "27ccc14df0db6970deb58b9fc261c417e4e24b422f07db353d549b2ac88a69b1"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/check/crc32_table_be.h",
+          "present": true,
+          "sha256": "d6f2bbb39f07fbc0c166bcec1a11f4680c1d20553f5a12a29bc991bbd3d4213e"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/check/crc32_table_le.h",
+          "present": true,
+          "sha256": "95fdd8507304a2c07cca6beee871d752a91dfb5a0c6ec290648e582bf562017d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/check/crc64_table_be.h",
+          "present": true,
+          "sha256": "8927164685123fb0f931195973b95c096c32c063aa82815b98609fb3c34f951b"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/check/crc64_table_le.h",
+          "present": true,
+          "sha256": "dfef9fef2c5b973ad585aa971729dff570f1bf390db12b022f565a411fdf9e04"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/check/crc_macros.h",
+          "present": true,
+          "sha256": "e89523a8599be0521986e678c9b7da701199eea43e6d81d448c87f07ed4db9cd"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/alone_decoder.h",
+          "present": true,
+          "sha256": "95b4f8e6567076af9651291f98dd145e213e388a8a4ff4ca3dcc5fd361a6f54e"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/block_buffer_encoder.h",
+          "present": true,
+          "sha256": "92954e63e2bab41d09acf2cd39ea988639a573724b08acf52192e28895cb9b8c"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/block_decoder.h",
+          "present": true,
+          "sha256": "d067e66c89f066dbe698efae7415143347a44e2d3629bab61bb217b3e3ab49a2"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/block_encoder.h",
+          "present": true,
+          "sha256": "2595cc5c2f67a57a574356cbec5d5d1b90ca6c6e9f431a4364067acd5d3e6632"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/common.h",
+          "present": true,
+          "sha256": "a3f7e30eddf1e2913399fb2ac90af32099d387cb691c363d12c09b68138611eb"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/easy_preset.h",
+          "present": true,
+          "sha256": "0e0bcf762c76499d86a6bfb7ae11ecf5be4d50efe8339096e69a605f2fac1b32"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/filter_common.h",
+          "present": true,
+          "sha256": "8a0ec327fef13785df9d2281d79d11c2d3a549e30b80008fb2572c629fd8156d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/filter_decoder.h",
+          "present": true,
+          "sha256": "a047226c79d6375a2ddb77d6292acf7c8d6fb604c328bbf04698958090c88472"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/filter_encoder.h",
+          "present": true,
+          "sha256": "2b6a90f9054d6b34dc0e42846bfaf7fa816a04ca531421b19fc6118ae2c83617"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/index.h",
+          "present": true,
+          "sha256": "57f38ebcb497405b4efd510579678a891873143c65c7d6a6bbc8e3764e4c62d6"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/index_encoder.h",
+          "present": true,
+          "sha256": "d90e2aa654e0c78a3cc43f3bd2628fa2d208e76c0c9b1d1449e53830fda03bf7"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/memcmplen.h",
+          "present": true,
+          "sha256": "2aadfce95d37c1b5e7cfd7e63c8fab46057c659dacecd3a62171fc258ba6ddcd"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/outqueue.h",
+          "present": true,
+          "sha256": "9355e10fbd2d9fbf9413ec2d0925729907599063a2a8980abd6cbc6288d38f4a"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/stream_decoder.h",
+          "present": true,
+          "sha256": "1d8b599273cfc339d14bc03fb6d729d03f1045c3237ad34d607e0eb9ff96dab9"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/common/stream_flags_common.h",
+          "present": true,
+          "sha256": "e0287a3d2bfb9abb974f4ee4ce67cf67b6adf1015bed7e9ccf92b7d8715aa878"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/delta/delta_common.h",
+          "present": true,
+          "sha256": "ab0687c451cad4e5a831686f579ae51579cb5c35826db73688871ab1ebd3bb2a"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/delta/delta_decoder.h",
+          "present": true,
+          "sha256": "a5cff12597923e2481e8fb2988b67fa4659a407199824eba2f0206bda47d7268"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/delta/delta_encoder.h",
+          "present": true,
+          "sha256": "2bcd0e2fb30f4b5ce3e5acb6df5eeb1c95024fbff8b52e2586dd226243a3f228"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/delta/delta_private.h",
+          "present": true,
+          "sha256": "fd00f847e99b88a031182a3b5d52f4f8957aedadd10a96c1e7012edbe4a135d9"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lzma/fastpos.h",
+          "present": true,
+          "sha256": "30e1360c22ea8fd981dcaa717b4751b60ebbcc8b2804b5503a64d8e0475b0c63"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lzma/lzma2_decoder.h",
+          "present": true,
+          "sha256": "ce79b5baa8062e63078114778a920203ad9c35e351f281999682b60106f3ad2d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lzma/lzma2_encoder.h",
+          "present": true,
+          "sha256": "8558aedaed67c0b2282ee69f97aa9f95a8d19562475b0cbe93c9539cc2098b3f"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lzma/lzma_common.h",
+          "present": true,
+          "sha256": "636451ae1ebcc87d8d878b528cc242800f88def0e609aec6ecef5384b0932389"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lzma/lzma_decoder.h",
+          "present": true,
+          "sha256": "6b455583a68834f3e31aa81d6620b27fd44885bde72decf4ef52a05c4c66e19f"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lzma/lzma_encoder.h",
+          "present": true,
+          "sha256": "2ca6d3683107f4575c227e1d2a525db81c691a5b7ebc1140bc381484ca4e58d2"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lzma/lzma_encoder_private.h",
+          "present": true,
+          "sha256": "836652a5986f927cb3673a8f5c184d8ccd3db80964ad975d4c540e6dc7d57f6c"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lz/lz_decoder.h",
+          "present": true,
+          "sha256": "d2b8d43803f39c846fe0c685740e26366a8d4579f8d5687f0ed719cbf125d0c7"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lz/lz_encoder.h",
+          "present": true,
+          "sha256": "64ff40bdc990a3921b6d3678627d8bd26e4032e42a8a9559e370c369d633a53a"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lz/lz_encoder_hash.h",
+          "present": true,
+          "sha256": "cfb15b8e9d7c217ecc747274bd9b7991465396c30468d5fb3d851c720278663f"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/lz/lz_encoder_hash_table.h",
+          "present": true,
+          "sha256": "494d503e26cf1fd2cc08ebfc7bc9f96a2c56e8e9bfba6f86eef63e4add744f2f"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/rangecoder/price.h",
+          "present": true,
+          "sha256": "d11cf3ae775f7809c909e3a60c5b9d3f2d3f1a8ff90b6320a236d955cf3dd15f"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/rangecoder/range_common.h",
+          "present": true,
+          "sha256": "16f9ad3759ca96114cad0eda7639ec40a1fbe24b02853f96e8fb3ee9ae79aaab"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/rangecoder/range_decoder.h",
+          "present": true,
+          "sha256": "e8063a1782bd85f9a7f94f5b5e1114622cb30c842c09fd2c657793d0edfae8c2"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/rangecoder/range_encoder.h",
+          "present": true,
+          "sha256": "6a43ce6dfb706662419b2246e1c21e6e90e8f5ba2e1e0a8a049533ea4df7bda3"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/simple/simple_coder.h",
+          "present": true,
+          "sha256": "c8301307e370fcb40feba74c55c62ba50c4f29fe1242c822de09665a75512a3b"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/simple/simple_decoder.h",
+          "present": true,
+          "sha256": "22c1d4850a392672ea50b72c8e60c5891dc3c9429715124408eef4c649f4a6e0"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/simple/simple_encoder.h",
+          "present": true,
+          "sha256": "bf61a79557c59ecb60489e07ff3fd4cb2e0eb226670e3b3ed3ed86f9aa4b34e9"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "src/liblzma/simple/simple_private.h",
+          "present": true,
+          "sha256": "89d35ed2633465ecfd589d1a69442083eb80f0e1027725968411258a86204938"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "windows/vs2019/config.h",
+          "present": true,
+          "sha256": "d88a1fbccab201af3105a41be90192b6252e80c9a3c940aafce7f976b87b7eba"
+        }
+      ]
+    },
+    {
+      "variable": "sqlite3Dir",
+      "archive": "cpython-sqlite-3.50.4.0.tar.gz",
+      "project": "sqlite3.vcxproj",
+      "references": [
+        {
+          "item_type": "ClInclude",
+          "source_path": "sqlite3.h",
+          "present": true,
+          "sha256": "abd1514e0351f79393d1be882830afdb40a8099e8257f311f0bfdf8486f11bea"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "sqlite3ext.h",
+          "present": true,
+          "sha256": "9a91de0d5e5ccc04ec59041275c67972d6f8894f7543a10033e387b69987beb5"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "sqlite3.c",
+          "present": true,
+          "sha256": "e3f5d6901e7492af4a1fc8c4d745cae84c264942524c3fbfc02b82a5ca8818c8"
+        }
+      ]
+    },
+    {
+      "variable": "zlibNgDir",
+      "archive": "cpython-zlib-ng-2.2.4.tar.gz",
+      "project": "zlib-ng.vcxproj",
+      "references": [
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/generic/adler32_c.c",
+          "present": true,
+          "sha256": "fe5f072fa62d9ce954b26c8eaa6bef1954f457d6c2e5bb7d19eabdf97006c781"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/generic/adler32_fold_c.c",
+          "present": true,
+          "sha256": "49795041bcf43d71eda2c0a025bd61206ae293aeecee5f26a746a2e570b3a9e9"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/generic/chunkset_c.c",
+          "present": true,
+          "sha256": "b04b8a75613884f7cf7277865c642eadbff496683b5d6a20fb55255264cf13f8"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/generic/compare256_c.c",
+          "present": true,
+          "sha256": "0ddb8cf1ddc7ea54a6082c1ddd19f338537ccb26cf9c4c45536c5e24526034c1"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/generic/crc32_braid_c.c",
+          "present": true,
+          "sha256": "b9dac546c3eeef8f35cedd6ca43a5e933bdd326d55c4572f79b6c4c5ec6529b2"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/generic/crc32_fold_c.c",
+          "present": true,
+          "sha256": "fd551264bb8b71b611af698c28b3fd7dc49c2a19280e52332e5e2ab78ed886c9"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/generic/slide_hash_c.c",
+          "present": true,
+          "sha256": "016e4b5a12a174f8f01619f778107ada5fe6c88cd836117954e4a16e9b14a3db"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "adler32.c",
+          "present": true,
+          "sha256": "bc5308ff3ea584bf13b626e39ad261abbaf7f87e6eb92a9195c8cef70bc0bf9d"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "compress.c",
+          "present": true,
+          "sha256": "f7c69a4d2f3b87ff0094115977dde1cd17703cc9856ba19489dd94e0ed16b646"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "crc32.c",
+          "present": true,
+          "sha256": "daa3ec2a02ad1319cbfeaa143bbc3d3ae026e8e41f76534e96b13afecebe9551"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "crc32_braid_comb.c",
+          "present": true,
+          "sha256": "b996400fb30a700a4f563deb1d33c683a00a8564b1ebb0e440877009f1aca73e"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "deflate.c",
+          "present": true,
+          "sha256": "e3dcc5e23c7a156fb91a4f52bc1556f7402d4343fd6be15955645dd85d1b1d5d"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "deflate_fast.c",
+          "present": true,
+          "sha256": "83ffb6bf7c7f68362a517b9c270c295c967e03d86556febbc7cc959559ad8b79"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "deflate_huff.c",
+          "present": true,
+          "sha256": "b9bacb3a11e3bae0c4d29ef87acfe3cb007f4006d781585665722f1667f236f9"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "deflate_medium.c",
+          "present": true,
+          "sha256": "589cfe6627d6c31cc5abfb3a7aa9160e770d389ea10079be383f8194431fae17"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "deflate_quick.c",
+          "present": true,
+          "sha256": "0f30392f3eeab4205eaee1a76d7bd1bf3bdd49e6dc2013d8f78af62b7044c474"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "deflate_rle.c",
+          "present": true,
+          "sha256": "053a87930f687adc685a8dfaf78b9190c82cd93085ff9cf04bf5b33482e92c35"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "deflate_slow.c",
+          "present": true,
+          "sha256": "aa04cab55c4cf8340df849cbfff02569ebd732ddaaa6b45015a735e7ae898d7a"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "deflate_stored.c",
+          "present": true,
+          "sha256": "e3d1d04bb154a862c972bab49120c1333feae1dc6bbbda41ae0c1b8c55627c79"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "functable.c",
+          "present": true,
+          "sha256": "7bb233ea3e1fc3d3ec7fc408227bce5234a794a92b613a80398deb5723f55e33"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "infback.c",
+          "present": true,
+          "sha256": "ade994134e9ba4a82c9d8a21077ce0c56e91daebaca4fd8dacfe3a5a105356e5"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "inflate.c",
+          "present": true,
+          "sha256": "4e5850aafeca873ffbfad5ceef9de4ae05191d54018bb074658e8edb93a8640e"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "inftrees.c",
+          "present": true,
+          "sha256": "d5776b7ec068ac9077aafd8a74e10ea0f2f0951c386ac867b7a1e7e697dfc758"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "insert_string.c",
+          "present": true,
+          "sha256": "3c53671ca6f86e80733d7a2582c009ea62a99a62240f6226ed64bd7b8c5e2071"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "insert_string_roll.c",
+          "present": true,
+          "sha256": "36fe2b8cc54d20f31e18543683364cc44da8553a07f93e26ef788f4c8422f115"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "trees.c",
+          "present": true,
+          "sha256": "b5a494db42b84b21d31cfdc86492ee8ded1894f70cf463635be860d65fcc88b0"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "uncompr.c",
+          "present": true,
+          "sha256": "bb03a6ae65e1395f3cb2fba1dee63246a1fcd30683fd3348e320e789521055a6"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "zutil.c",
+          "present": true,
+          "sha256": "5ae6a829a8d2932b13b03c3be0cd2bac75199a24c1ad1beddaceab4a2fdc015f"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "cpu_features.c",
+          "present": true,
+          "sha256": "aec359d85d64c2ff88132a123406726bd966e0d56d0dc8ce1d5c3f25e1801440"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "arch/generic/generic_functions.h",
+          "present": true,
+          "sha256": "31ae76a4e15e388107a3ec655a0677b5f0c91b92cc27b96a8cba950b35b01ae1"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "fallback_builtins.h",
+          "present": true,
+          "sha256": "25fe7dbe1fe172a901b2a51aa5626fc33d275fb89cd32602567c2d57db24790d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "arch/x86/x86_functions.h",
+          "present": true,
+          "sha256": "724df517ea45b3d6152ed0db9ba09974fc17ba1aa49d0ee3d30e5b3d5ec0aa42"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "arch/x86/x86_features.h",
+          "present": true,
+          "sha256": "8777f2bcba84b09bb31b42a172ec7dacf2d26316e610f1db48740385f672bf1b"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "arch/x86/adler32_avx512_p.h",
+          "present": true,
+          "sha256": "8c5699448448633f5a864877649df9c8c80cddacadaeb90c977f855b18f6f9e6"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/x86_features.c",
+          "present": true,
+          "sha256": "1e55149f0cea646ad9f124cf3e16662777e911680b3088644a137735387a3a33"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/chunkset_sse2.c",
+          "present": true,
+          "sha256": "ea07a9dade5a61940b1aa941303dfca2730bbce43fb678947203df948b80dfb8"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/compare256_sse2.c",
+          "present": true,
+          "sha256": "bc0786a039af3564ce2c91ad1401cd8f367ca10e6cc946f05fd4a311ee68aad0"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/slide_hash_sse2.c",
+          "present": true,
+          "sha256": "ecfeb98984fabd57219879717ce2344b203f65364e7062a1b9e6ec8d87241f93"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/adler32_ssse3.c",
+          "present": true,
+          "sha256": "456f5eaa60d72383467b29fff0c95a82dc9f0a0a542376136d7e18d3ac0ae046"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/chunkset_ssse3.c",
+          "present": true,
+          "sha256": "0a7e7e5b378fd7095acbd852b2c69a9dbc347f71c62fdb3017dd57f1842e2384"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/adler32_sse42.c",
+          "present": true,
+          "sha256": "3b57c435550bfe7147a8f6a33d8fc489b20cb2cb69218fcb00471125c86797fe"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/crc32_pclmulqdq.c",
+          "present": true,
+          "sha256": "f247408c353bbd0fcafff23fb97aeb4d9a72e0a416effea566183b9b5dbedf7c"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/slide_hash_avx2.c",
+          "present": true,
+          "sha256": "7429fa11aaf843ed5c34eada302d66bd25014f8399ad1ff6892901478fc1823b"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/chunkset_avx2.c",
+          "present": true,
+          "sha256": "9309c4b902cfca576f2053f6708424fc51fc6b166c7dc873179e73af02d00403"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/compare256_avx2.c",
+          "present": true,
+          "sha256": "10d391424b98136e49fdc8a0ded736f4cc41348b16ee2631a244052972d6680f"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/adler32_avx2.c",
+          "present": true,
+          "sha256": "01dd4d9331c073067d8be3e7186d8e37b10074f0e7f817da373779fb39df6cc2"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/adler32_avx512.c",
+          "present": true,
+          "sha256": "359f2288d59e238b24aa0d3311276ca6996ab25bc4b021635004241cf43be03a"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/chunkset_avx512.c",
+          "present": true,
+          "sha256": "ec963219121dd435fb6991ea6a104140ed277fe5a259b2c0c6fba78092ec3b2a"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/adler32_avx512_vnni.c",
+          "present": true,
+          "sha256": "149ab3c8b94d82a8ffb312b87718ca7f690afaaef8b8f1cfd14d288cd8b2755e"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "arch/x86/crc32_vpclmulqdq.c",
+          "present": true,
+          "sha256": "8fb658d1faabac53352b04252e12598a9bfa89f9b5154b5fa1f89e5a55293ed3"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "arch/generic/chunk_permute_table.h",
+          "present": true,
+          "sha256": "3f1e09e697a9b2dff4395aca356e61765c44511a9dc653abb6998671afd20ae6"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "arch/generic/compare256_p.h",
+          "present": true,
+          "sha256": "42b893a97505f69880b90905eb187510dd5dd42323f8f360e6ff5620c107fac9"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "adler32_p.h",
+          "present": true,
+          "sha256": "fa8b96371128c54ed9c2a06175006738d395d380672b4894c32fece37b8a96a0"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "chunkset_tpl.h",
+          "present": true,
+          "sha256": "a8056c93df6bd2253936d105bc089e5a49b84239b4d7c4c56061f09e57e00d49"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "compare256_rle.h",
+          "present": true,
+          "sha256": "44a389770300038430119e69a411554a4297f4cdf61077a3eb535a440b348956"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "arch_functions.h",
+          "present": true,
+          "sha256": "eb9a65b78dee631eba43ecd8028835ff1e19b534336a7f6021223008db0c909e"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "crc32_braid_p.h",
+          "present": true,
+          "sha256": "cf846b91731a03edb039531a2fdc3760eb971258ae26adda2f11e4fdc759e469"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "crc32_braid_comb_p.h",
+          "present": true,
+          "sha256": "6c8035e05d30a6241be55467fc59e4d7deda6b618b955a11339ffee08a39c75a"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "crc32_braid_tbl.h",
+          "present": true,
+          "sha256": "e22af112e3c1c8bb4065d39fe678eba71dd08893eb06f9414b02f4cf5a6f46de"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "deflate.h",
+          "present": true,
+          "sha256": "1eba0fb1b204d3154e278fef2f06db0cc0bba290c3cfc7ed77e67694f8a337ba"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "deflate_p.h",
+          "present": true,
+          "sha256": "5d355ea2ef859a0e1bd5e9950b6daa1428e3c9713f2f8db0c36eecd9dbef3bab"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "functable.h",
+          "present": true,
+          "sha256": "3e20198377b0b2eec0af815864957e814d4cd2171bff1f40229aea1ee54e106c"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "inffast_tpl.h",
+          "present": true,
+          "sha256": "7d0c8ecc079ab25e05e6c13e6d5b52179ef185f75e5d1a6acbfe0f7da9fd8cf0"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "inffixed_tbl.h",
+          "present": true,
+          "sha256": "a94225335396245e9f0ccb2e9b4b334fe7ee0111ed8e32a26bcd52187f364314"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "inflate.h",
+          "present": true,
+          "sha256": "ff11aa102721cf2b3a41c18eb2f3ea766a9d926ad304458ee57e2280f75a9c72"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "inflate_p.h",
+          "present": true,
+          "sha256": "7ca493af3e9430d866d34518b17e0358177744e306839d1ad962054da0e129c1"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "inftrees.h",
+          "present": true,
+          "sha256": "2ba1beb76d7922fcb37708809e31f62ee366827da80faf09a7e461b439afd291"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "insert_string_tpl.h",
+          "present": true,
+          "sha256": "f6db0d1589c0966547f910caddbc405b79d009417d51744b0a5525fb0043f484"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "match_tpl.h",
+          "present": true,
+          "sha256": "e6b357742ed862a5cd1b3ea9eedff5a0e95d4d1d57a2e7e8a37316ce122363b0"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "trees.h",
+          "present": true,
+          "sha256": "24174f3543b01ee1ef370bbf6d15551a21871cded18b2aadf09a71e7904b6f99"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "trees_emit.h",
+          "present": true,
+          "sha256": "257f960d71a0078161482dcc12d27aab495875dd606f86cc9696bbe6e6628281"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "trees_tbl.h",
+          "present": true,
+          "sha256": "022736ff3362ef3591d1f8fc3b7fede5927c0d25ab0813d7ef8cd95efd6ea242"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "zbuild.h",
+          "present": true,
+          "sha256": "fb21be3ec8597a960ca9a1083fde1a58a55c1e359cddbd16b46fd586856f5768"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "zendian.h",
+          "present": true,
+          "sha256": "5be3e2989524198f13b68cc083b1502747effe92325edee59e3c4ad93cc3c62f"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "zutil.h",
+          "present": true,
+          "sha256": "138cdc6c947b9a91b4d79115e324e28f319d4359d472caeb9b8f9263fde30971"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "cpu_features.h",
+          "present": true,
+          "sha256": "68d78c197f71fe79582f26c0791a5cb8309eb5b84b0fe729231f80f1c211e425"
+        }
+      ]
+    },
+    {
+      "variable": "zstdDir",
+      "archive": "curl-zstd-1.5.7.tar.gz",
+      "project": "_zstd.vcxproj",
+      "references": [
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/common/debug.c",
+          "present": true,
+          "sha256": "7ab1ea104acf3243fc1cd4e6d2514046f1dfc1101c7c676145c8da080e8c24ca"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/common/entropy_common.c",
+          "present": true,
+          "sha256": "7dfce29c6bc807645b1f0c373dad94bbb49603b175a84e72d1739bf9df65feb8"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/common/error_private.c",
+          "present": true,
+          "sha256": "3f5873b2626ca1cdf554b7ec7b04ea0ef296fd0f6882d7fad42448b7e2dbb41c"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/common/fse_decompress.c",
+          "present": true,
+          "sha256": "84eba7030a036b36363a5108e760428ce549f1a833bec6464dc755f6ed51a6fb"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/common/pool.c",
+          "present": true,
+          "sha256": "9431e26cf7ca46ffb878f17df31198046664d592ae208dfbe3715e82b87af79d"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/common/threading.c",
+          "present": true,
+          "sha256": "50448323b46a8e1bde042ee88ec44fcfc646f3d4aeba8a06be54d26a710ed78d"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/common/xxhash.c",
+          "present": true,
+          "sha256": "8444d064922f434b67b708a987981aa21dfeece735b48c82d31f7027d0ccef03"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/common/zstd_common.c",
+          "present": true,
+          "sha256": "f49eb8023a90d3de925373bd9ee0d36ed46b26c529840b64220397446cd73795"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/fse_compress.c",
+          "present": true,
+          "sha256": "5070807a489757b87c1e1f50332b099e8ffe22971228218111eef64d3321ae82"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/hist.c",
+          "present": true,
+          "sha256": "1a613082642b9cabdeecd3b5929f7230cbb2f8344a28f5010f3aec12cb647ab8"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/huf_compress.c",
+          "present": true,
+          "sha256": "0be78471f5175e49bbacb898d8b107bb8f7e13adc84780e0625be5861f016086"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_compress.c",
+          "present": true,
+          "sha256": "10c315ae609d49b2fc431521aa95908086e69fd917991c5ed9a875af3d1208e8"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_compress_literals.c",
+          "present": true,
+          "sha256": "a8f25f1bd4c0d2d9dda3355d2103c9dfbd0b7056bfd373e29e923662bfea5596"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_compress_sequences.c",
+          "present": true,
+          "sha256": "3f4334c19ed770c4007bc12df4098026d4eb1a6fbebfbf36df58054e7babc3e9"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_compress_superblock.c",
+          "present": true,
+          "sha256": "dd62ed79ee1feec78b2e5bfc63417ccbdcda426f4220d112b0fcd8a9d0c7e667"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_double_fast.c",
+          "present": true,
+          "sha256": "9f6d003c2fe1208737bec685910324220424ba47d0323fa30d9d5f53c50e91da"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_fast.c",
+          "present": true,
+          "sha256": "8037320f321836652e73ab6cbf7b8f1f4c97cef38835ac6b4aaf0af716aa398d"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_lazy.c",
+          "present": true,
+          "sha256": "dd6ccf357165dc8cb574ea56a34ff1db57b7b31728b32103d0c6b72319fd45b1"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_ldm.c",
+          "present": true,
+          "sha256": "4a2bef3612ae4a9e15a78a55541a152091fa8ba160410db24d495bd6dd57249e"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_opt.c",
+          "present": true,
+          "sha256": "625936ee3fb02d789abb894c1fbc2918ee47582434094c963b630da13532c876"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstd_preSplit.c",
+          "present": true,
+          "sha256": "8d7da15de31318ebb7dfe2f2e2c79f05b0d0563dcb92d4525814d05a279d0d64"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/compress/zstdmt_compress.c",
+          "present": true,
+          "sha256": "c83db699b4041bf4db89c5558db490dd295635f1eeefd60b643fbc862bbac7b5"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/decompress/huf_decompress.c",
+          "present": true,
+          "sha256": "710a88d877d5dc5c83a4f839392996f337ec81cf38006c4a5be6042de5b54828"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/decompress/zstd_ddict.c",
+          "present": true,
+          "sha256": "38bf812283d61f4cd1f6aea30f84b43317418257c4e6fc198b09b436bd484397"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/decompress/zstd_decompress.c",
+          "present": true,
+          "sha256": "029580818b7e9cd38d9d07c63516b00ceaa943ffcfbd099fc5ccbe3628fa362f"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/decompress/zstd_decompress_block.c",
+          "present": true,
+          "sha256": "9cb8bcb07aeb87e4717a9c8a86d20832dc525dde2c1b72efdaaab7c937f43b87"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/dictBuilder/cover.c",
+          "present": true,
+          "sha256": "2419631b20b0f4867d0f3c178fc4a3006d05f58e8ce3ce6657133f85ed40d683"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/dictBuilder/divsufsort.c",
+          "present": true,
+          "sha256": "2081acb08865f623857d2c0dcb0e79fce9489f01416528c30cfee7097915c616"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/dictBuilder/fastcover.c",
+          "present": true,
+          "sha256": "0b8b511e6370e89cb257d1a4b4d8e77add5537ffb999cfe5e7e59e454c93f38f"
+        },
+        {
+          "item_type": "ClCompile",
+          "source_path": "lib/dictBuilder/zdict.c",
+          "present": true,
+          "sha256": "dbe57910c9d446bbf2195f31bdba5cffef2c80b93c0325e9df8c9ffa744b0aa3"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/common/bitstream.h",
+          "present": true,
+          "sha256": "a9461685c9add6f609078acc950a08db4c02e6e6a849d550f45182ba2ae38556"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/common/error_private.h",
+          "present": true,
+          "sha256": "ae077bb433eb150ee247410a0357f910b9c07be839c6a9abe0b2e6b18ceb716d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/common/fse.h",
+          "present": true,
+          "sha256": "5235ce1e512bf80204d013b1f4cecd776fdaa9effddb48308bce08f6d0b84499"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/common/huf.h",
+          "present": true,
+          "sha256": "9a83d899c8c9bf03389d482562090ec2443bc0f87f27864a2b891b180333f2d4"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/common/mem.h",
+          "present": true,
+          "sha256": "4dd5fe76fa30a020cd4b3af3134ae143920300a1fe54baac1a5da73297e66783"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/common/pool.h",
+          "present": true,
+          "sha256": "bca19a2408e85f31bad3a13f205de92ac26ecda0c5af96fdd7f213ce03d9fc78"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/common/threading.h",
+          "present": true,
+          "sha256": "9ca63027ea64046acacccbe056a414d37ea7ea428ce299fe08abe53c204c5c65"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/common/xxhash.h",
+          "present": true,
+          "sha256": "8cb837b21a8fe9a6b9dbcd0961ab16e733bfcbfa9e003f3a496ce07ae80aa8ee"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/common/zstd_internal.h",
+          "present": true,
+          "sha256": "ad3d95ce2b81a8c5c6b00cfe6323d8e80cacb690d3b5883725cd0d939f4f576f"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_compress.h",
+          "present": false,
+          "sha256": null
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_compress_literals.h",
+          "present": true,
+          "sha256": "02270cd6bc060279217861776a53adb67f8d7e54f47f59d2a4ddcef2e705fe2d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_compress_sequences.h",
+          "present": true,
+          "sha256": "361d108d7d452ed26f0ae4b39964f8e62166ed91d03347a5229e5d228734efc8"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_compress_superblock.h",
+          "present": true,
+          "sha256": "6b097999ea1d91776ca5a12e5ee02c1ed15edfcd31ba07b9ada94b0955195677"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_cwksp.h",
+          "present": true,
+          "sha256": "ed77c2739b18b9800b97785262526a1dd4f385311ca5c2caa20b6f2a35f3735d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_double_fast.h",
+          "present": true,
+          "sha256": "d9c29c9c004f572532265e12af78d5949c0908f4ef0bb0158977bcf80e1cf92b"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_fast.h",
+          "present": true,
+          "sha256": "dffdf43fae7ee10a2acc04e6a5eaaf03f7d3572898117a06c330d647eed5591d"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_lazy.h",
+          "present": true,
+          "sha256": "6f13007fbd6824058a73b097960446defe265e33b22c7c6dc2304dcf53998bbf"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_ldm.h",
+          "present": true,
+          "sha256": "bd0cb86041d3a72fd7846e141a41aadae229c8e331a2117df7f6b70a1b4cb08c"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstd_opt.h",
+          "present": true,
+          "sha256": "9b677efbae28909034d3c24f37dc5c4295d267cf477bf04e14653579f90d8b6e"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/compress/zstdmt_compress.h",
+          "present": true,
+          "sha256": "033fb25d96b4295c3d0158edf4d1bd4067f42aac39427706754e6c034b20f80f"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/decompress/zstd_ddict.h",
+          "present": true,
+          "sha256": "a97a250fd2f956e3ae419ddde68ae1f9fe4025bc0373254058d31bbd352fa71c"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/zstd.h",
+          "present": true,
+          "sha256": "9b4bc8245565c98ccfc61c07749928b57e7c0f6fddb0530c4f6aa1971893d88b"
+        },
+        {
+          "item_type": "ClInclude",
+          "source_path": "lib/zstd_errors.h",
+          "present": true,
+          "sha256": "66a8c3f71d12ea6e797e4f622f31f3f8f81c41b36f48cad4f5de7d8bfb6aac0a"
+        }
+      ]
+    }
+  ],
+  "instructions": {
+    "path": "packaging/YT-DLP-NATIVE-BUILD.md",
+    "bytes": 20389,
+    "sha256": "9f73817fab693da6fd0ab5dc7c49d31ed99ea5252ebc0c547427e5e97134fe7b"
+  },
+  "source_recipe_adaptations_not_executed": [
+    "Use local URIs in a disposable CMake copy, preserving eight original hashes",
+    "BoringSSL exact-commit tar.gz needs its own URL/hash pair, not original ZIP hash",
+    "CURL_IMPERSONATE_VERSION=2.3.1 for source archive builds"
+  ],
+  "Y1_preserved": [
+    "No committed dependency lock; build/dev tools use manifest ranges. Historical resolved tool versions unknown; no offline tool cache acquired.",
+    "package-lock.json and Babel config held; build/dev tools not downloaded or installed."
+  ],
+  "Y2_preserved": [
+    "No installation, compilation or application execution",
+    "Y3 full native source/build mapping and Y5 final notice consolidation remain open",
+    "Y7 final corresponding-source handoff not assembled"
+  ],
+  "limitations": [
+    "Only bounded metadata and three pinned historical preparation texts downloaded; no source/binary archives, installation, compilation, application execution or release assembly",
+    "Read-only patch checks do not prove successful compilation or reproducible binaries",
+    "Source mapping is not overall corresponding-source or notice completeness"
+  ],
+  "inventory_manifest_sha256_unchanged": "fd524f524d9e543647babfa98b497d7d509d4fcd790ebccad7fdfd75797495f1",
+  "openssl_prebuilt_metadata": {
+    "commit": "ddb46a415b4995440723183e644f8d2c346567a2",
+    "recipe_present_in_tag": false,
+    "downloads": [
+      {
+        "path": "packaging/vendor/redistribution/yt-native-map-20261125/openssl-bin-3.5.9-ref.json",
+        "bytes": 389,
+        "sha256": "fab68953062ff1721a04104ff9b8c9e9f90d36f05037a73632624361fe474c0d",
+        "origin": "https://api.github.com/repos/python/cpython-bin-deps/git/ref/tags/openssl-bin-3.5.9"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-native-map-20261125/openssl-bin-3.5.9-commit.json",
+        "bytes": 2254,
+        "sha256": "cba4792eb7c73a26a34ba0d63bcad375426c15255800e376b8e07a5901ca8f77",
+        "origin": "https://api.github.com/repos/python/cpython-bin-deps/git/commits/ddb46a415b4995440723183e644f8d2c346567a2"
+      },
+      {
+        "path": "packaging/vendor/redistribution/yt-native-map-20261125/openssl-bin-3.5.9-tree.json",
+        "bytes": 134887,
+        "sha256": "255c9516a6c59349a94607fb6d9a11e311244f736186c301eade3d41469fc980",
+        "origin": "https://api.github.com/repos/python/cpython-bin-deps/git/trees/edb0e9ca0159dccac995a8601c4b58a52c7e2c37?recursive=1"
+      }
+    ],
+    "probe_result": {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/openssl-recipe-probe-result.json",
+      "bytes": 146,
+      "sha256": "b4b3e88fa56cddc986f8c7021760b1c96340fffd00ef8df7f8d5a4542b346b4f"
+    },
+    "actual_dll_matches": [
+      {
+        "member": "libcrypto-3.dll",
+        "sha256": "75495fe0e079ab00d49be740d3c710a0b94e3f74f9648cb7cc9f768fc7f52319",
+        "actual_git_blob": "399f1cf5996d1d08fcbefd27ad62cb18dd48cfd7",
+        "official_git_blob": "399f1cf5996d1d08fcbefd27ad62cb18dd48cfd7"
+      },
+      {
+        "member": "libssl-3.dll",
+        "sha256": "8957182a9c385bfd9f3f790921de2ddc614cf91f99edbed4e9e5446a46504e32",
+        "actual_git_blob": "3bb676be4071a5dcc54b53a605760c64fec66880",
+        "official_git_blob": "3bb676be4071a5dcc54b53a605760c64fec66880"
+      }
+    ],
+    "actual_dll_match_evidence": {
+      "path": "packaging/vendor/redistribution/yt-native-map-20261125/openssl-prebuilt-linkage.json",
+      "bytes": 532,
+      "sha256": "d006af7a30594d769a0fbce7d6b4ac3eb5bf67454c4e1fb6fdc9da235de9acf9"
+    }
+  },
+  "openssl_historical_recipe_followup": {
+    "review_date": "2026-11-26",
+    "complete": false,
+    "evidence": {
+      "path": "packaging/yt-dlp-openssl-recipe.json",
+      "bytes": 16697,
+      "sha256": "30ed4d9f2e3a0311b53f2e9764fd83277533195b67f206e78341990ea3dc413d"
+    },
+    "findings": {
+      "path": "packaging/YT-DLP-OPENSSL-RECIPE.md",
+      "bytes": 8003,
+      "sha256": "4ddd386a706ef835a7cbcaf3e569babb84e4f3ef512c0038f30e9e461d48d343"
+    },
+    "status": "Historical x64 route identified; suffix concern corrected; producing recipe and licence-copy treatment unproven",
+    "next_action": "Prepare the minimal pinned reconstruction and explicit licence-copy diff for review; compilation separately authorized"
+  },
+  "historical_resolved_gap": [
+    {
+      "id": "Y3-OpenSSL-preparation",
+      "component": "OpenSSL",
+      "version": "3.5.9",
+      "kind": "Missing version-matched preparation/naming recipe evidence, not missing library source",
+      "evidence": [
+        "No producing run, actual invoked script or local configure/override record established",
+        "Historical LICENSE copy conflicts with held LICENSE.txt; producer treatment unknown",
+        "Compiler/SDK environment, optional signing and any unrecorded local changes not established"
+      ],
+      "route": "Prepare the minimal pinned reconstruction and explicit licence-copy diff for review; compilation separately authorized",
+      "do_not_assume": "Do not rename DLLs or invent original configure flags; no compilation or binary substitution",
+      "correction": "Generic VC-WIN64A -x64 concern does not apply: historical x64 helper uses VC-WIN64A-masm, whose target has no multilib suffix"
+    }
+  ],
+  "remaining_gaps": [],
+  "openssl_reconstruction_followup": {
+    "review_date": "2026-11-26",
+    "complete": true,
+    "scope": "Bounded native source/build-instruction mapping with explicitly labelled, statically checked OpenSSL reconstruction",
+    "evidence": {
+      "path": "packaging/yt-dlp-openssl-reconstruction.json",
+      "bytes": 8418,
+      "sha256": "0ca695945ffa269a3ff310cb4210241be2285bd811c7a3c4afc7e95b539665ca"
+    },
+    "findings": {
+      "path": "packaging/openssl-reconstruction/README.md",
+      "bytes": 8324,
+      "sha256": "cb3c8719da48271de4eb962b08feac04bf084918e32388198c5a0be6855fe67a"
+    },
+    "recovered_original_recipe": false,
+    "compilation_executed": false,
+    "remaining_Y3_requirements": []
+  }
+}

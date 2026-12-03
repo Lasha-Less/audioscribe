@@ -1,0 +1,190 @@
+{
+  "original_documents": [
+    {
+      "path": "python/LICENSE-installed.txt",
+      "sha256": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68",
+      "bytes": 35407,
+      "origin": "packaging\\vendor\\redistribution\\python\\LICENSE.txt"
+    },
+    {
+      "path": "python/INCORPORATED-SOFTWARE-3.14.5.rst",
+      "sha256": "c695d550b135e53e38807e76496d1db17d22c40e461d1f3f354c86188d3305dd",
+      "bytes": 57595,
+      "origin": "packaging\\vendor\\app-only-notice-review-20261126\\primary\\cpython-license.rst"
+    },
+    {
+      "path": "python/OpenSSL-3.0.20-LICENSE.txt",
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+      "bytes": 10175,
+      "origin": "packaging\\vendor\\app-only-notice-review-20261126\\primary\\openssl-LICENSE.txt"
+    },
+    {
+      "path": "python/zlib-ng-2.2.4-LICENSE.md",
+      "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee",
+      "bytes": 867,
+      "origin": "packaging\\vendor\\app-only-notice-review-20261126\\primary\\zlib-ng-LICENSE.md"
+    },
+    {
+      "path": "python/HACL-project-APACHE.txt",
+      "sha256": "c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851",
+      "bytes": 11356,
+      "origin": "packaging\\vendor\\app-only-notice-review-20261126\\primary\\hacl-project-LICENSE"
+    },
+    {
+      "path": "python/libffi-3.4.4-LICENSE.txt",
+      "sha256": "2c9c2acb9743e6b007b91350475308aee44691d96aa20eacef8e199988c8c388",
+      "bytes": 1132,
+      "origin": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\cpython-libffi-3.4.4.tar.gz!cpython-source-deps-libffi-3.4.4/LICENSE"
+    },
+    {
+      "path": "python/XZ-5.2.5-COPYING.txt",
+      "sha256": "bcb02973ef6e87ea73d331b3a80df7748407f17efdb784b61b47e0e610d3bb5c",
+      "bytes": 2775,
+      "origin": "packaging\\vendor\\redistribution\\audit-20261120\\yt-dlp-sources\\cpython-xz-5.2.5.tar.gz!cpython-source-deps-xz-5.2.5/COPYING"
+    },
+    {
+      "path": "python/mpdecimal-4.0.0-COPYRIGHT.txt",
+      "sha256": "2713324211652ce4a60e6e21e54f9dc3004299e591b0933a352f1a89c5fb53c2",
+      "bytes": 1285,
+      "origin": "packaging\\vendor\\redistribution\\yt-mpdecimal-source-20261125\\documents\\mpdecimal-4.0.0\\COPYRIGHT.txt"
+    },
+    {
+      "path": "python/HACL-generated-MIT-header.txt",
+      "sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993",
+      "bytes": 1206,
+      "origin": "packaging\\vendor\\app-only-notice-review-20261126\\held-exact-hacl\\Hacl_Hash_MD5.c"
+    },
+    {
+      "path": "python/KaRaMeL-header.txt",
+      "sha256": "22934ce5b6c29f9309702605b886ad3c8b5c04a6a4b9d6510a4de21084de641b",
+      "bytes": 124,
+      "origin": "packaging\\vendor\\app-only-notice-review-20261126\\primary\\cpython-krml-target.h"
+    },
+    {
+      "path": "python/zlib-1.3.1-header.txt",
+      "sha256": "9f28c023523b6d94d0d0e35e0660a783362089ef22d55aae9c5a4b4eac01cc02",
+      "bytes": 1106,
+      "origin": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\app-only-notice-review-20261126\\primary\\tcl-zlib.h"
+    },
+    {
+      "path": "python/stdlib/tarfile-notice.txt",
+      "sha256": "48dfd06d6107f2893d92df38c8b7fd58ad530c9f8785e75e36406e43b89fbc5b",
+      "bytes": 1395,
+      "origin": "C:\\Program Files\\Python314\\Lib\\tarfile.py"
+    },
+    {
+      "path": "python/stdlib/logging-notice.txt",
+      "sha256": "abc412858619646a3039fa479cfa6971f4cd46116d248809d6edc9a0c7d7c787",
+      "bytes": 1001,
+      "origin": "C:\\Program Files\\Python314\\Lib\\logging\\__init__.py"
+    },
+    {
+      "path": "python/stdlib/simpledialog-notice.txt",
+      "sha256": "6b54fe58201377767ea4b3f24d9cb483ab50ac1889e621c9c40aa6e70a932527",
+      "bytes": 210,
+      "origin": "C:\\Program Files\\Python314\\Lib\\tkinter\\simpledialog.py"
+    },
+    {
+      "path": "python/stdlib/Secret-Labs-SRE-notice.txt",
+      "sha256": "cd97a0c65f2b7e663844fe97ad33838b82ce06f2574c63c1b9269696f0820173",
+      "bytes": 514,
+      "origin": "C:\\Program Files\\Python314\\Lib\\re\\__init__.py"
+    },
+    {
+      "path": "python/stdlib/platform-notice.txt",
+      "sha256": "19acf13932b025d7ed14f7205ad074d2bf0134a321eb2969e3799ac97368fa9d",
+      "bytes": 1072,
+      "origin": "C:\\Program Files\\Python314\\Lib\\platform.py"
+    },
+    {
+      "path": "tcl-tk/TCL-TK-8.6.15-NOTICES.txt",
+      "sha256": "d1321683ff3dc362d8c5c9876d5c7482c595782e224e37b97c243f842f4fadd3",
+      "bytes": 4584,
+      "origin": "packaging\\vendor\\redistribution\\python\\TCL-TK-LICENSES.txt"
+    },
+    {
+      "path": "tcl-tk/LibTomMath-LICENSE.txt",
+      "sha256": "2fa64b163659f41965c9815882a8296d3d03ff546b76153e11445f9bdecf955a",
+      "bytes": 1257,
+      "origin": "packaging\\vendor\\app-only-notice-review-20261126\\primary\\tcl-libtommath-LICENSE"
+    },
+    {
+      "path": "tcl-tk/Tango-CC-BY-SA-3.0.txt",
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+      "bytes": 22240,
+      "origin": "packaging\\vendor\\app-only-notice-review-20261126\\primary\\cc-by-sa-3.0-legalcode.txt"
+    },
+    {
+      "path": "tcl-tk/Tango-original-header.txt",
+      "sha256": "f79ead5544e5b22b9cfecbe8d2f1585c23f1967f330f8ee7176b7ae06d1b7077",
+      "bytes": 443,
+      "origin": "C:\\Users\\lasha\\Projects\\audioscribe\\packaging\\vendor\\gui-ucrt-experiment-20261126\\output-reviewed\\AudioScribe\\_internal\\_tk_data\\icons.tcl"
+    },
+    {
+      "path": "tcl-tk/Tcl-logo-upstream-README.txt",
+      "sha256": "2695adff8e900c31b4d86414d22b8a49d6dd865ca3dd99678fa355cdc46093a8",
+      "bytes": 322,
+      "origin": "packaging\\vendor\\app-only-notice-review-20261126\\primary\\tk-images-README"
+    },
+    {
+      "path": "pyinstaller/COPYING-6.22.3.txt",
+      "sha256": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+      "bytes": 32604,
+      "origin": "packaging\\notices\\upstream\\PyInstaller-COPYING.txt"
+    },
+    {
+      "path": "pyinstaller/pyiboot01_bootstrap-header.txt",
+      "sha256": "0877a8f7ef61a3fbea88c0e3ae97150f2115d481024b52e0cb90bab7e7b94995",
+      "bytes": 507,
+      "origin": "C:\\Users\\lasha\\Projects\\audioscribe\\.venv-build\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py"
+    },
+    {
+      "path": "pyinstaller/pyimod01_archive-header.txt",
+      "sha256": "0877a8f7ef61a3fbea88c0e3ae97150f2115d481024b52e0cb90bab7e7b94995",
+      "bytes": 507,
+      "origin": "C:\\Users\\lasha\\Projects\\audioscribe\\.venv-build\\Lib\\site-packages\\PyInstaller\\loader\\pyimod01_archive.py"
+    },
+    {
+      "path": "pyinstaller/pyimod02_importers-header.txt",
+      "sha256": "0877a8f7ef61a3fbea88c0e3ae97150f2115d481024b52e0cb90bab7e7b94995",
+      "bytes": 507,
+      "origin": "C:\\Users\\lasha\\Projects\\audioscribe\\.venv-build\\Lib\\site-packages\\PyInstaller\\loader\\pyimod02_importers.py"
+    },
+    {
+      "path": "pyinstaller/pyimod03_ctypes-header.txt",
+      "sha256": "23ac3438affd4e41c9f9fe9f932ddc1b2e7ae8f3f85689b5deaddbf80f75258c",
+      "bytes": 480,
+      "origin": "C:\\Users\\lasha\\Projects\\audioscribe\\.venv-build\\Lib\\site-packages\\PyInstaller\\loader\\pyimod03_ctypes.py"
+    },
+    {
+      "path": "pyinstaller/pyimod04_pywin32-header.txt",
+      "sha256": "c133e96774591c3911b640668749a26664076a5f9dd6ea4fe2ece97c7f565702",
+      "bytes": 526,
+      "origin": "C:\\Users\\lasha\\Projects\\audioscribe\\.venv-build\\Lib\\site-packages\\PyInstaller\\loader\\pyimod04_pywin32.py"
+    },
+    {
+      "path": "pyinstaller/pyi_rth_inspect-header.txt",
+      "sha256": "414a1ce7d2526b33df4a6651fbed21b0666431612101d5048a26b1cd1f7f2de5",
+      "bytes": 471,
+      "origin": "C:\\Users\\lasha\\Projects\\audioscribe\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py"
+    },
+    {
+      "path": "pyinstaller/pyi_rth__tkinter-header.txt",
+      "sha256": "d4bbeb556799e743c51dc7ff059aa25dc0f2648c2bf0da994b6d952e04442561",
+      "bytes": 471,
+      "origin": "C:\\Users\\lasha\\Projects\\audioscribe\\.venv-build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py"
+    },
+    {
+      "path": "fonts/Inter-OFL.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "bytes": 4380,
+      "origin": "packaging\\notices\\upstream\\Inter-OFL.txt"
+    },
+    {
+      "path": "python/Windows-CRT-NOTICE-3.14.5.txt",
+      "sha256": "3c71b3ae243121f6f227374cd1ef7c59ed07b1969b330d0e947f91a3a1b3fd73",
+      "bytes": 1738,
+      "origin": "https://github.com/python/cpython/blob/v3.14.5/PC/crtlicense.txt"
+    }
+  ]
+}

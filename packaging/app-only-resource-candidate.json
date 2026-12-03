@@ -1,0 +1,272 @@
+{
+  "date": "2026-11-26",
+  "scope": "separate local app-only resource candidate; no release readiness advanced",
+  "results": {
+    "passed": true,
+    "overall_release_ready": false,
+    "VC_terms": "pending",
+    "candidate": "packaging\\vendor\\gui-eps-ucrt-candidate-20261126\\output-reviewed\\AudioScribe\\AudioScribe.exe",
+    "executable_sha256": "ad2c986caf94786568fa6ac871dc7b5b62c1b34267dea9b43b5fa4e374b0ffce",
+    "folder_files": 983,
+    "folder_bytes": 28159877,
+    "exact_excluded_eps": [
+      "_internal/_tk_data/images/logo.eps",
+      "_internal/_tk_data/images/pwrdLogo.eps"
+    ],
+    "ucrt_names_absent": 43,
+    "actual_assembly_removals": [
+      [
+        "_tk_data\\images\\logo.eps",
+        "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\logo.eps",
+        "DATA"
+      ],
+      [
+        "_tk_data\\images\\pwrdLogo.eps",
+        "C:\\Program Files\\Python314\\tcl\\tk8.6\\images\\pwrdLogo.eps",
+        "DATA"
+      ]
+    ],
+    "retained_internal_byte_identical_files": 949,
+    "retained_tcl_tk_files": 919,
+    "notices_byte_identical": 32,
+    "reference_scan_files": 942,
+    "EPS_filename_references": [],
+    "preservation": {
+      "dist/AudioScribe": 1019,
+      "packaging/vendor/gui-ucrt-experiment-20261126": 1978,
+      "packaging/notices/app-only": 32
+    },
+    "runtime": {
+      "review": {
+        "assertions": 35,
+        "ucrtbase": "C:\\Windows\\System32\\ucrtbase.dll",
+        "fonts": {
+          "body": {
+            "family": "Inter",
+            "size": 12,
+            "weight": "normal",
+            "slant": "roman",
+            "underline": 0,
+            "overstrike": 0
+          },
+          "heading": {
+            "family": "Inter",
+            "size": 26,
+            "weight": "bold",
+            "slant": "roman",
+            "underline": 0,
+            "overstrike": 0
+          },
+          "settings_heading": {
+            "family": "Inter",
+            "size": 20,
+            "weight": "bold",
+            "slant": "roman",
+            "underline": 0,
+            "overstrike": 0
+          }
+        },
+        "non_candidate_non_windows_modules": [
+          "C:\\ProgramData\\A-Volute\\A-Volute.Nahimic\\Modules\\Scheduled\\x64\\AudioDevProps2.dll"
+        ]
+      },
+      "restart": {
+        "assertions": 23,
+        "ucrtbase": "C:\\Windows\\System32\\ucrtbase.dll",
+        "fonts": {
+          "body": {
+            "family": "Inter",
+            "size": 12,
+            "weight": "normal",
+            "slant": "roman",
+            "underline": 0,
+            "overstrike": 0
+          },
+          "heading": {
+            "family": "Inter",
+            "size": 26,
+            "weight": "bold",
+            "slant": "roman",
+            "underline": 0,
+            "overstrike": 0
+          },
+          "settings_heading": {
+            "family": "Inter",
+            "size": 20,
+            "weight": "bold",
+            "slant": "roman",
+            "underline": 0,
+            "overstrike": 0
+          }
+        },
+        "non_candidate_non_windows_modules": [
+          "C:\\ProgramData\\A-Volute\\A-Volute.Nahimic\\Modules\\Scheduled\\x64\\AudioDevProps2.dll"
+        ]
+      }
+    },
+    "manual_visual_review": "pending",
+    "clean_Windows": "pending",
+    "workspace_logical_bytes_before_report": 37584120
+  },
+  "unit_tests": {
+    "passed": 78,
+    "failed": 0,
+    "skipped": 0,
+    "full_suite_rerun": false
+  },
+  "records": [
+    {
+      "path": "packaging/app_only_candidate.py",
+      "bytes": 1412,
+      "sha256": "c2934764a18d3dc57e73ccd7a342f068ea15bba5d016e253490d76462d30fd57"
+    },
+    {
+      "path": "packaging/app-only-ucrt-exclusions.json",
+      "bytes": 1760,
+      "sha256": "f32a1fa5b50a6fce77e1406918d2696a58aa567f5581456f539592c8ed65427d"
+    },
+    {
+      "path": "packaging/AudioScribe-app-only-candidate.spec",
+      "bytes": 1436,
+      "sha256": "954744a1fae139beeb6d660bf039c5fb278ada0b748559c0a153bf00ac33dc76"
+    },
+    {
+      "path": "packaging/prepare_app_only_candidate.py",
+      "bytes": 3926,
+      "sha256": "1bc1ec310db7fde75a9feaf331d8969852fe0985b028811e01cb74fdfd64304e"
+    },
+    {
+      "path": "packaging/inspect_app_only_candidate.py",
+      "bytes": 6095,
+      "sha256": "d5a03457ae788531c6866b44f567dad0ceb1786e8212299d7a0aedc06cea1b58"
+    },
+    {
+      "path": "packaging/APP-ONLY-RESOURCE-CANDIDATE.md",
+      "bytes": 7431,
+      "sha256": "9e5c0214e2561bff3fc1c175238b807ae5f4215873748de299a5a3dba50ffe8a"
+    },
+    {
+      "path": "tests/test_app_only_candidate.py",
+      "bytes": 3297,
+      "sha256": "8eced6ec6d9a0714b6e5d3e60fd1b131ab2cefffadea2f3925a057085d2cfcbc"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/assembly-audit.json",
+      "bytes": 310047,
+      "sha256": "e5333930d3685b777e2e1632fc7b450d7565f9f14ac728102f2e8d36015e8c72"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/baseline.json",
+      "bytes": 213,
+      "sha256": "853284cc9790b4a486071f3087907d8dbe5cae83d4c97d57c723897a862a5265"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/build-reviewed.log",
+      "bytes": 6262,
+      "sha256": "0fa39784986425f9ee9f283616b5a16695cb09456733ede4dfd96968ed9152aa"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/candidate-files.json",
+      "bytes": 112260,
+      "sha256": "a2c97a7beabce5753c312061368b7ba55c4a1651c7bbe7f8495e1a0c77042827"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/command-build-reviewed.json",
+      "bytes": 1272,
+      "sha256": "9dfc070d8744139e328ef1a14147308a253f6ca200c4dd2592055b45dcc9bfd2"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/command-restart.json",
+      "bytes": 908,
+      "sha256": "11571d9d1864272f53d7e09454ca579f08a710838429cc18914eb89485309250"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/command-review.json",
+      "bytes": 908,
+      "sha256": "11571d9d1864272f53d7e09454ca579f08a710838429cc18914eb89485309250"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/excluded-43.json",
+      "bytes": 1760,
+      "sha256": "f32a1fa5b50a6fce77e1406918d2696a58aa567f5581456f539592c8ed65427d"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/exit-build-reviewed.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/exit-restart.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/exit-review.json",
+      "bytes": 18,
+      "sha256": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/preservation.json",
+      "bytes": 503482,
+      "sha256": "af500e128c5a93af6b94e52c4152dd03347e0c001c3fad73de6e746837c12e38"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/probe_entry.py",
+      "bytes": 13654,
+      "sha256": "2bb4854687bdc1f631d5a4adce2eb1609bcb22c66e776712973a9c404f3446ec"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/process-build-reviewed.json",
+      "bytes": 116,
+      "sha256": "caedf1513200420e9fc699f5745c4150ffb0aefa75cdb60c5941d606b949ed53"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/process-restart.json",
+      "bytes": 181,
+      "sha256": "aeb0a34e0d67ccac96b128db138112e7ddbb5d4bb149472e172267c785e42d8b"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/process-review.json",
+      "bytes": 181,
+      "sha256": "8c4a564aff4b30016c88cbd8c73b34c9010c8aecaa09dff3ea45aa9396ec794c"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/restart.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/review.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/run.py",
+      "bytes": 3312,
+      "sha256": "264a5aa56e22d908b9dfcb29ddb2e296a392ca1759e8728077ce93bd8cf9985b"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/runtime-restart.json",
+      "bytes": 11100,
+      "sha256": "20f8540fb2b5e1ff5713fb08023981611937b07ae969e753ed2ee2a6f7556571"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/runtime-review.json",
+      "bytes": 11583,
+      "sha256": "6a61583d281827d7cd4c28037045b82565a799cd18e4ddd822379c2480828601"
+    },
+    {
+      "path": "packaging/vendor/gui-eps-ucrt-candidate-20261126/verification.json",
+      "bytes": 3086,
+      "sha256": "063bf5253ad1a60335604b757b1c14db3758642c22ccfd0e483b9292ec2800fe"
+    }
+  ],
+  "workspace_logical_bytes": 37699466,
+  "additional_downloads": 0,
+  "remaining_runtime_blockers": [
+    "VC runtime terms review",
+    "production app-only policy/gate/notices integration",
+    "independent Windows 11/system-UCRT/private-Inter verification"
+  ],
+  "manual_visual_review": "pending"
+}

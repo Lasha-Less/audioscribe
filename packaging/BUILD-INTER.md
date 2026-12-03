@@ -1,5 +1,27 @@
 # Inter-bundled local rebuild — 2026-11-19
 
+## Independent appearance follow-up — user report recorded 2026-12-01
+
+For `AudioScribe-windows-x64-private-test-20261127.zip` (12,719,145 bytes;
+SHA-256 `6c63f9775c861a9e6b506b349e58e2d531d005a638a63d8de509f962e3bd3247`
+in the existing local private-ZIP record), the user reports a separate Windows 11
+laptop where Python had never been installed and Inter was absent from Windows
+Settings > Fonts. The agreement appeared, the accepted main window looked normal,
+and reopening skipped the agreement. Record startup and normal appearance as
+**passed at user-report scope**. This is distinct from the original developer-
+machine probe below.
+
+Exact resolved font families, regular/bold weights and private Inter registration
+were not measured; a fallback font is not ruled out. No screenshots or diagnostic
+logs were supplied. Therefore the appearance-without-installed-Inter observation
+is complete. By the user's 2026-12-01 decision, exact private-font measurement is
+deferred non-blocking follow-up after other work, not a passed measurement. Do not
+call the machine pristine or infer other software/PATH contents. The reported
+security warning is unidentified and its investigation was deferred by the user.
+See APP-ONLY-BUILD.md for the full independent download report and remaining tasks.
+Original font bytes, hashes, notices, build output and historical evidence below
+are unchanged; no new tests or build were run for this record.
+
 Branch: feature/package-windows. No commit, release ZIP or publication was made.
 
 ## Inputs and implementation
@@ -39,7 +61,10 @@ There is no system-wide font installation or registry modification.
   recorded media files retain their sizes and modification timestamps.
 
 The previous program folder was preserved at
-`dist/AudioScribe-before-inter-20261119-060150/`. The development environment was
+`dist/AudioScribe-before-inter-20261119-060150/` at the time of this build.
+That obsolete snapshot was subsequently removed in the user-approved A/C cleanup
+on 2026-11-27; the original working `dist/AudioScribe` remains protected. See
+APP-ONLY-BUILD.md for the removal record. The development environment was
 not changed and no dependencies were installed/downloaded in this increment.
 
 ## Manual verification and remaining gates
@@ -54,8 +79,17 @@ This machine already has Inter installed. Neither inclusion hashes nor the local
 registration probe prove operation without installed Inter. WindowsSandbox.exe
 was unavailable and no clean Windows VM was used. Clean Windows 11 verification,
 including regular/bold resolution in the packaged runtime and normal app startup,
-remains pending. Do not uninstall the user's fonts to simulate this check.
+was pending at that original build. The independent user-reported startup and
+appearance follow-up above now supersedes that part. The user accepts the
+appearance for release purposes; measured regular/bold resolution/private loading
+is deferred, non-blocking follow-up after other work. No diagnostics are requested.
+Do not uninstall the user's
+fonts to simulate this check.
 
 Release ZIP assembly remains gated by the existing redistribution materials.
-README completion, AudioScribe's public-release licence choice, the Android-client
-decision, and independent package/download/update verification remain separate.
+MIT selection and README/LICENSE inclusion in the private ZIP are complete.
+The Android-client decision, remaining final-package settings/update/path checks
+and final public-distribution review remain separate. Private-font measurement is
+deferred and non-blocking, not a requirement for release. The reported four
+independent download/playback passes are recorded above and in
+APP-ONLY-BUILD.md; they do not complete every release requirement.

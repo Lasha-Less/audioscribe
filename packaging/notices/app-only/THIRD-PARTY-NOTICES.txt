@@ -1,0 +1,80 @@
+AudioScribe app-only notice preparation
+=====================================
+
+This file is AudioScribe explanatory text, separate from the unchanged upstream
+documents below. This is a local preparation set, not an approved release.
+AudioScribe's own licence and Microsoft VC runtime conditions are not settled here.
+
+Python 3.14.5 and included software
+---------------------------------
+Preserve python/LICENSE-installed.txt, including its historical PSF, BeOpen,
+CNRI and CWI notices. python/INCORPORATED-SOFTWARE-3.14.5.rst is the original
+version-matched Python licence/acknowledgement supplement. It retains native
+core notices including Mersenne Twister, SipHash, dtoa, mimalloc and Zstandard
+bindings. Its broader contents do not mean every optional component is included.
+Original tarfile, logging, platform, tkinter/simpledialog and Secret Labs SRE
+copyright/permission records are additionally retained in python/stdlib/.
+
+The native-library notices include libffi's Anthony Green/Red Hat notice,
+Julian Seward's bzip2 notice, Meta's Zstandard BSD notice, Ma Lin/contributors'
+Zstandard-binding notice, and Stefan Krah's exact mpdecimal 4.0.0 notice.
+liblzma's public-domain/fallback grant is in python/XZ-5.2.5-COPYING.txt; its
+references to GPL command-line helpers do not mean those helpers are shipped.
+Retained Microsoft conditions in Python's original licence are not a completed
+VC runtime grant/recipient-terms assessment.
+
+OpenSSL 3.0.20 is under Apache-2.0; see python/OpenSSL-3.0.20-LICENSE.txt.
+The exact release-root inventory contains no separate root NOTICE file.
+The shipped DLLs retain their original OpenSSL Authors copyright metadata.
+
+HACL* generated code retains its original MIT notice naming INRIA, CMU,
+Microsoft Corporation and HACL* Contributors. Project/support code's Apache
+terms and original KaRaMeL header are also supplied. The CPython vendoring pin
+is 8ba599b2f6c9701b3dc961db895b0856a2210f76. CPython's upstream acknowledgement
+credits Jonathan Protzenko for the HACL*-based builtins. See python/HACL-* and
+python/KaRaMeL-header.txt. No original notice text is replaced by this summary.
+
+There are two zlib implementations: Python's builtin is zlib-ng 2.2.4 in
+compatibility mode; Tcl's separate zlib1.dll identifies as zlib 1.3.1.
+Their original notices identify Jean-loup Gailly and Mark Adler. Product
+acknowledgement is optional under these zlib terms; the originals are retained
+here for clarity. Neither implementation is claimed as AudioScribe's own code.
+
+Tcl/Tk 8.6.15 scripts and resources
+---------------------------------
+Retain tcl-tk/TCL-TK-8.6.15-NOTICES.txt and the copyright headers in unchanged
+scripts/resources. The LibTomMath public-domain notice is separately included.
+
+Tango Desktop Project stock icons are included unchanged inside Tk's icons.tcl.
+That supplied file identifies Creative Commons Attribution-ShareAlike 3.0
+Unported and retains Copyright (c) 2009 Pat Thoyts for the script.
+Original source: https://github.com/tcltk/tk/blob/core-8-6-15/library/icons.tcl
+Original project URI supplied by that file:
+http://tango.freedesktop.org/Tango_Desktop_Project
+Licence: https://creativecommons.org/licenses/by-sa/3.0/
+The full legal code and original header are in tcl-tk/Tango-*.
+Retain all supplied attribution and licence references. Do not restrict further
+copying or modification of these icons. Their presence in a collection does not
+require unrelated AudioScribe code to use CC BY-SA; adaptations of the licensed
+work remain subject to its terms. No claim of a public-domain relicensing is made.
+
+The Tcl logo README is supplied unchanged. The current experimental folder also
+includes logo.eps and pwrdLogo.eps, which retain Adobe Illustrator procset
+copyright notices. Whether the broad Tk grant and logo-use README sufficiently
+cover those embedded procsets remains explicitly pending. These files have not
+been removed, relicensed or declared cleared by this notice collection.
+
+PyInstaller 6.22.3
+-----------------
+See pyinstaller/COPYING-6.22.3.txt and original source-header notices.
+The bootloader/loaders use the GPL bootloader exception. The two included
+runtime hooks, pyi_rth_inspect and pyi_rth__tkinter, use Apache-2.0. The exception
+does not replace dependency licences or the hooks' Apache conditions.
+No PyInstaller.isolated, fake-module or _pyi_rth_utils payload was identified
+in the experimental executable's Python archive.
+
+Inter
+-----
+Inter 4.1 Regular and Bold resources retain the copyright and SIL OFL text in
+fonts/Inter-OFL.txt. Preserve its separate terms. No font installation is needed
+by design; clean-Windows verification without installed Inter is still pending.
