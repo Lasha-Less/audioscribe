@@ -280,7 +280,7 @@ def main():
         contents.decode("utf-8")
     except (OSError, UnicodeError):
         # No consent may be inferred when the packaged agreement cannot be read.
-        family = configure_window(root, TITLE, width=600, height=240)
+        configure_window(root, TITLE, width=600, height=240)
         ttk.Label(root, text="The component conditions are missing or unreadable.\n"
                   "Keep the complete program folder together and obtain a fresh copy.",
                   style="Terms.TLabel", wraplength=540).pack(padx=20, pady=20)

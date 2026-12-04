@@ -41,14 +41,15 @@ Explain material exceptions briefly. This local reference is not a build input.
 
 ### Introduce automated quality and dependency checks incrementally
 
-- Status: deferred tooling slice; no new dependency or CI service is selected.
-- Justification: shared formatting/linting, type analysis and dependency scanning
-  recommended by guidelines 2.4/3.5 are not currently enforced. Pinned versions
-  and SHA-256 checks provide reproducibility, not a vulnerability assessment.
-- Smallest alternative: add a committed formatter/linter configuration and one
-  repeatable command first; add focused type checking at important boundaries
-  and dependency vulnerability scanning with a documented review/update policy.
-  Integrate a small CI/pre-commit workflow where useful and inexpensive.
+- Status: minimal formatter/linter configuration and developer instructions are
+  implemented in C5_SL10_IMP with Ruff 0.17.6; see DEVELOPMENT.md. Bulk formatting,
+  hooks, CI, type checking and dependency scanning remain deferred.
+- Justification: Ruff provides shared formatting and linting commands. Type
+  checking and dependency scanning recommended by guidelines 2.4/3.5 remain
+  deferred. Version pins and SHA-256 checks support reproducibility.
+- Smallest alternative: add focused type checking at important boundaries and
+  dependency vulnerability scanning with a documented review/update policy.
+  Add a small CI or pre-commit workflow where useful and inexpensive.
 - Keep scope limited: exclude original upstream documents, generated inventories
   and build/research outputs from automatic rewriting. Adopt checks progressively
   rather than reformatting the entire codebase or requiring a strict global type

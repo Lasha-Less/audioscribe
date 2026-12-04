@@ -53,9 +53,8 @@ AudioScribe downloads audio or video from individual YouTube URLs and playlists.
 - Do not perform network downloads or launch the GUI as tests unless requested.
 
 ## Current work
-- Current slice: C5_SL07_IMP — Package AudioScribe for Windows.
 - C5_SL09_IMP — Simplify the Desktop Experience is complete, including approved visual review and the recorded manual behavior checks.
-- C5_SL07_IMP release preparation and owner review approval are complete for the exact rc1 artifact; Git integration and publication are not performed or authorized yet. Preserve the reviewed work on feature/package-windows.
+- C5_SL07_IMP release preparation and owner approval are complete for the exact rc1 artifact; packaging was integrated into master at eacd27511274073d5b1277132b23713c5ce5d5fe. Publication has not occurred. Preserve the artifact and release records.
 - Codex setup slice C5_SL08_IMP is complete.
 - Target Windows 11, 64-bit, using a PyInstaller one-folder ZIP distribution.
 - Keep settings at %LOCALAPPDATA%\AudioScribe\settings.json and downloads outside the replaceable program folder by default.
@@ -63,7 +62,7 @@ AudioScribe downloads audio or video from individual YouTube URLs and playlists.
 - SL09 step 1 manual review is complete: Cancel discards drafts, checked Apply saves the default, and unchecked Apply resets to the saved default after restart. Preserve these verified semantics.
 - SL09 visual review and all five manual behavior checks passed: single audio, single video, playlist progress/counts, mixed-URL partial success, and Settings disabled/restored during downloads. These source-app checks do not establish independent package verification.
 - The Inter-bundled executable passed the user's manual appearance review and single audio/video downloads. These local packaged-app checks are distinct from the completed SL09 source-app checks and automated suite.
-- Current increment: record the owner's exact rc1 approval against ZIP SHA-256 84c4723bdb60f70e658d5df31606c27a32cfd4d2d909f59707fd61cbf5ee3a2a and reviewed-manifest SHA-256 d372c65384f062337c93bd0c300efab7cb5f25046a9581105aecf6de7ecd8054. Reconcile approval records and record guidelines follow-ups in BACKLOG.md. Propose Git integration only; no rebuild, repeated completed checks, commit, push, merge or publication.
+- Run the Ruff checks described in DEVELOPMENT.md before integrating Python changes.
 - The production app-only profile copies the current README, TOOL-SETUP.md and tools/README.txt afresh; never edit accepted dist/ or previous candidates. See packaging/APP-ONLY-BUILD.md.
 - Require reviewed redistribution materials and candidate-specific approval for public assembly. AudioScribe own-code MIT licence selection is complete (Copyright (c) 2026 Lasha Less, explicitly user-confirmed); third-party terms and the adopted Microsoft conditions remain separate. The retained Android-client decision and final candidate README/LICENSE inclusion/integrity checks are complete; existing independent results carry forward under their recorded scope. Owner approval is recorded in packaging/release-approval-20261203-rc1.json for the exact rc1 artifact; it does not authorize publishing or replacing it. Independent startup/appearance/download checks have user-reported passes on a laptop where Python was never installed and Inter was absent from Windows Settings Fonts; exact font/private-loading measurement is deferred, non-blocking follow-up after other work, not passed. Do not call it pristine or uninstall the user's fonts.
 - Resolve preferences at interface boundaries: explicit cookie choice (including None), then saved cookie choice, then legacy browser environment variable, then no cookies. Direct core calls must not load saved user preferences.

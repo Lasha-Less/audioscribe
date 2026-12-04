@@ -1,7 +1,6 @@
 """Test app-only startup checks with inert tool fixtures, never downloads or real tools."""
 
 from contextlib import contextmanager
-import json
 from pathlib import Path
 from queue import Queue
 import subprocess

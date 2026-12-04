@@ -3,7 +3,6 @@
 from __future__ import annotations
 from audioscribe.core import jobs as core_jobs
 
-from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional
 from datetime import datetime, timezone
